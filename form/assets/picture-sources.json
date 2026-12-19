@@ -1,0 +1,9345 @@
+{
+"90-90-hold": {
+"files": [
+"full/90-90-hold-a.webp"
+],
+"source": [
+"images/flat/90-90-hold-main.webp"
+],
+"sourceSha": [
+"60b11ae7bd385d88"
+]
+},
+"90-90-switch": {
+"files": [
+"full/90-90-switch-a.webp",
+"full/90-90-switch-b.webp"
+],
+"source": [
+"images/flat/90-90-switch-start.webp",
+"images/flat/90-90-switch-peak.webp"
+],
+"sourceSha": [
+"26ba1456fd5d9387",
+"f32ce930baa5bb0e"
+]
+},
+"ab-wheel-rollout": {
+"files": [
+"full/ab-wheel-rollout-a.webp",
+"full/ab-wheel-rollout-b.webp"
+],
+"source": [
+"images/flat/ab-wheel-rollout-start.webp",
+"images/flat/ab-wheel-rollout-peak.webp"
+],
+"sourceSha": [
+"cc6976578c8a220b",
+"bfbdc823735bb889"
+]
+},
+"air-bike": {
+"files": [
+"full/air-bike-a.webp"
+],
+"source": [
+"images/flat/air-bike-main.webp"
+],
+"sourceSha": [
+"df7cdb23508a43f1"
+]
+},
+"archer-pull-ups": {
+"files": [
+"full/archer-pull-ups-a.webp",
+"full/archer-pull-ups-b.webp"
+],
+"source": [
+"images/flat/archer-pull-ups-start.webp",
+"images/flat/archer-pull-ups-peak.webp"
+],
+"sourceSha": [
+"01b0eb06d4d2d024",
+"44252be7ebebaeff"
+]
+},
+"archer-push-ups": {
+"files": [
+"full/archer-push-ups-a.webp",
+"full/archer-push-ups-b.webp"
+],
+"source": [
+"images/flat/archer-push-ups-start.webp",
+"images/flat/archer-push-ups-peak.webp"
+],
+"sourceSha": [
+"241567e89bf7d2b4",
+"0372e00fdedebe22"
+]
+},
+"arnold-press": {
+"files": [
+"full/arnold-press-a.webp",
+"full/arnold-press-b.webp"
+],
+"source": [
+"images/flat/arnold-press-start.webp",
+"images/flat/arnold-press-peak.webp"
+],
+"sourceSha": [
+"d739dd5bb39c8398",
+"8d3404f1fe321b68"
+]
+},
+"assisted-dips": {
+"files": [
+"full/assisted-dips-a.webp",
+"full/assisted-dips-b.webp"
+],
+"source": [
+"images/flat/assisted-dips-start.webp",
+"images/flat/assisted-dips-peak.webp"
+],
+"sourceSha": [
+"4665fb137f03b3d2",
+"88156b889f0b6340"
+]
+},
+"assisted-pull-ups": {
+"files": [
+"full/assisted-pull-ups-a.webp",
+"full/assisted-pull-ups-b.webp"
+],
+"source": [
+"images/flat/assisted-pull-ups-start.webp",
+"images/flat/assisted-pull-ups-peak.webp"
+],
+"sourceSha": [
+"9480c74d6c29b392",
+"b98c126192dcbf97"
+]
+},
+"back-extension": {
+"files": [
+"full/back-extension-a.webp",
+"full/back-extension-b.webp"
+],
+"source": [
+"images/flat/back-extension-start.webp",
+"images/flat/back-extension-peak.webp"
+],
+"sourceSha": [
+"ac9ede69b7b9d102",
+"cf6e4ec9ca5b1536"
+]
+},
+"back-lever": {
+"files": [
+"full/back-lever-a.webp"
+],
+"source": [
+"images/flat/back-lever-main.webp"
+],
+"sourceSha": [
+"f78e34bc960b9f4d"
+]
+},
+"balance-dome-crunch": {
+"files": [
+"full/balance-dome-crunch-a.webp",
+"full/balance-dome-crunch-b.webp"
+],
+"source": [
+"images/flat/balance-dome-crunch-start.webp",
+"images/flat/balance-dome-crunch-peak.webp"
+],
+"sourceSha": [
+"e84622500b915910",
+"8a26966da451f086"
+]
+},
+"balance-dome-glute-bridge": {
+"files": [
+"full/balance-dome-glute-bridge-a.webp",
+"full/balance-dome-glute-bridge-b.webp"
+],
+"source": [
+"images/flat/balance-dome-glute-bridge-start.webp",
+"images/flat/balance-dome-glute-bridge-peak.webp"
+],
+"sourceSha": [
+"f92149beaf341d1d",
+"d02c6f873abd0470"
+]
+},
+"balance-dome-plank": {
+"files": [
+"full/balance-dome-plank-a.webp"
+],
+"source": [
+"images/flat/balance-dome-plank-main.webp"
+],
+"sourceSha": [
+"5c942986e29c53c2"
+]
+},
+"balance-dome-push-up": {
+"files": [
+"full/balance-dome-push-up-a.webp",
+"full/balance-dome-push-up-b.webp"
+],
+"source": [
+"images/flat/balance-dome-push-up-start.webp",
+"images/flat/balance-dome-push-up-peak.webp"
+],
+"sourceSha": [
+"22d9cca329a2e4e5",
+"46620daa06eb10c5"
+]
+},
+"balance-dome-single-leg-stand": {
+"files": [
+"full/balance-dome-single-leg-stand-a.webp"
+],
+"source": [
+"images/flat/balance-dome-single-leg-stand-main.webp"
+],
+"sourceSha": [
+"f82c29e395629866"
+]
+},
+"balance-dome-squat": {
+"files": [
+"full/balance-dome-squat-a.webp",
+"full/balance-dome-squat-b.webp"
+],
+"source": [
+"images/flat/balance-dome-squat-start.webp",
+"images/flat/balance-dome-squat-peak.webp"
+],
+"sourceSha": [
+"82e0a3513db728ed",
+"5ccc52fb484e141a"
+]
+},
+"balance-dome-squat-hold": {
+"files": [
+"full/balance-dome-squat-hold-a.webp"
+],
+"source": [
+"images/flat/balance-dome-squat-hold-main.webp"
+],
+"sourceSha": [
+"9e1ae64030be9955"
+]
+},
+"balance-dome-stand": {
+"files": [
+"full/balance-dome-stand-a.webp"
+],
+"source": [
+"images/flat/balance-dome-stand-main.webp"
+],
+"sourceSha": [
+"225020e79054dc83"
+]
+},
+"balance-dome-step-up": {
+"files": [
+"full/balance-dome-step-up-a.webp",
+"full/balance-dome-step-up-b.webp"
+],
+"source": [
+"images/flat/balance-dome-step-up-start.webp",
+"images/flat/balance-dome-step-up-peak.webp"
+],
+"sourceSha": [
+"a287bf04ddbc8606",
+"4a86c03e6d70c31c"
+]
+},
+"ball-leg-curl": {
+"files": [
+"full/ball-leg-curl-a.webp",
+"full/ball-leg-curl-b.webp"
+],
+"source": [
+"images/flat/ball-leg-curl-start.webp",
+"images/flat/ball-leg-curl-peak.webp"
+],
+"sourceSha": [
+"447ee42241489762",
+"abf665c75a8b854b"
+]
+},
+"ball-pike": {
+"files": [
+"full/ball-pike-a.webp",
+"full/ball-pike-b.webp"
+],
+"source": [
+"images/flat/ball-pike-start.webp",
+"images/flat/ball-pike-peak.webp"
+],
+"sourceSha": [
+"84f15e0ee9cb680c",
+"7c6b6581f7fa48cf"
+]
+},
+"band-assisted-pull-ups": {
+"files": [
+"full/band-assisted-pull-ups-a.webp",
+"full/band-assisted-pull-ups-b.webp"
+],
+"source": [
+"images/flat/band-assisted-pull-ups-start.webp",
+"images/flat/band-assisted-pull-ups-peak.webp"
+],
+"sourceSha": [
+"efb2625e1a6a691b",
+"7d069ef83bc1542d"
+]
+},
+"band-pull-apart": {
+"files": [
+"full/band-pull-apart-a.webp",
+"full/band-pull-apart-b.webp"
+],
+"source": [
+"images/flat/band-pull-apart-start.webp",
+"images/flat/band-pull-apart-peak.webp"
+],
+"sourceSha": [
+"468760358fac0e96",
+"6877609c4f7ec319"
+]
+},
+"band-pull-through": {
+"files": [
+"full/band-pull-through-a.webp",
+"full/band-pull-through-b.webp"
+],
+"source": [
+"images/flat/band-pull-through-start.webp",
+"images/flat/band-pull-through-peak.webp"
+],
+"sourceSha": [
+"f0ff7cc30ff1ad27",
+"606bfb5eeecabc5d"
+]
+},
+"band-shoulder-external-rotation": {
+"files": [
+"full/band-shoulder-external-rotation-a.webp",
+"full/band-shoulder-external-rotation-b.webp"
+],
+"source": [
+"images/flat/band-shoulder-external-rotation-start.webp",
+"images/flat/band-shoulder-external-rotation-peak.webp"
+],
+"sourceSha": [
+"8da321dcb0e74c40",
+"67e552dc9242c8e6"
+]
+},
+"banded-adductor-stretch": {
+"files": [
+"full/banded-adductor-stretch-a.webp"
+],
+"source": [
+"images/flat/banded-adductor-stretch-main.webp"
+],
+"sourceSha": [
+"7cd51e134c7bc14a"
+]
+},
+"banded-ankle-stretch": {
+"files": [
+"full/banded-ankle-stretch-a.webp"
+],
+"source": [
+"images/flat/banded-ankle-stretch-main.webp"
+],
+"sourceSha": [
+"8a9767c32278b530"
+]
+},
+"banded-calf-stretch": {
+"files": [
+"full/banded-calf-stretch-a.webp"
+],
+"source": [
+"images/flat/banded-calf-stretch-main.webp"
+],
+"sourceSha": [
+"02ba41a86d0c28e9"
+]
+},
+"banded-chest-stretch": {
+"files": [
+"full/banded-chest-stretch-a.webp"
+],
+"source": [
+"images/flat/banded-chest-stretch-main.webp"
+],
+"sourceSha": [
+"c9e1a3b75ab036ad"
+]
+},
+"banded-clamshell": {
+"files": [
+"full/banded-clamshell-a.webp",
+"full/banded-clamshell-b.webp"
+],
+"source": [
+"images/flat/banded-clamshell-start.webp",
+"images/flat/banded-clamshell-peak.webp"
+],
+"sourceSha": [
+"4b3ca7d88abc2c71",
+"893f8b0ca81247b2"
+]
+},
+"banded-figure-4-stretch": {
+"files": [
+"full/banded-figure-4-stretch-a.webp"
+],
+"source": [
+"images/flat/banded-figure-4-stretch-main.webp"
+],
+"sourceSha": [
+"594abad78278514a"
+]
+},
+"banded-fire-hydrant": {
+"files": [
+"full/banded-fire-hydrant-a.webp",
+"full/banded-fire-hydrant-b.webp"
+],
+"source": [
+"images/flat/banded-fire-hydrant-start.webp",
+"images/flat/banded-fire-hydrant-peak.webp"
+],
+"sourceSha": [
+"c6827afd117ab33e",
+"b98026a5862dd081"
+]
+},
+"banded-glute-bridge": {
+"files": [
+"full/banded-glute-bridge-a.webp",
+"full/banded-glute-bridge-b.webp"
+],
+"source": [
+"images/flat/banded-glute-bridge-start.webp",
+"images/flat/banded-glute-bridge-peak.webp"
+],
+"sourceSha": [
+"ec558a2b3403e8c0",
+"b7e18c750fb9cfdd"
+]
+},
+"banded-good-morning": {
+"files": [
+"full/banded-good-morning-a.webp",
+"full/banded-good-morning-b.webp"
+],
+"source": [
+"images/flat/banded-good-morning-start.webp",
+"images/flat/banded-good-morning-peak.webp"
+],
+"sourceSha": [
+"c1d74d71d967ff12",
+"27a28f873f8825ad"
+]
+},
+"banded-hamstring-stretch": {
+"files": [
+"full/banded-hamstring-stretch-a.webp"
+],
+"source": [
+"images/flat/banded-hamstring-stretch-main.webp"
+],
+"sourceSha": [
+"f2b40fcb9c894380"
+]
+},
+"banded-hip-thrust": {
+"files": [
+"full/banded-hip-thrust-a.webp",
+"full/banded-hip-thrust-b.webp"
+],
+"source": [
+"images/flat/banded-hip-thrust-start.webp",
+"images/flat/banded-hip-thrust-peak.webp"
+],
+"sourceSha": [
+"a0fe451fb6f5eb9f",
+"a8c30589391cc3e1"
+]
+},
+"banded-it-band-stretch": {
+"files": [
+"full/banded-it-band-stretch-a.webp"
+],
+"source": [
+"images/flat/banded-it-band-stretch-main.webp"
+],
+"sourceSha": [
+"aec594060de1cdf8"
+]
+},
+"banded-kneeling-hip-thrust": {
+"files": [
+"full/banded-kneeling-hip-thrust-a.webp",
+"full/banded-kneeling-hip-thrust-b.webp"
+],
+"source": [
+"images/flat/banded-kneeling-hip-thrust-start.webp",
+"images/flat/banded-kneeling-hip-thrust-peak.webp"
+],
+"sourceSha": [
+"0b0a7d03a16c8011",
+"7638a7779b1959a7"
+]
+},
+"banded-lat-stretch": {
+"files": [
+"full/banded-lat-stretch-a.webp"
+],
+"source": [
+"images/flat/banded-lat-stretch-main.webp"
+],
+"sourceSha": [
+"f5a16f35e253ef65"
+]
+},
+"banded-lateral-walk": {
+"files": [
+"full/banded-lateral-walk-a.webp",
+"full/banded-lateral-walk-b.webp"
+],
+"source": [
+"images/flat/banded-lateral-walk-start.webp",
+"images/flat/banded-lateral-walk-peak.webp"
+],
+"sourceSha": [
+"d476edd309fd1bf5",
+"dc24187db3711129"
+]
+},
+"banded-overhead-press": {
+"files": [
+"full/banded-overhead-press-a.webp",
+"full/banded-overhead-press-b.webp"
+],
+"source": [
+"images/flat/banded-overhead-press-start.webp",
+"images/flat/banded-overhead-press-peak.webp"
+],
+"sourceSha": [
+"3851c47add0bbd8b",
+"4f0149af23541b36"
+]
+},
+"banded-pallof-press": {
+"files": [
+"full/banded-pallof-press-a.webp",
+"full/banded-pallof-press-b.webp"
+],
+"source": [
+"images/flat/banded-pallof-press-start.webp",
+"images/flat/banded-pallof-press-peak.webp"
+],
+"sourceSha": [
+"621cf743c6e399c7",
+"035fc270954ae447"
+]
+},
+"banded-push-up": {
+"files": [
+"full/banded-push-up-a.webp",
+"full/banded-push-up-b.webp"
+],
+"source": [
+"images/flat/banded-push-up-start.webp",
+"images/flat/banded-push-up-peak.webp"
+],
+"sourceSha": [
+"5a7ac3ed88a0c169",
+"6a00543854ba6a27"
+]
+},
+"banded-rear-delt-stretch": {
+"files": [
+"full/banded-rear-delt-stretch-a.webp"
+],
+"source": [
+"images/flat/banded-rear-delt-stretch-main.webp"
+],
+"sourceSha": [
+"3ad869daf33367d4"
+]
+},
+"banded-romanian-deadlift": {
+"files": [
+"full/banded-romanian-deadlift-a.webp",
+"full/banded-romanian-deadlift-b.webp"
+],
+"source": [
+"images/flat/banded-romanian-deadlift-start.webp",
+"images/flat/banded-romanian-deadlift-peak.webp"
+],
+"sourceSha": [
+"7f1a3de9fc4c2f76",
+"99c6465db9eba647"
+]
+},
+"banded-seated-hip-abduction": {
+"files": [
+"full/banded-seated-hip-abduction-a.webp",
+"full/banded-seated-hip-abduction-b.webp"
+],
+"source": [
+"images/flat/banded-seated-hip-abduction-start.webp",
+"images/flat/banded-seated-hip-abduction-peak.webp"
+],
+"sourceSha": [
+"099fe555ba078f94",
+"200244ea739f26ef"
+]
+},
+"banded-shoulder-stretch": {
+"files": [
+"full/banded-shoulder-stretch-a.webp"
+],
+"source": [
+"images/flat/banded-shoulder-stretch-main.webp"
+],
+"sourceSha": [
+"8d18681cde96567e"
+]
+},
+"banded-squat": {
+"files": [
+"full/banded-squat-a.webp",
+"full/banded-squat-b.webp"
+],
+"source": [
+"images/flat/banded-squat-start.webp",
+"images/flat/banded-squat-peak.webp"
+],
+"sourceSha": [
+"75dad761dcf141b6",
+"6ededba009b554b7"
+]
+},
+"banded-standing-curl": {
+"files": [
+"full/banded-standing-curl-a.webp",
+"full/banded-standing-curl-b.webp"
+],
+"source": [
+"images/flat/banded-standing-curl-start.webp",
+"images/flat/banded-standing-curl-peak.webp"
+],
+"sourceSha": [
+"9d45e8582de37684",
+"be1bfab495f307d2"
+]
+},
+"banded-standing-hip-abduction": {
+"files": [
+"full/banded-standing-hip-abduction-a.webp",
+"full/banded-standing-hip-abduction-b.webp"
+],
+"source": [
+"images/flat/banded-standing-hip-abduction-start.webp",
+"images/flat/banded-standing-hip-abduction-peak.webp"
+],
+"sourceSha": [
+"71551621233d9811",
+"ec040dad771bf7b9"
+]
+},
+"banded-standing-hip-adduction": {
+"files": [
+"full/banded-standing-hip-adduction-a.webp",
+"full/banded-standing-hip-adduction-b.webp"
+],
+"source": [
+"images/flat/banded-standing-hip-adduction-start.webp",
+"images/flat/banded-standing-hip-adduction-peak.webp"
+],
+"sourceSha": [
+"a107ef4b17ed80e0",
+"45356129991f2f29"
+]
+},
+"banded-standing-row": {
+"files": [
+"full/banded-standing-row-a.webp",
+"full/banded-standing-row-b.webp"
+],
+"source": [
+"images/flat/banded-standing-row-start.webp",
+"images/flat/banded-standing-row-peak.webp"
+],
+"sourceSha": [
+"8d1d295d2e517be6",
+"7283e53373637e0a"
+]
+},
+"banded-sumo-walk": {
+"files": [
+"full/banded-sumo-walk-a.webp",
+"full/banded-sumo-walk-b.webp"
+],
+"source": [
+"images/flat/banded-sumo-walk-start.webp",
+"images/flat/banded-sumo-walk-peak.webp"
+],
+"sourceSha": [
+"3f43fdc5ff427cc0",
+"b79268234f9c13ac"
+]
+},
+"banded-terminal-knee-extension": {
+"files": [
+"full/banded-terminal-knee-extension-a.webp",
+"full/banded-terminal-knee-extension-b.webp"
+],
+"source": [
+"images/flat/banded-terminal-knee-extension-start.webp",
+"images/flat/banded-terminal-knee-extension-peak.webp"
+],
+"sourceSha": [
+"a421d986f8f14188",
+"061bf7f80df15d8f"
+]
+},
+"banded-triceps-stretch": {
+"files": [
+"full/banded-triceps-stretch-a.webp"
+],
+"source": [
+"images/flat/banded-triceps-stretch-main.webp"
+],
+"sourceSha": [
+"ebb4c7da8a2ca00e"
+]
+},
+"barbell-ab-rollout": {
+"files": [
+"full/barbell-ab-rollout-a.webp",
+"full/barbell-ab-rollout-b.webp"
+],
+"source": [
+"images/flat/barbell-ab-rollout-start.webp",
+"images/flat/barbell-ab-rollout-peak.webp"
+],
+"sourceSha": [
+"74904357f6a9aee7",
+"8565d5f2e598381a"
+]
+},
+"barbell-box-squat": {
+"files": [
+"full/barbell-box-squat-a.webp",
+"full/barbell-box-squat-b.webp"
+],
+"source": [
+"images/flat/barbell-box-squat-start.webp",
+"images/flat/barbell-box-squat-peak.webp"
+],
+"sourceSha": [
+"f9412da81915586d",
+"c3f3ff764c2148a8"
+]
+},
+"barbell-bulgarian-split-squat": {
+"files": [
+"full/barbell-bulgarian-split-squat-a.webp",
+"full/barbell-bulgarian-split-squat-b.webp"
+],
+"source": [
+"images/flat/barbell-bulgarian-split-squat-start.webp",
+"images/flat/barbell-bulgarian-split-squat-peak.webp"
+],
+"sourceSha": [
+"f9275c5c30da1ecf",
+"d9cdf70fddb1f7aa"
+]
+},
+"barbell-calf-raise": {
+"files": [
+"full/barbell-calf-raise-a.webp",
+"full/barbell-calf-raise-b.webp"
+],
+"source": [
+"images/flat/barbell-calf-raise-start.webp",
+"images/flat/barbell-calf-raise-peak.webp"
+],
+"sourceSha": [
+"bad8cdbce14b17ea",
+"d096a921961306b3"
+]
+},
+"barbell-curl": {
+"files": [
+"full/barbell-curl-a.webp",
+"full/barbell-curl-b.webp"
+],
+"source": [
+"images/flat/barbell-curl-start.webp",
+"images/flat/barbell-curl-peak.webp"
+],
+"sourceSha": [
+"46996e2bf0a22696",
+"1eef7447817995ae"
+]
+},
+"barbell-front-raise": {
+"files": [
+"full/barbell-front-raise-a.webp",
+"full/barbell-front-raise-b.webp"
+],
+"source": [
+"images/flat/barbell-front-raise-start.webp",
+"images/flat/barbell-front-raise-peak.webp"
+],
+"sourceSha": [
+"63a53098f80c7704",
+"828dded548456af1"
+]
+},
+"barbell-glute-bridge": {
+"files": [
+"full/barbell-glute-bridge-a.webp",
+"full/barbell-glute-bridge-b.webp"
+],
+"source": [
+"images/flat/barbell-glute-bridge-start.webp",
+"images/flat/barbell-glute-bridge-peak.webp"
+],
+"sourceSha": [
+"8d3cadecf6170d0d",
+"6569e097c2117c37"
+]
+},
+"barbell-isometric-squat-hold": {
+"files": [
+"full/barbell-isometric-squat-hold-a.webp"
+],
+"source": [
+"images/flat/barbell-isometric-squat-hold-main.webp"
+],
+"sourceSha": [
+"d7a6f4a07cd45727"
+]
+},
+"barbell-lunge": {
+"files": [
+"full/barbell-lunge-a.webp",
+"full/barbell-lunge-b.webp"
+],
+"source": [
+"images/flat/barbell-lunge-start.webp",
+"images/flat/barbell-lunge-peak.webp"
+],
+"sourceSha": [
+"059cbe36d2417ee7",
+"d9b2f3159bf40380"
+]
+},
+"barbell-overhead-extension": {
+"files": [
+"full/barbell-overhead-extension-a.webp",
+"full/barbell-overhead-extension-b.webp"
+],
+"source": [
+"images/flat/barbell-overhead-extension-start.webp",
+"images/flat/barbell-overhead-extension-peak.webp"
+],
+"sourceSha": [
+"8b0b95fda1e20d17",
+"ff743bbc6619d057"
+]
+},
+"barbell-preacher-curl": {
+"files": [
+"full/barbell-preacher-curl-a.webp",
+"full/barbell-preacher-curl-b.webp"
+],
+"source": [
+"images/flat/barbell-preacher-curl-start.webp",
+"images/flat/barbell-preacher-curl-peak.webp"
+],
+"sourceSha": [
+"3d874994fd9da1d1",
+"c7b57033fd69fc77"
+]
+},
+"barbell-pullover": {
+"files": [
+"full/barbell-pullover-a.webp",
+"full/barbell-pullover-b.webp"
+],
+"source": [
+"images/flat/barbell-pullover-start.webp",
+"images/flat/barbell-pullover-peak.webp"
+],
+"sourceSha": [
+"c3f037dc1c677cdb",
+"517548f5fb33095d"
+]
+},
+"barbell-rear-delt-row": {
+"files": [
+"full/barbell-rear-delt-row-a.webp",
+"full/barbell-rear-delt-row-b.webp"
+],
+"source": [
+"images/flat/barbell-rear-delt-row-start.webp",
+"images/flat/barbell-rear-delt-row-peak.webp"
+],
+"sourceSha": [
+"4da88a128cccf212",
+"6dfa962ec0eaeb2f"
+]
+},
+"barbell-reverse-lunge": {
+"files": [
+"full/barbell-reverse-lunge-a.webp",
+"full/barbell-reverse-lunge-b.webp"
+],
+"source": [
+"images/flat/barbell-reverse-lunge-start.webp",
+"images/flat/barbell-reverse-lunge-peak.webp"
+],
+"sourceSha": [
+"2bc84fa579407d7b",
+"d70865bfd7a76fe6"
+]
+},
+"barbell-row": {
+"files": [
+"full/barbell-row-a.webp",
+"full/barbell-row-b.webp"
+],
+"source": [
+"images/flat/barbell-row-start.webp",
+"images/flat/barbell-row-peak.webp"
+],
+"sourceSha": [
+"c16991dc8f4ff4cf",
+"20a9acc8e7f5ef50"
+]
+},
+"barbell-wrist-curl": {
+"files": [
+"full/barbell-wrist-curl-a.webp",
+"full/barbell-wrist-curl-b.webp"
+],
+"source": [
+"images/flat/barbell-wrist-curl-start.webp",
+"images/flat/barbell-wrist-curl-peak.webp"
+],
+"sourceSha": [
+"850c3bc17fbabb32",
+"ee12921ffc7c4859"
+]
+},
+"barbell-zercher-hold": {
+"files": [
+"full/barbell-zercher-hold-a.webp"
+],
+"source": [
+"images/flat/barbell-zercher-hold-main.webp"
+],
+"sourceSha": [
+"26aea3abdc9d2512"
+]
+},
+"barbell-zercher-squat-hold": {
+"files": [
+"full/barbell-zercher-squat-hold-a.webp"
+],
+"source": [
+"images/flat/barbell-zercher-squat-hold-main.webp"
+],
+"sourceSha": [
+"81bb1efbea017a60"
+]
+},
+"battle-rope-double-slam": {
+"files": [
+"full/battle-rope-double-slam-a.webp",
+"full/battle-rope-double-slam-b.webp"
+],
+"source": [
+"images/flat/battle-rope-double-slam-start.webp",
+"images/flat/battle-rope-double-slam-peak.webp"
+],
+"sourceSha": [
+"027de6616f77a5f0",
+"24b0c4fa02a5089d"
+]
+},
+"battle-ropes": {
+"files": [
+"full/battle-ropes-a.webp"
+],
+"source": [
+"images/flat/battle-ropes-main.webp"
+],
+"sourceSha": [
+"933120551f3b84d1"
+]
+},
+"bear-crawl": {
+"files": [
+"full/bear-crawl-a.webp",
+"full/bear-crawl-b.webp"
+],
+"source": [
+"images/flat/bear-crawl-start.webp",
+"images/flat/bear-crawl-peak.webp"
+],
+"sourceSha": [
+"818e4a00af958de7",
+"33251df4ef5658cc"
+]
+},
+"bear-plank-hold": {
+"files": [
+"full/bear-plank-hold-a.webp"
+],
+"source": [
+"images/flat/bear-plank-hold-main.webp"
+],
+"sourceSha": [
+"c7673a209fcc55f8"
+]
+},
+"behind-the-back-barbell-shrug": {
+"files": [
+"full/behind-the-back-barbell-shrug-a.webp",
+"full/behind-the-back-barbell-shrug-b.webp"
+],
+"source": [
+"images/flat/behind-the-back-barbell-shrug-start.webp",
+"images/flat/behind-the-back-barbell-shrug-peak.webp"
+],
+"sourceSha": [
+"0861844c465e282d",
+"7f6396e1501c6387"
+]
+},
+"behind-the-neck-lat-pulldown": {
+"files": [
+"full/behind-the-neck-lat-pulldown-a.webp",
+"full/behind-the-neck-lat-pulldown-b.webp"
+],
+"source": [
+"images/flat/behind-the-neck-lat-pulldown-start.webp",
+"images/flat/behind-the-neck-lat-pulldown-peak.webp"
+],
+"sourceSha": [
+"b4e0d189bcbb8b8b",
+"7220f4d8d9dfbcf4"
+]
+},
+"behind-the-neck-press": {
+"files": [
+"full/behind-the-neck-press-a.webp",
+"full/behind-the-neck-press-b.webp"
+],
+"source": [
+"images/flat/behind-the-neck-press-start.webp",
+"images/flat/behind-the-neck-press-peak.webp"
+],
+"sourceSha": [
+"3f9a3451ec4288f2",
+"afb7c5c53d74a341"
+]
+},
+"behind-the-neck-pull-ups": {
+"files": [
+"full/behind-the-neck-pull-ups-a.webp",
+"full/behind-the-neck-pull-ups-b.webp"
+],
+"source": [
+"images/flat/behind-the-neck-pull-ups-start.webp",
+"images/flat/behind-the-neck-pull-ups-peak.webp"
+],
+"sourceSha": [
+"731ab133dfc60f12",
+"2acf2a695d649d4a"
+]
+},
+"bench-adductor-stretch": {
+"files": [
+"full/bench-adductor-stretch-a.webp"
+],
+"source": [
+"images/flat/bench-adductor-stretch-main.webp"
+],
+"sourceSha": [
+"10f0a760a1f342d2"
+]
+},
+"bench-ankle-stretch": {
+"files": [
+"full/bench-ankle-stretch-a.webp"
+],
+"source": [
+"images/flat/bench-ankle-stretch-main.webp"
+],
+"sourceSha": [
+"b4ac2674fbc38daf"
+]
+},
+"bench-bulgarian-split-stretch": {
+"files": [
+"full/bench-bulgarian-split-stretch-a.webp"
+],
+"source": [
+"images/flat/bench-bulgarian-split-stretch-main.webp"
+],
+"sourceSha": [
+"340da89d65b41437"
+]
+},
+"bench-calf-stretch": {
+"files": [
+"full/bench-calf-stretch-a.webp"
+],
+"source": [
+"images/flat/bench-calf-stretch-main.webp"
+],
+"sourceSha": [
+"0f7388bb3954a9bb"
+]
+},
+"bench-chest-stretch": {
+"files": [
+"full/bench-chest-stretch-a.webp"
+],
+"source": [
+"images/flat/bench-chest-stretch-main.webp"
+],
+"sourceSha": [
+"df5620465370033d"
+]
+},
+"bench-childs-pose": {
+"files": [
+"full/bench-childs-pose-a.webp"
+],
+"source": [
+"images/flat/bench-childs-pose-main.webp"
+],
+"sourceSha": [
+"56c8c2f58fdf01ef"
+]
+},
+"bench-couch-stretch": {
+"files": [
+"full/bench-couch-stretch-a.webp"
+],
+"source": [
+"images/flat/bench-couch-stretch-main.webp"
+],
+"sourceSha": [
+"b87aa8da9cd2abe2"
+]
+},
+"bench-decline-plank-hold": {
+"files": [
+"full/bench-decline-plank-hold-a.webp"
+],
+"source": [
+"images/flat/bench-decline-plank-hold-main.webp"
+],
+"sourceSha": [
+"b3889b943ac54608"
+]
+},
+"bench-dips": {
+"files": [
+"full/bench-dips-a.webp",
+"full/bench-dips-b.webp"
+],
+"source": [
+"images/flat/bench-dips-start.webp",
+"images/flat/bench-dips-peak.webp"
+],
+"sourceSha": [
+"9626d645cef8b7a1",
+"cf1d0af0169cf7e6"
+]
+},
+"bench-figure-4-glute-stretch": {
+"files": [
+"full/bench-figure-4-glute-stretch-a.webp"
+],
+"source": [
+"images/flat/bench-figure-4-glute-stretch-main.webp"
+],
+"sourceSha": [
+"cc29728efedbc4a0"
+]
+},
+"bench-hamstring-stretch": {
+"files": [
+"full/bench-hamstring-stretch-a.webp"
+],
+"source": [
+"images/flat/bench-hamstring-stretch-main.webp"
+],
+"sourceSha": [
+"8d7f25176888c393"
+]
+},
+"bench-hollow-hold": {
+"files": [
+"full/bench-hollow-hold-a.webp"
+],
+"source": [
+"images/flat/bench-hollow-hold-main.webp"
+],
+"sourceSha": [
+"b9c0c1960b2b769f"
+]
+},
+"bench-lat-stretch": {
+"files": [
+"full/bench-lat-stretch-a.webp"
+],
+"source": [
+"images/flat/bench-lat-stretch-main.webp"
+],
+"sourceSha": [
+"6d3a5eefce963bc4"
+]
+},
+"bench-leg-pull-in": {
+"files": [
+"full/bench-leg-pull-in-a.webp",
+"full/bench-leg-pull-in-b.webp"
+],
+"source": [
+"images/flat/bench-leg-pull-in-start.webp",
+"images/flat/bench-leg-pull-in-peak.webp"
+],
+"sourceSha": [
+"945966bca1394b30",
+"25aee472ee081e14"
+]
+},
+"bench-press": {
+"files": [
+"full/bench-press-a.webp",
+"full/bench-press-b.webp"
+],
+"source": [
+"images/flat/bench-press-start.webp",
+"images/flat/bench-press-peak.webp"
+],
+"sourceSha": [
+"a14c6cf318723633",
+"8d1a88d3e497c87e"
+]
+},
+"bench-pull": {
+"files": [
+"full/bench-pull-a.webp",
+"full/bench-pull-b.webp"
+],
+"source": [
+"images/flat/bench-pull-start.webp",
+"images/flat/bench-pull-peak.webp"
+],
+"sourceSha": [
+"e41c30ef35659366",
+"3555de0a411867c3"
+]
+},
+"bent-arm-barbell-pullover": {
+"files": [
+"full/bent-arm-barbell-pullover-a.webp",
+"full/bent-arm-barbell-pullover-b.webp"
+],
+"source": [
+"images/flat/bent-arm-barbell-pullover-start.webp",
+"images/flat/bent-arm-barbell-pullover-peak.webp"
+],
+"sourceSha": [
+"2b567fee084cd793",
+"4072eebf8b135616"
+]
+},
+"bent-arm-ez-bar-pullover": {
+"files": [
+"full/bent-arm-ez-bar-pullover-a.webp",
+"full/bent-arm-ez-bar-pullover-b.webp"
+],
+"source": [
+"images/flat/bent-arm-ez-bar-pullover-start.webp",
+"images/flat/bent-arm-ez-bar-pullover-peak.webp"
+],
+"sourceSha": [
+"0ae727a5c3d2d240",
+"78e12344fc8238f6"
+]
+},
+"bent-knee-copenhagen-raises": {
+"files": [
+"full/bent-knee-copenhagen-raises-a.webp",
+"full/bent-knee-copenhagen-raises-b.webp"
+],
+"source": [
+"images/flat/bent-knee-copenhagen-raises-start.webp",
+"images/flat/bent-knee-copenhagen-raises-peak.webp"
+],
+"sourceSha": [
+"35ee940d90bfefbf",
+"0eddf21df74786c1"
+]
+},
+"bent-over-db-row": {
+"files": [
+"full/bent-over-db-row-a.webp",
+"full/bent-over-db-row-b.webp"
+],
+"source": [
+"images/flat/bent-over-db-row-start.webp",
+"images/flat/bent-over-db-row-peak.webp"
+],
+"sourceSha": [
+"5ad5b385a0a04032",
+"6aba2902abc586f0"
+]
+},
+"bent-over-ez-bar-row": {
+"files": [
+"full/bent-over-ez-bar-row-a.webp",
+"full/bent-over-ez-bar-row-b.webp"
+],
+"source": [
+"images/flat/bent-over-ez-bar-row-start.webp",
+"images/flat/bent-over-ez-bar-row-peak.webp"
+],
+"sourceSha": [
+"13618657b2eaaaf0",
+"ecfc9b501501c704"
+]
+},
+"bicep-curl": {
+"files": [
+"full/bicep-curl-a.webp",
+"full/bicep-curl-b.webp"
+],
+"source": [
+"images/flat/bicep-curl-start.webp",
+"images/flat/bicep-curl-peak.webp"
+],
+"sourceSha": [
+"2b52acb61baa863b",
+"c5559d4ae871d1cd"
+]
+},
+"bicycle-crunch": {
+"files": [
+"full/bicycle-crunch-a.webp",
+"full/bicycle-crunch-b.webp"
+],
+"source": [
+"images/flat/bicycle-crunch-start.webp",
+"images/flat/bicycle-crunch-peak.webp"
+],
+"sourceSha": [
+"3f78f0ace39951b1",
+"a9e644eac66fd8a8"
+]
+},
+"bird-dog": {
+"files": [
+"full/bird-dog-a.webp",
+"full/bird-dog-b.webp"
+],
+"source": [
+"images/flat/bird-dog-start.webp",
+"images/flat/bird-dog-peak.webp"
+],
+"sourceSha": [
+"ec53796fbd6c4eff",
+"456923f6894e9737"
+]
+},
+"bird-dog-hold": {
+"files": [
+"full/bird-dog-hold-a.webp"
+],
+"source": [
+"images/flat/bird-dog-hold-main.webp"
+],
+"sourceSha": [
+"456923f6894e9737"
+]
+},
+"boat-pose": {
+"files": [
+"full/boat-pose-a.webp"
+],
+"source": [
+"images/flat/boat-pose-main.webp"
+],
+"sourceSha": [
+"7103d91634180cf3"
+]
+},
+"bodyweight-calf-raise": {
+"files": [
+"full/bodyweight-calf-raise-a.webp",
+"full/bodyweight-calf-raise-b.webp"
+],
+"source": [
+"images/flat/bodyweight-calf-raise-start.webp",
+"images/flat/bodyweight-calf-raise-peak.webp"
+],
+"sourceSha": [
+"970b19916ab5c719",
+"e10935c701e7eee2"
+]
+},
+"bodyweight-good-morning": {
+"files": [
+"full/bodyweight-good-morning-a.webp",
+"full/bodyweight-good-morning-b.webp"
+],
+"source": [
+"images/flat/bodyweight-good-morning-start.webp",
+"images/flat/bodyweight-good-morning-peak.webp"
+],
+"sourceSha": [
+"e559b3159bc80491",
+"5a33f09ea9efa3de"
+]
+},
+"bodyweight-lateral-raise": {
+"files": [
+"full/bodyweight-lateral-raise-a.webp",
+"full/bodyweight-lateral-raise-b.webp"
+],
+"source": [
+"images/flat/bodyweight-lateral-raise-start.webp",
+"images/flat/bodyweight-lateral-raise-peak.webp"
+],
+"sourceSha": [
+"e8905f98ed3fcd76",
+"d75695eb43edea51"
+]
+},
+"bodyweight-overhead-press": {
+"files": [
+"full/bodyweight-overhead-press-a.webp",
+"full/bodyweight-overhead-press-b.webp"
+],
+"source": [
+"images/flat/bodyweight-overhead-press-start.webp",
+"images/flat/bodyweight-overhead-press-peak.webp"
+],
+"sourceSha": [
+"dc494448cbcad79f",
+"acacbdd0982ce0b6"
+]
+},
+"bodyweight-reverse-lunge": {
+"files": [
+"full/bodyweight-reverse-lunge-a.webp",
+"full/bodyweight-reverse-lunge-b.webp"
+],
+"source": [
+"images/flat/bodyweight-reverse-lunge-start.webp",
+"images/flat/bodyweight-reverse-lunge-peak.webp"
+],
+"sourceSha": [
+"3d3223a0cda0a6bc",
+"2ee8cefd72cc0ffe"
+]
+},
+"bodyweight-squat": {
+"files": [
+"full/bodyweight-squat-a.webp",
+"full/bodyweight-squat-b.webp"
+],
+"source": [
+"images/flat/bodyweight-squat-start.webp",
+"images/flat/bodyweight-squat-peak.webp"
+],
+"sourceSha": [
+"4a60f7025c29ef52",
+"d06462ba7470ff34"
+]
+},
+"bow-pose": {
+"files": [
+"full/bow-pose-a.webp"
+],
+"source": [
+"images/flat/bow-pose-main.webp"
+],
+"sourceSha": [
+"cd02ffab11826185"
+]
+},
+"box-jump": {
+"files": [
+"full/box-jump-a.webp",
+"full/box-jump-b.webp"
+],
+"source": [
+"images/flat/box-jump-start.webp",
+"images/flat/box-jump-peak.webp"
+],
+"sourceSha": [
+"f4ccf54a89093d17",
+"3bc7ba653c0c5c11"
+]
+},
+"box-squat": {
+"files": [
+"full/box-squat-a.webp",
+"full/box-squat-b.webp"
+],
+"source": [
+"images/flat/box-squat-start.webp",
+"images/flat/box-squat-peak.webp"
+],
+"sourceSha": [
+"091c1c220c3b62e6",
+"f8adb0d892de1ed8"
+]
+},
+"bulgarian-split-squat": {
+"files": [
+"full/bulgarian-split-squat-a.webp",
+"full/bulgarian-split-squat-b.webp"
+],
+"source": [
+"images/flat/bulgarian-split-squat-start.webp",
+"images/flat/bulgarian-split-squat-peak.webp"
+],
+"sourceSha": [
+"1f4cab2db267269b",
+"d8a3ea5291af1bb8"
+]
+},
+"burpees": {
+"files": [
+"full/burpees-a.webp"
+],
+"source": [
+"images/flat/burpees-main.webp"
+],
+"sourceSha": [
+"a890425d2c1f1e34"
+]
+},
+"butterfly-stretch": {
+"files": [
+"full/butterfly-stretch-a.webp"
+],
+"source": [
+"images/flat/butterfly-stretch-main.webp"
+],
+"sourceSha": [
+"6741b048b4c8fd20"
+]
+},
+"cable-bent-over-row": {
+"files": [
+"full/cable-bent-over-row-a.webp",
+"full/cable-bent-over-row-b.webp"
+],
+"source": [
+"images/flat/cable-bent-over-row-start.webp",
+"images/flat/cable-bent-over-row-peak.webp"
+],
+"sourceSha": [
+"156fb8d7600634b5",
+"927fc9358b895ba4"
+]
+},
+"cable-chest-press": {
+"files": [
+"full/cable-chest-press-a.webp",
+"full/cable-chest-press-b.webp"
+],
+"source": [
+"images/flat/cable-chest-press-start.webp",
+"images/flat/cable-chest-press-peak.webp"
+],
+"sourceSha": [
+"d405308901d3ee06",
+"09516a0778c4a6e9"
+]
+},
+"cable-crunch": {
+"files": [
+"full/cable-crunch-a.webp",
+"full/cable-crunch-b.webp"
+],
+"source": [
+"images/flat/cable-crunch-start.webp",
+"images/flat/cable-crunch-peak.webp"
+],
+"sourceSha": [
+"af994f7379d9d711",
+"36b1aed14723ef8f"
+]
+},
+"cable-curl": {
+"files": [
+"full/cable-curl-a.webp",
+"full/cable-curl-b.webp"
+],
+"source": [
+"images/flat/cable-curl-start.webp",
+"images/flat/cable-curl-peak.webp"
+],
+"sourceSha": [
+"47e2105ffd033e89",
+"ac03dc50b5771498"
+]
+},
+"cable-external-rotation": {
+"files": [
+"full/cable-external-rotation-a.webp",
+"full/cable-external-rotation-b.webp"
+],
+"source": [
+"images/flat/cable-external-rotation-start.webp",
+"images/flat/cable-external-rotation-peak.webp"
+],
+"sourceSha": [
+"a58771b72d11b357",
+"7bac2be24cc270ca"
+]
+},
+"cable-fly": {
+"files": [
+"full/cable-fly-a.webp",
+"full/cable-fly-b.webp"
+],
+"source": [
+"images/flat/cable-fly-start.webp",
+"images/flat/cable-fly-peak.webp"
+],
+"sourceSha": [
+"b578214528bbd0e1",
+"38506016c2938c33"
+]
+},
+"cable-front-raise": {
+"files": [
+"full/cable-front-raise-a.webp",
+"full/cable-front-raise-b.webp"
+],
+"source": [
+"images/flat/cable-front-raise-start.webp",
+"images/flat/cable-front-raise-peak.webp"
+],
+"sourceSha": [
+"f6c24370e30a7c09",
+"93f02702f2e37b50"
+]
+},
+"cable-hammer-curl": {
+"files": [
+"full/cable-hammer-curl-a.webp",
+"full/cable-hammer-curl-b.webp"
+],
+"source": [
+"images/flat/cable-hammer-curl-start.webp",
+"images/flat/cable-hammer-curl-peak.webp"
+],
+"sourceSha": [
+"27e580b91b1e8dc7",
+"4e15c866a62e5b12"
+]
+},
+"cable-kickback": {
+"files": [
+"full/cable-kickback-a.webp",
+"full/cable-kickback-b.webp"
+],
+"source": [
+"images/flat/cable-kickback-start.webp",
+"images/flat/cable-kickback-peak.webp"
+],
+"sourceSha": [
+"9d6db17622407767",
+"5ad8846642b2f648"
+]
+},
+"cable-lateral-raise": {
+"files": [
+"full/cable-lateral-raise-a.webp",
+"full/cable-lateral-raise-b.webp"
+],
+"source": [
+"images/flat/cable-lateral-raise-start.webp",
+"images/flat/cable-lateral-raise-peak.webp"
+],
+"sourceSha": [
+"d5dcfe2f5cc95413",
+"e9a4a347c81a08f5"
+]
+},
+"cable-overhead-tricep-extension": {
+"files": [
+"full/cable-overhead-tricep-extension-a.webp",
+"full/cable-overhead-tricep-extension-b.webp"
+],
+"source": [
+"images/flat/cable-overhead-tricep-extension-start.webp",
+"images/flat/cable-overhead-tricep-extension-peak.webp"
+],
+"sourceSha": [
+"36896a5b569f99cf",
+"4fb20107a13b6f15"
+]
+},
+"cable-pallof-press": {
+"files": [
+"full/cable-pallof-press-a.webp",
+"full/cable-pallof-press-b.webp"
+],
+"source": [
+"images/flat/cable-pallof-press-start.webp",
+"images/flat/cable-pallof-press-peak.webp"
+],
+"sourceSha": [
+"494318098109b456",
+"e8bf702857070f0f"
+]
+},
+"cable-pull-through": {
+"files": [
+"full/cable-pull-through-a.webp",
+"full/cable-pull-through-b.webp"
+],
+"source": [
+"images/flat/cable-pull-through-start.webp",
+"images/flat/cable-pull-through-peak.webp"
+],
+"sourceSha": [
+"3f563ed6bb40c180",
+"e7540f8ef5fc4389"
+]
+},
+"cable-reverse-fly": {
+"files": [
+"full/cable-reverse-fly-a.webp",
+"full/cable-reverse-fly-b.webp"
+],
+"source": [
+"images/flat/cable-reverse-fly-start.webp",
+"images/flat/cable-reverse-fly-peak.webp"
+],
+"sourceSha": [
+"aaa2543d01533a39",
+"6ac3ddc4d0b47cc0"
+]
+},
+"cable-tricep-kickback": {
+"files": [
+"full/cable-tricep-kickback-a.webp",
+"full/cable-tricep-kickback-b.webp"
+],
+"source": [
+"images/flat/cable-tricep-kickback-start.webp",
+"images/flat/cable-tricep-kickback-peak.webp"
+],
+"sourceSha": [
+"73d687333c849904",
+"4fe18dd526318416"
+]
+},
+"cable-upright-row": {
+"files": [
+"full/cable-upright-row-a.webp",
+"full/cable-upright-row-b.webp"
+],
+"source": [
+"images/flat/cable-upright-row-start.webp",
+"images/flat/cable-upright-row-peak.webp"
+],
+"sourceSha": [
+"f70d76f0a6d4a88c",
+"104efb5ceb388746"
+]
+},
+"cable-wrist-curl": {
+"files": [
+"full/cable-wrist-curl-a.webp",
+"full/cable-wrist-curl-b.webp"
+],
+"source": [
+"images/flat/cable-wrist-curl-start.webp",
+"images/flat/cable-wrist-curl-peak.webp"
+],
+"sourceSha": [
+"7816f402c716f9df",
+"e4f9bae72bf537d0"
+]
+},
+"calf-raise-hold": {
+"files": [
+"full/calf-raise-hold-a.webp"
+],
+"source": [
+"images/flat/calf-raise-hold-main.webp"
+],
+"sourceSha": [
+"409b18962b8b502a"
+]
+},
+"camel-pose": {
+"files": [
+"full/camel-pose-a.webp"
+],
+"source": [
+"images/flat/camel-pose-main.webp"
+],
+"sourceSha": [
+"b2def2dfc1c5530a"
+]
+},
+"captains-chair-knee-raise": {
+"files": [
+"full/captains-chair-knee-raise-a.webp",
+"full/captains-chair-knee-raise-b.webp"
+],
+"source": [
+"images/flat/captains-chair-knee-raise-start.webp",
+"images/flat/captains-chair-knee-raise-peak.webp"
+],
+"sourceSha": [
+"864cecdc28397eb4",
+"ee2f364820a56619"
+]
+},
+"captains-chair-leg-raise": {
+"files": [
+"full/captains-chair-leg-raise-a.webp",
+"full/captains-chair-leg-raise-b.webp"
+],
+"source": [
+"images/flat/captains-chair-leg-raise-start.webp",
+"images/flat/captains-chair-leg-raise-peak.webp"
+],
+"sourceSha": [
+"22303a1d31c9da5f",
+"c7ca7e9105a546c1"
+]
+},
+"cat-cow": {
+"files": [
+"full/cat-cow-a.webp"
+],
+"source": [
+"images/flat/cat-cow-main.webp"
+],
+"sourceSha": [
+"04e1d17ecc2ce21c"
+]
+},
+"cat-stretch": {
+"files": [
+"full/cat-stretch-a.webp"
+],
+"source": [
+"images/flat/cat-stretch-main.webp"
+],
+"sourceSha": [
+"1d8e191ed64622e6"
+]
+},
+"chair-pose": {
+"files": [
+"full/chair-pose-a.webp"
+],
+"source": [
+"images/flat/chair-pose-main.webp"
+],
+"sourceSha": [
+"ab8cafacff363f1e"
+]
+},
+"cheat-curl": {
+"files": [
+"full/cheat-curl-a.webp",
+"full/cheat-curl-b.webp"
+],
+"source": [
+"images/flat/cheat-curl-start.webp",
+"images/flat/cheat-curl-peak.webp"
+],
+"sourceSha": [
+"46996e2bf0a22696",
+"1eef7447817995ae"
+]
+},
+"chest-press-machine": {
+"files": [
+"full/chest-press-machine-a.webp",
+"full/chest-press-machine-b.webp"
+],
+"source": [
+"images/flat/chest-press-machine-start.webp",
+"images/flat/chest-press-machine-peak.webp"
+],
+"sourceSha": [
+"a4a2f9bc5d9e101e",
+"8f3a2c93a9b07743"
+]
+},
+"chest-supported-db-row": {
+"files": [
+"full/chest-supported-db-row-a.webp",
+"full/chest-supported-db-row-b.webp"
+],
+"source": [
+"images/flat/chest-supported-db-row-start.webp",
+"images/flat/chest-supported-db-row-peak.webp"
+],
+"sourceSha": [
+"b4b4929774690b2d",
+"3edf04c1ce452de0"
+]
+},
+"chest-supported-dumbbell-shrug": {
+"files": [
+"full/chest-supported-dumbbell-shrug-a.webp",
+"full/chest-supported-dumbbell-shrug-b.webp"
+],
+"source": [
+"images/flat/chest-supported-dumbbell-shrug-start.webp",
+"images/flat/chest-supported-dumbbell-shrug-peak.webp"
+],
+"sourceSha": [
+"753fa80c6e49b138",
+"7c408aa3a24c8458"
+]
+},
+"chest-supported-kettlebell-row": {
+"files": [
+"full/chest-supported-kettlebell-row-a.webp",
+"full/chest-supported-kettlebell-row-b.webp"
+],
+"source": [
+"images/flat/chest-supported-kettlebell-row-start.webp",
+"images/flat/chest-supported-kettlebell-row-peak.webp"
+],
+"sourceSha": [
+"3111c3052ff745d0",
+"c206f3817fce5832"
+]
+},
+"chest-supported-machine-row": {
+"files": [
+"full/chest-supported-machine-row-a.webp",
+"full/chest-supported-machine-row-b.webp"
+],
+"source": [
+"images/flat/chest-supported-machine-row-start.webp",
+"images/flat/chest-supported-machine-row-peak.webp"
+],
+"sourceSha": [
+"86a5f29399ea0882",
+"6c989a4f4539d7b8"
+]
+},
+"chest-supported-smith-machine-row": {
+"files": [
+"full/chest-supported-smith-machine-row-a.webp",
+"full/chest-supported-smith-machine-row-b.webp"
+],
+"source": [
+"images/flat/chest-supported-smith-machine-row-start.webp",
+"images/flat/chest-supported-smith-machine-row-peak.webp"
+],
+"sourceSha": [
+"3969ce28ed22f19c",
+"586dfedecf5bd0ac"
+]
+},
+"childs-pose": {
+"files": [
+"full/childs-pose-a.webp"
+],
+"source": [
+"images/flat/childs-pose-main.webp"
+],
+"sourceSha": [
+"1501b8c4a9a1bb26"
+]
+},
+"chin-tuck-hold": {
+"files": [
+"full/chin-tuck-hold-a.webp"
+],
+"source": [
+"images/flat/chin-tuck-hold-main.webp"
+],
+"sourceSha": [
+"26f3c92f63f484b9"
+]
+},
+"chin-ups": {
+"files": [
+"full/chin-ups-a.webp",
+"full/chin-ups-b.webp"
+],
+"source": [
+"images/flat/chin-ups-start.webp",
+"images/flat/chin-ups-peak.webp"
+],
+"sourceSha": [
+"f4b755068366d3ab",
+"3246475a8bde7964"
+]
+},
+"clamshells": {
+"files": [
+"full/clamshells-a.webp",
+"full/clamshells-b.webp"
+],
+"source": [
+"images/flat/clamshells-start.webp",
+"images/flat/clamshells-peak.webp"
+],
+"sourceSha": [
+"4a82826e19a14941",
+"ffd6bce228153e58"
+]
+},
+"clamshells-hold": {
+"files": [
+"full/clamshells-hold-a.webp"
+],
+"source": [
+"images/flat/clamshells-hold-main.webp"
+],
+"sourceSha": [
+"ffd6bce228153e58"
+]
+},
+"clap-push-ups": {
+"files": [
+"full/clap-push-ups-a.webp",
+"full/clap-push-ups-b.webp"
+],
+"source": [
+"images/flat/clap-push-ups-start.webp",
+"images/flat/clap-push-ups-peak.webp"
+],
+"sourceSha": [
+"586e65b4af75abcd",
+"bc51b64f4b5b4b87"
+]
+},
+"clean": {
+"files": [
+"full/clean-a.webp",
+"full/clean-b.webp"
+],
+"source": [
+"images/flat/clean-start.webp",
+"images/flat/clean-peak.webp"
+],
+"sourceSha": [
+"46676d3d5d217611",
+"23725e708d3b598c"
+]
+},
+"clean-and-jerk": {
+"files": [
+"full/clean-and-jerk-a.webp",
+"full/clean-and-jerk-b.webp"
+],
+"source": [
+"images/flat/clean-and-jerk-start.webp",
+"images/flat/clean-and-jerk-peak.webp"
+],
+"sourceSha": [
+"95e0b781b18dbdc4",
+"75abc500349c6c0d"
+]
+},
+"close-grip-barbell-curl": {
+"files": [
+"full/close-grip-barbell-curl-a.webp",
+"full/close-grip-barbell-curl-b.webp"
+],
+"source": [
+"images/flat/close-grip-barbell-curl-start.webp",
+"images/flat/close-grip-barbell-curl-peak.webp"
+],
+"sourceSha": [
+"a151de2766db59aa",
+"44197545baa8137c"
+]
+},
+"close-grip-bench-press": {
+"files": [
+"full/close-grip-bench-press-a.webp",
+"full/close-grip-bench-press-b.webp"
+],
+"source": [
+"images/flat/close-grip-bench-press-start.webp",
+"images/flat/close-grip-bench-press-peak.webp"
+],
+"sourceSha": [
+"11bf151372ad6adb",
+"e2feef83caac3f03"
+]
+},
+"close-grip-db-bench-press": {
+"files": [
+"full/close-grip-db-bench-press-a.webp",
+"full/close-grip-db-bench-press-b.webp"
+],
+"source": [
+"images/flat/close-grip-db-bench-press-start.webp",
+"images/flat/close-grip-db-bench-press-peak.webp"
+],
+"sourceSha": [
+"dcea21d5dda735d0",
+"38a2aeafa986709c"
+]
+},
+"close-grip-ez-bar-bench-press": {
+"files": [
+"full/close-grip-ez-bar-bench-press-a.webp",
+"full/close-grip-ez-bar-bench-press-b.webp"
+],
+"source": [
+"images/flat/close-grip-ez-bar-bench-press-start.webp",
+"images/flat/close-grip-ez-bar-bench-press-peak.webp"
+],
+"sourceSha": [
+"5f0909f80e04e0b4",
+"7f4ab4f05035169b"
+]
+},
+"close-grip-ez-bar-curl": {
+"files": [
+"full/close-grip-ez-bar-curl-a.webp",
+"full/close-grip-ez-bar-curl-b.webp"
+],
+"source": [
+"images/flat/close-grip-ez-bar-curl-start.webp",
+"images/flat/close-grip-ez-bar-curl-peak.webp"
+],
+"sourceSha": [
+"f2cf3a67fb67f22e",
+"174f1b11c1a76220"
+]
+},
+"close-grip-incline-bench": {
+"files": [
+"full/close-grip-incline-bench-a.webp",
+"full/close-grip-incline-bench-b.webp"
+],
+"source": [
+"images/flat/close-grip-incline-bench-start.webp",
+"images/flat/close-grip-incline-bench-peak.webp"
+],
+"sourceSha": [
+"8c462e97bbb9edd8",
+"6801926ffebd1671"
+]
+},
+"close-grip-lat-pulldown": {
+"files": [
+"full/close-grip-lat-pulldown-a.webp",
+"full/close-grip-lat-pulldown-b.webp"
+],
+"source": [
+"images/flat/close-grip-lat-pulldown-start.webp",
+"images/flat/close-grip-lat-pulldown-peak.webp"
+],
+"sourceSha": [
+"86a782d9a59ea0c8",
+"b91590dd9a5388db"
+]
+},
+"close-grip-pull-ups": {
+"files": [
+"full/close-grip-pull-ups-a.webp",
+"full/close-grip-pull-ups-b.webp"
+],
+"source": [
+"images/flat/close-grip-pull-ups-start.webp",
+"images/flat/close-grip-pull-ups-peak.webp"
+],
+"sourceSha": [
+"c1999409e32b949b",
+"eb0d82fcb2ab5c5e"
+]
+},
+"close-grip-push-ups": {
+"files": [
+"full/close-grip-push-ups-a.webp",
+"full/close-grip-push-ups-b.webp"
+],
+"source": [
+"images/flat/close-grip-push-ups-start.webp",
+"images/flat/close-grip-push-ups-peak.webp"
+],
+"sourceSha": [
+"c467b452f506adbd",
+"2e6c58ac71ed6262"
+]
+},
+"close-stance-leg-press": {
+"files": [
+"full/close-stance-leg-press-a.webp",
+"full/close-stance-leg-press-b.webp"
+],
+"source": [
+"images/flat/close-stance-leg-press-start.webp",
+"images/flat/close-stance-leg-press-peak.webp"
+],
+"sourceSha": [
+"157e34f8c095a2f9",
+"84271d38404e6fd1"
+]
+},
+"cobra-stretch": {
+"files": [
+"full/cobra-stretch-a.webp"
+],
+"source": [
+"images/flat/cobra-stretch-main.webp"
+],
+"sourceSha": [
+"91a14d41910e0e39"
+]
+},
+"cocoons": {
+"files": [
+"full/cocoons-a.webp",
+"full/cocoons-b.webp"
+],
+"source": [
+"images/flat/cocoons-start.webp",
+"images/flat/cocoons-peak.webp"
+],
+"sourceSha": [
+"525104e883168046",
+"3df124def2a85f4c"
+]
+},
+"commando-pull-up": {
+"files": [
+"full/commando-pull-up-a.webp",
+"full/commando-pull-up-b.webp"
+],
+"source": [
+"images/flat/commando-pull-up-start.webp",
+"images/flat/commando-pull-up-peak.webp"
+],
+"sourceSha": [
+"da44736fd9aae8f5",
+"b8a3d3ff794f6b0a"
+]
+},
+"concentration-curl": {
+"files": [
+"full/concentration-curl-a.webp",
+"full/concentration-curl-b.webp"
+],
+"source": [
+"images/flat/concentration-curl-start.webp",
+"images/flat/concentration-curl-peak.webp"
+],
+"sourceSha": [
+"6b0a1027cc39cd74",
+"1629bcd7d5ae46c6"
+]
+},
+"copenhagen-plank": {
+"files": [
+"full/copenhagen-plank-a.webp"
+],
+"source": [
+"images/flat/copenhagen-plank-main.webp"
+],
+"sourceSha": [
+"c6e3b280a15fb191"
+]
+},
+"copenhagen-plank-raises": {
+"files": [
+"full/copenhagen-plank-raises-a.webp",
+"full/copenhagen-plank-raises-b.webp"
+],
+"source": [
+"images/flat/copenhagen-plank-raises-start.webp",
+"images/flat/copenhagen-plank-raises-peak.webp"
+],
+"sourceSha": [
+"8f788aca3291717f",
+"7b4c1200e0d8e2b9"
+]
+},
+"cossack-squat": {
+"files": [
+"full/cossack-squat-a.webp",
+"full/cossack-squat-b.webp"
+],
+"source": [
+"images/flat/cossack-squat-start.webp",
+"images/flat/cossack-squat-peak.webp"
+],
+"sourceSha": [
+"ab7ed2657e54ef8d",
+"cbff058899a5d714"
+]
+},
+"cow-face-pose": {
+"files": [
+"full/cow-face-pose-a.webp"
+],
+"source": [
+"images/flat/cow-face-pose-main.webp"
+],
+"sourceSha": [
+"1e03529d60e4aa58"
+]
+},
+"crab-dips": {
+"files": [
+"full/crab-dips-a.webp",
+"full/crab-dips-b.webp"
+],
+"source": [
+"images/flat/crab-dips-start.webp",
+"images/flat/crab-dips-peak.webp"
+],
+"sourceSha": [
+"2302c1ed615392c9",
+"2baa6c9fadca9af9"
+]
+},
+"crescent-lunge": {
+"files": [
+"full/crescent-lunge-a.webp"
+],
+"source": [
+"images/flat/crescent-lunge-main.webp"
+],
+"sourceSha": [
+"ddb7f3df958f07ad"
+]
+},
+"cross-body-crunch": {
+"files": [
+"full/cross-body-crunch-a.webp",
+"full/cross-body-crunch-b.webp"
+],
+"source": [
+"images/flat/cross-body-crunch-start.webp",
+"images/flat/cross-body-crunch-peak.webp"
+],
+"sourceSha": [
+"83d995d13033ece7",
+"485e05e1418b2b3e"
+]
+},
+"cross-body-hammer-curl": {
+"files": [
+"full/cross-body-hammer-curl-a.webp",
+"full/cross-body-hammer-curl-b.webp"
+],
+"source": [
+"images/flat/cross-body-hammer-curl-start.webp",
+"images/flat/cross-body-hammer-curl-peak.webp"
+],
+"sourceSha": [
+"3828fa503a2ce68f",
+"097e818246091dcc"
+]
+},
+"cross-body-shoulder-stretch": {
+"files": [
+"full/cross-body-shoulder-stretch-a.webp"
+],
+"source": [
+"images/flat/cross-body-shoulder-stretch-main.webp"
+],
+"sourceSha": [
+"f9f7d67cbcd4906a"
+]
+},
+"crow-pose": {
+"files": [
+"full/crow-pose-a.webp"
+],
+"source": [
+"images/flat/crow-pose-main.webp"
+],
+"sourceSha": [
+"e890fbe86872de4f"
+]
+},
+"crunches": {
+"files": [
+"full/crunches-a.webp",
+"full/crunches-b.webp"
+],
+"source": [
+"images/flat/crunches-start.webp",
+"images/flat/crunches-peak.webp"
+],
+"sourceSha": [
+"54aafb1a0490f6e6",
+"be9f8794c3a9b8a5"
+]
+},
+"cycling": {
+"files": [
+"full/cycling-a.webp"
+],
+"source": [
+"images/flat/cycling-main.webp"
+],
+"sourceSha": [
+"1c03e91886b44e1f"
+]
+},
+"dancer-pose": {
+"files": [
+"full/dancer-pose-a.webp"
+],
+"source": [
+"images/flat/dancer-pose-main.webp"
+],
+"sourceSha": [
+"efe3162821f8297e"
+]
+},
+"db-bench-press": {
+"files": [
+"full/db-bench-press-a.webp",
+"full/db-bench-press-b.webp"
+],
+"source": [
+"images/flat/db-bench-press-start.webp",
+"images/flat/db-bench-press-peak.webp"
+],
+"sourceSha": [
+"9cc699a60007158c",
+"78b09b52d0232235"
+]
+},
+"db-fly": {
+"files": [
+"full/db-fly-a.webp",
+"full/db-fly-b.webp"
+],
+"source": [
+"images/flat/db-fly-start.webp",
+"images/flat/db-fly-peak.webp"
+],
+"sourceSha": [
+"96baf9b89c98466d",
+"34e93e53f7024104"
+]
+},
+"db-goblet-squat": {
+"files": [
+"full/db-goblet-squat-a.webp",
+"full/db-goblet-squat-b.webp"
+],
+"source": [
+"images/flat/db-goblet-squat-start.webp",
+"images/flat/db-goblet-squat-peak.webp"
+],
+"sourceSha": [
+"fd80769365499f8e",
+"d177657c43a76292"
+]
+},
+"db-kickstand-deadlift": {
+"files": [
+"full/db-kickstand-deadlift-a.webp",
+"full/db-kickstand-deadlift-b.webp"
+],
+"source": [
+"images/flat/db-kickstand-deadlift-start.webp",
+"images/flat/db-kickstand-deadlift-peak.webp"
+],
+"sourceSha": [
+"ce719bb13085f34a",
+"9b1c141972be91ba"
+]
+},
+"db-lunge": {
+"files": [
+"full/db-lunge-a.webp",
+"full/db-lunge-b.webp"
+],
+"source": [
+"images/flat/db-lunge-start.webp",
+"images/flat/db-lunge-peak.webp"
+],
+"sourceSha": [
+"9aaa3e3983e2f8d7",
+"4cbc3dcac4878d07"
+]
+},
+"db-overhead-carry": {
+"files": [
+"full/db-overhead-carry-a.webp"
+],
+"source": [
+"images/flat/db-overhead-carry-main.webp"
+],
+"sourceSha": [
+"252d587de226430f"
+]
+},
+"db-preacher-curl": {
+"files": [
+"full/db-preacher-curl-a.webp",
+"full/db-preacher-curl-b.webp"
+],
+"source": [
+"images/flat/db-preacher-curl-start.webp",
+"images/flat/db-preacher-curl-peak.webp"
+],
+"sourceSha": [
+"5f993b60a43e4da6",
+"0fbb85e2bc15399b"
+]
+},
+"db-pullover": {
+"files": [
+"full/db-pullover-a.webp",
+"full/db-pullover-b.webp"
+],
+"source": [
+"images/flat/db-pullover-start.webp",
+"images/flat/db-pullover-peak.webp"
+],
+"sourceSha": [
+"9cf78bb9f1c28797",
+"b358fc5631cca912"
+]
+},
+"db-reverse-curl": {
+"files": [
+"full/db-reverse-curl-a.webp",
+"full/db-reverse-curl-b.webp"
+],
+"source": [
+"images/flat/db-reverse-curl-start.webp",
+"images/flat/db-reverse-curl-peak.webp"
+],
+"sourceSha": [
+"35d241f52428a7d2",
+"00a340f97e094bbe"
+]
+},
+"db-reverse-wrist-curl": {
+"files": [
+"full/db-reverse-wrist-curl-a.webp",
+"full/db-reverse-wrist-curl-b.webp"
+],
+"source": [
+"images/flat/db-reverse-wrist-curl-start.webp",
+"images/flat/db-reverse-wrist-curl-peak.webp"
+],
+"sourceSha": [
+"57298c7747590dab",
+"bd936dd299dda239"
+]
+},
+"db-shrug": {
+"files": [
+"full/db-shrug-a.webp",
+"full/db-shrug-b.webp"
+],
+"source": [
+"images/flat/db-shrug-start.webp",
+"images/flat/db-shrug-peak.webp"
+],
+"sourceSha": [
+"fb1c77873c4fa6e7",
+"f6cfe73d00c9787e"
+]
+},
+"db-skull-crusher": {
+"files": [
+"full/db-skull-crusher-a.webp",
+"full/db-skull-crusher-b.webp"
+],
+"source": [
+"images/flat/db-skull-crusher-start.webp",
+"images/flat/db-skull-crusher-peak.webp"
+],
+"sourceSha": [
+"cf0a894ca9fc6dc8",
+"788832229f97ae02"
+]
+},
+"db-somersault-squat": {
+"files": [
+"full/db-somersault-squat-a.webp",
+"full/db-somersault-squat-b.webp"
+],
+"source": [
+"images/flat/db-somersault-squat-start.webp",
+"images/flat/db-somersault-squat-peak.webp"
+],
+"sourceSha": [
+"3dd548f163205b3e",
+"7cdfd32801f258ae"
+]
+},
+"db-squat": {
+"files": [
+"full/db-squat-a.webp",
+"full/db-squat-b.webp"
+],
+"source": [
+"images/flat/db-squat-start.webp",
+"images/flat/db-squat-peak.webp"
+],
+"sourceSha": [
+"46a67c6ff1ad9f45",
+"d17901b294aca3aa"
+]
+},
+"db-step-up-to-balance": {
+"files": [
+"full/db-step-up-to-balance-a.webp",
+"full/db-step-up-to-balance-b.webp"
+],
+"source": [
+"images/flat/db-step-up-to-balance-start.webp",
+"images/flat/db-step-up-to-balance-peak.webp"
+],
+"sourceSha": [
+"fabc0e57df5a66bd",
+"4b9574bbd6818830"
+]
+},
+"db-sumo-squat": {
+"files": [
+"full/db-sumo-squat-a.webp",
+"full/db-sumo-squat-b.webp"
+],
+"source": [
+"images/flat/db-sumo-squat-start.webp",
+"images/flat/db-sumo-squat-peak.webp"
+],
+"sourceSha": [
+"301fdda768563ba7",
+"1689ebf77c4bcc03"
+]
+},
+"db-svend-press": {
+"files": [
+"full/db-svend-press-a.webp",
+"full/db-svend-press-b.webp"
+],
+"source": [
+"images/flat/db-svend-press-start.webp",
+"images/flat/db-svend-press-peak.webp"
+],
+"sourceSha": [
+"29e2ce55a2169b01",
+"70b3b80b9d484998"
+]
+},
+"dead-bug": {
+"files": [
+"full/dead-bug-a.webp",
+"full/dead-bug-b.webp"
+],
+"source": [
+"images/flat/dead-bug-start.webp",
+"images/flat/dead-bug-peak.webp"
+],
+"sourceSha": [
+"9fd217b722f1b496",
+"cd83d2f7aec12bfc"
+]
+},
+"dead-bug-hold": {
+"files": [
+"full/dead-bug-hold-a.webp"
+],
+"source": [
+"images/flat/dead-bug-hold-main.webp"
+],
+"sourceSha": [
+"cd83d2f7aec12bfc"
+]
+},
+"dead-hang": {
+"files": [
+"full/dead-hang-a.webp"
+],
+"source": [
+"images/flat/dead-hang-main.webp"
+],
+"sourceSha": [
+"53c4c2bdedba369e"
+]
+},
+"deadlift": {
+"files": [
+"full/deadlift-a.webp",
+"full/deadlift-b.webp"
+],
+"source": [
+"images/flat/deadlift-start.webp",
+"images/flat/deadlift-peak.webp"
+],
+"sourceSha": [
+"68a68c1acb151c3f",
+"f0909401d6c8a6c1"
+]
+},
+"decline-bench-press": {
+"files": [
+"full/decline-bench-press-a.webp",
+"full/decline-bench-press-b.webp"
+],
+"source": [
+"images/flat/decline-bench-press-start.webp",
+"images/flat/decline-bench-press-peak.webp"
+],
+"sourceSha": [
+"176e63e0c7c39700",
+"5acfe6a0930da77b"
+]
+},
+"decline-bench-press-barbell": {
+"files": [
+"full/decline-bench-press-barbell-a.webp",
+"full/decline-bench-press-barbell-b.webp"
+],
+"source": [
+"images/flat/decline-bench-press-barbell-start.webp",
+"images/flat/decline-bench-press-barbell-peak.webp"
+],
+"sourceSha": [
+"7131414c7b16bc5e",
+"7f2197b69398164b"
+]
+},
+"decline-bench-press-ez-bar": {
+"files": [
+"full/decline-bench-press-ez-bar-a.webp",
+"full/decline-bench-press-ez-bar-b.webp"
+],
+"source": [
+"images/flat/decline-bench-press-ez-bar-start.webp",
+"images/flat/decline-bench-press-ez-bar-peak.webp"
+],
+"sourceSha": [
+"bf33b0437a3fe8d3",
+"89cbc24146e8bb03"
+]
+},
+"decline-crunch": {
+"files": [
+"full/decline-crunch-a.webp",
+"full/decline-crunch-b.webp"
+],
+"source": [
+"images/flat/decline-crunch-start.webp",
+"images/flat/decline-crunch-peak.webp"
+],
+"sourceSha": [
+"c3b9c7242c611d9a",
+"23e0d6753db7c968"
+]
+},
+"decline-db-fly": {
+"files": [
+"full/decline-db-fly-a.webp",
+"full/decline-db-fly-b.webp"
+],
+"source": [
+"images/flat/decline-db-fly-start.webp",
+"images/flat/decline-db-fly-peak.webp"
+],
+"sourceSha": [
+"63fbc2cedf8ea565",
+"f969c97e795e0674"
+]
+},
+"decline-push-up": {
+"files": [
+"full/decline-push-up-a.webp",
+"full/decline-push-up-b.webp"
+],
+"source": [
+"images/flat/decline-push-up-start.webp",
+"images/flat/decline-push-up-peak.webp"
+],
+"sourceSha": [
+"8e9684e9bad93f8e",
+"07ee480b6e2ed300"
+]
+},
+"deep-squat-hold": {
+"files": [
+"full/deep-squat-hold-a.webp"
+],
+"source": [
+"images/flat/deep-squat-hold-main.webp"
+],
+"sourceSha": [
+"0c1311cb766e3b8e"
+]
+},
+"deficit-deadlift": {
+"files": [
+"full/deficit-deadlift-a.webp",
+"full/deficit-deadlift-b.webp"
+],
+"source": [
+"images/flat/deficit-deadlift-start.webp",
+"images/flat/deficit-deadlift-peak.webp"
+],
+"sourceSha": [
+"02874d0db5f80bbc",
+"3b2b4e7fe846aef7"
+]
+},
+"deficit-push-ups": {
+"files": [
+"full/deficit-push-ups-a.webp",
+"full/deficit-push-ups-b.webp"
+],
+"source": [
+"images/flat/deficit-push-ups-start.webp",
+"images/flat/deficit-push-ups-peak.webp"
+],
+"sourceSha": [
+"0e20945cdefb9e45",
+"b6ee86c9766026fa"
+]
+},
+"diamond-push-ups": {
+"files": [
+"full/diamond-push-ups-a.webp",
+"full/diamond-push-ups-b.webp"
+],
+"source": [
+"images/flat/diamond-push-ups-start.webp",
+"images/flat/diamond-push-ups-peak.webp"
+],
+"sourceSha": [
+"1a7936874abe4730",
+"654c8895e0f471c6"
+]
+},
+"dips": {
+"files": [
+"full/dips-a.webp",
+"full/dips-b.webp"
+],
+"source": [
+"images/flat/dips-start.webp",
+"images/flat/dips-peak.webp"
+],
+"sourceSha": [
+"3702e16a23affd7e",
+"b09d41d7e694ded9"
+]
+},
+"dolphin-pose": {
+"files": [
+"full/dolphin-pose-a.webp"
+],
+"source": [
+"images/flat/dolphin-pose-main.webp"
+],
+"sourceSha": [
+"73e3f00bb346556f"
+]
+},
+"donkey-calf-raise": {
+"files": [
+"full/donkey-calf-raise-a.webp",
+"full/donkey-calf-raise-b.webp"
+],
+"source": [
+"images/flat/donkey-calf-raise-start.webp",
+"images/flat/donkey-calf-raise-peak.webp"
+],
+"sourceSha": [
+"a09468ffbb0e6f63",
+"a5fdcaad78d6770f"
+]
+},
+"doorway-chest-stretch": {
+"files": [
+"full/doorway-chest-stretch-a.webp"
+],
+"source": [
+"images/flat/doorway-chest-stretch-main.webp"
+],
+"sourceSha": [
+"8d6a055186b7c8e3"
+]
+},
+"double-db-kickstand-deadlift": {
+"files": [
+"full/double-db-kickstand-deadlift-a.webp",
+"full/double-db-kickstand-deadlift-b.webp"
+],
+"source": [
+"images/flat/double-db-kickstand-deadlift-start.webp",
+"images/flat/double-db-kickstand-deadlift-peak.webp"
+],
+"sourceSha": [
+"81fe54cc9a63ced2",
+"e530d25d0e264ba9"
+]
+},
+"double-db-overhead-carry": {
+"files": [
+"full/double-db-overhead-carry-a.webp"
+],
+"source": [
+"images/flat/double-db-overhead-carry-main.webp"
+],
+"sourceSha": [
+"075165e7b1f782dd"
+]
+},
+"double-kettlebell-bicep-curl": {
+"files": [
+"full/double-kettlebell-bicep-curl-a.webp",
+"full/double-kettlebell-bicep-curl-b.webp"
+],
+"source": [
+"images/flat/double-kettlebell-bicep-curl-start.webp",
+"images/flat/double-kettlebell-bicep-curl-peak.webp"
+],
+"sourceSha": [
+"60ab604b153af4bc",
+"e4a0f2c2ec3efc4c"
+]
+},
+"double-kettlebell-clean": {
+"files": [
+"full/double-kettlebell-clean-a.webp",
+"full/double-kettlebell-clean-b.webp"
+],
+"source": [
+"images/flat/double-kettlebell-clean-start.webp",
+"images/flat/double-kettlebell-clean-peak.webp"
+],
+"sourceSha": [
+"0a9188b5242dc8dd",
+"a9e8aba01e26ed54"
+]
+},
+"double-kettlebell-clean-and-press": {
+"files": [
+"full/double-kettlebell-clean-and-press-a.webp",
+"full/double-kettlebell-clean-and-press-b.webp"
+],
+"source": [
+"images/flat/double-kettlebell-clean-and-press-start.webp",
+"images/flat/double-kettlebell-clean-and-press-peak.webp"
+],
+"sourceSha": [
+"07ea66ad111cb1d2",
+"e3a573393a549052"
+]
+},
+"double-kettlebell-dead-clean": {
+"files": [
+"full/double-kettlebell-dead-clean-a.webp",
+"full/double-kettlebell-dead-clean-b.webp"
+],
+"source": [
+"images/flat/double-kettlebell-dead-clean-start.webp",
+"images/flat/double-kettlebell-dead-clean-peak.webp"
+],
+"sourceSha": [
+"5a1b0ab673c100a9",
+"41f1ae8afccd3f29"
+]
+},
+"double-kettlebell-dead-split-snatch": {
+"files": [
+"full/double-kettlebell-dead-split-snatch-a.webp",
+"full/double-kettlebell-dead-split-snatch-b.webp"
+],
+"source": [
+"images/flat/double-kettlebell-dead-split-snatch-start.webp",
+"images/flat/double-kettlebell-dead-split-snatch-peak.webp"
+],
+"sourceSha": [
+"a5c3db099106bc70",
+"2d9c2b6cb40d1df1"
+]
+},
+"double-kettlebell-jerk": {
+"files": [
+"full/double-kettlebell-jerk-a.webp",
+"full/double-kettlebell-jerk-b.webp"
+],
+"source": [
+"images/flat/double-kettlebell-jerk-start.webp",
+"images/flat/double-kettlebell-jerk-peak.webp"
+],
+"sourceSha": [
+"0a7c8f745598aa91",
+"2381345d237634a0"
+]
+},
+"double-kettlebell-overhead-carry": {
+"files": [
+"full/double-kettlebell-overhead-carry-a.webp"
+],
+"source": [
+"images/flat/double-kettlebell-overhead-carry-main.webp"
+],
+"sourceSha": [
+"d884b042f4db2217"
+]
+},
+"double-kettlebell-overhead-press": {
+"files": [
+"full/double-kettlebell-overhead-press-a.webp",
+"full/double-kettlebell-overhead-press-b.webp"
+],
+"source": [
+"images/flat/double-kettlebell-overhead-press-start.webp",
+"images/flat/double-kettlebell-overhead-press-peak.webp"
+],
+"sourceSha": [
+"80f3011a816798c0",
+"45808240b27f8f64"
+]
+},
+"double-kettlebell-push-press": {
+"files": [
+"full/double-kettlebell-push-press-a.webp",
+"full/double-kettlebell-push-press-b.webp"
+],
+"source": [
+"images/flat/double-kettlebell-push-press-start.webp",
+"images/flat/double-kettlebell-push-press-peak.webp"
+],
+"sourceSha": [
+"20ceaaa262918c13",
+"3bb396428257f375"
+]
+},
+"double-kettlebell-rear-delt-row": {
+"files": [
+"full/double-kettlebell-rear-delt-row-a.webp",
+"full/double-kettlebell-rear-delt-row-b.webp"
+],
+"source": [
+"images/flat/double-kettlebell-rear-delt-row-start.webp",
+"images/flat/double-kettlebell-rear-delt-row-peak.webp"
+],
+"sourceSha": [
+"d46a1a8fa2c4dcca",
+"fde3df90d387e7b9"
+]
+},
+"double-kettlebell-row": {
+"files": [
+"full/double-kettlebell-row-a.webp",
+"full/double-kettlebell-row-b.webp"
+],
+"source": [
+"images/flat/double-kettlebell-row-start.webp",
+"images/flat/double-kettlebell-row-peak.webp"
+],
+"sourceSha": [
+"1f0db9f34310cbea",
+"23b29e4f0f6f2d18"
+]
+},
+"double-kettlebell-split-jerk": {
+"files": [
+"full/double-kettlebell-split-jerk-a.webp",
+"full/double-kettlebell-split-jerk-b.webp"
+],
+"source": [
+"images/flat/double-kettlebell-split-jerk-start.webp",
+"images/flat/double-kettlebell-split-jerk-peak.webp"
+],
+"sourceSha": [
+"b78cee775f1d47ba",
+"9f7e6a958de4e393"
+]
+},
+"double-kettlebell-swing-snatch": {
+"files": [
+"full/double-kettlebell-swing-snatch-a.webp",
+"full/double-kettlebell-swing-snatch-b.webp"
+],
+"source": [
+"images/flat/double-kettlebell-swing-snatch-start.webp",
+"images/flat/double-kettlebell-swing-snatch-peak.webp"
+],
+"sourceSha": [
+"559520853028734d",
+"1f9e77aeb7dc0cc7"
+]
+},
+"downward-dog": {
+"files": [
+"full/downward-dog-a.webp"
+],
+"source": [
+"images/flat/downward-dog-main.webp"
+],
+"sourceSha": [
+"5e8ea8e3cb2d5585"
+]
+},
+"downward-dog-knee-tuck": {
+"files": [
+"full/downward-dog-knee-tuck-a.webp",
+"full/downward-dog-knee-tuck-b.webp"
+],
+"source": [
+"images/flat/downward-dog-knee-tuck-start.webp",
+"images/flat/downward-dog-knee-tuck-peak.webp"
+],
+"sourceSha": [
+"91fd612dbf5fe809",
+"0274d6d1587814eb"
+]
+},
+"downward-dog-pedal": {
+"files": [
+"full/downward-dog-pedal-a.webp",
+"full/downward-dog-pedal-b.webp"
+],
+"source": [
+"images/flat/downward-dog-pedal-start.webp",
+"images/flat/downward-dog-pedal-peak.webp"
+],
+"sourceSha": [
+"a7439bd7b1f5045f",
+"7e277944ceceee9c"
+]
+},
+"downward-dog-to-knee-drive": {
+"files": [
+"full/downward-dog-to-knee-drive-a.webp",
+"full/downward-dog-to-knee-drive-b.webp"
+],
+"source": [
+"images/flat/downward-dog-to-knee-drive-start.webp",
+"images/flat/downward-dog-to-knee-drive-peak.webp"
+],
+"sourceSha": [
+"acfbec0e096b9642",
+"61766927e5e5a44c"
+]
+},
+"downward-dog-to-low-lunge": {
+"files": [
+"full/downward-dog-to-low-lunge-a.webp",
+"full/downward-dog-to-low-lunge-b.webp"
+],
+"source": [
+"images/flat/downward-dog-to-low-lunge-start.webp",
+"images/flat/downward-dog-to-low-lunge-peak.webp"
+],
+"sourceSha": [
+"ff7f9464bcf828d1",
+"bc215d714607963e"
+]
+},
+"downward-dog-to-plank": {
+"files": [
+"full/downward-dog-to-plank-a.webp",
+"full/downward-dog-to-plank-b.webp"
+],
+"source": [
+"images/flat/downward-dog-to-plank-start.webp",
+"images/flat/downward-dog-to-plank-peak.webp"
+],
+"sourceSha": [
+"f57820810316043f",
+"f46a1e0f2247bfa7"
+]
+},
+"downward-dog-to-upward-dog": {
+"files": [
+"full/downward-dog-to-upward-dog-a.webp",
+"full/downward-dog-to-upward-dog-b.webp"
+],
+"source": [
+"images/flat/downward-dog-to-upward-dog-start.webp",
+"images/flat/downward-dog-to-upward-dog-peak.webp"
+],
+"sourceSha": [
+"fdab6427ea064c5e",
+"e5e82cd51b321d94"
+]
+},
+"drag-curl": {
+"files": [
+"full/drag-curl-a.webp",
+"full/drag-curl-b.webp"
+],
+"source": [
+"images/flat/drag-curl-start.webp",
+"images/flat/drag-curl-peak.webp"
+],
+"sourceSha": [
+"9abe1cd9ae1cf9d3",
+"7fa6a56513b2fdb7"
+]
+},
+"dragon-flag": {
+"files": [
+"full/dragon-flag-a.webp",
+"full/dragon-flag-b.webp"
+],
+"source": [
+"images/flat/dragon-flag-start.webp",
+"images/flat/dragon-flag-peak.webp"
+],
+"sourceSha": [
+"bdc8983afcbfd4bf",
+"014e51aa6bca9206"
+]
+},
+"dumbbell-bench-pull": {
+"files": [
+"full/dumbbell-bench-pull-a.webp",
+"full/dumbbell-bench-pull-b.webp"
+],
+"source": [
+"images/flat/dumbbell-bench-pull-start.webp",
+"images/flat/dumbbell-bench-pull-peak.webp"
+],
+"sourceSha": [
+"51d69504f3fd3195",
+"b1e01dba3b8327a1"
+]
+},
+"dumbbell-calf-raise": {
+"files": [
+"full/dumbbell-calf-raise-a.webp",
+"full/dumbbell-calf-raise-b.webp"
+],
+"source": [
+"images/flat/dumbbell-calf-raise-start.webp",
+"images/flat/dumbbell-calf-raise-peak.webp"
+],
+"sourceSha": [
+"71b2566fb82a4eb7",
+"79d81f06d4f66231"
+]
+},
+"dumbbell-clean-and-press": {
+"files": [
+"full/dumbbell-clean-and-press-a.webp",
+"full/dumbbell-clean-and-press-b.webp"
+],
+"source": [
+"images/flat/dumbbell-clean-and-press-start.webp",
+"images/flat/dumbbell-clean-and-press-peak.webp"
+],
+"sourceSha": [
+"d5c398879ad47949",
+"3569a31f4eff25a0"
+]
+},
+"dumbbell-curl-and-press": {
+"files": [
+"full/dumbbell-curl-and-press-a.webp",
+"full/dumbbell-curl-and-press-b.webp"
+],
+"source": [
+"images/flat/dumbbell-curl-and-press-start.webp",
+"images/flat/dumbbell-curl-and-press-peak.webp"
+],
+"sourceSha": [
+"c426bf88b13cadcf",
+"64164f69009554f9"
+]
+},
+"dumbbell-deadlift": {
+"files": [
+"full/dumbbell-deadlift-a.webp",
+"full/dumbbell-deadlift-b.webp"
+],
+"source": [
+"images/flat/dumbbell-deadlift-start.webp",
+"images/flat/dumbbell-deadlift-peak.webp"
+],
+"sourceSha": [
+"f5bd2c49d4813383",
+"7549f54ec8e82c11"
+]
+},
+"dumbbell-face-pull": {
+"files": [
+"full/dumbbell-face-pull-a.webp",
+"full/dumbbell-face-pull-b.webp"
+],
+"source": [
+"images/flat/dumbbell-face-pull-start.webp",
+"images/flat/dumbbell-face-pull-peak.webp"
+],
+"sourceSha": [
+"486cecde7633ba08",
+"c154ffa73afa298b"
+]
+},
+"dumbbell-farmers-walk": {
+"files": [
+"full/dumbbell-farmers-walk-a.webp"
+],
+"source": [
+"images/flat/dumbbell-farmers-walk-main.webp"
+],
+"sourceSha": [
+"cdd955d354c705c6"
+]
+},
+"dumbbell-floor-press": {
+"files": [
+"full/dumbbell-floor-press-a.webp",
+"full/dumbbell-floor-press-b.webp"
+],
+"source": [
+"images/flat/dumbbell-floor-press-start.webp",
+"images/flat/dumbbell-floor-press-peak.webp"
+],
+"sourceSha": [
+"7e51db0fcdf92f05",
+"d154a8c16b4fc0cd"
+]
+},
+"dumbbell-front-raise": {
+"files": [
+"full/dumbbell-front-raise-a.webp",
+"full/dumbbell-front-raise-b.webp"
+],
+"source": [
+"images/flat/dumbbell-front-raise-start.webp",
+"images/flat/dumbbell-front-raise-peak.webp"
+],
+"sourceSha": [
+"bc0ada2f3dde4b11",
+"4d70c650923be420"
+]
+},
+"dumbbell-front-squat": {
+"files": [
+"full/dumbbell-front-squat-a.webp",
+"full/dumbbell-front-squat-b.webp"
+],
+"source": [
+"images/flat/dumbbell-front-squat-start.webp",
+"images/flat/dumbbell-front-squat-peak.webp"
+],
+"sourceSha": [
+"b1e478fe1780827b",
+"dbf8ea2586b349fc"
+]
+},
+"dumbbell-hip-thrust": {
+"files": [
+"full/dumbbell-hip-thrust-a.webp",
+"full/dumbbell-hip-thrust-b.webp"
+],
+"source": [
+"images/flat/dumbbell-hip-thrust-start.webp",
+"images/flat/dumbbell-hip-thrust-peak.webp"
+],
+"sourceSha": [
+"6e63e279892f594c",
+"d53b7361085b90c4"
+]
+},
+"dumbbell-pistol-squat": {
+"files": [
+"full/dumbbell-pistol-squat-a.webp",
+"full/dumbbell-pistol-squat-b.webp"
+],
+"source": [
+"images/flat/dumbbell-pistol-squat-start.webp",
+"images/flat/dumbbell-pistol-squat-peak.webp"
+],
+"sourceSha": [
+"5d2f77264205c965",
+"a6a362cbea76fe84"
+]
+},
+"dumbbell-push-press": {
+"files": [
+"full/dumbbell-push-press-a.webp",
+"full/dumbbell-push-press-b.webp"
+],
+"source": [
+"images/flat/dumbbell-push-press-start.webp",
+"images/flat/dumbbell-push-press-peak.webp"
+],
+"sourceSha": [
+"9f2689354aaff739",
+"a744f087de7cca25"
+]
+},
+"dumbbell-reverse-fly": {
+"files": [
+"full/dumbbell-reverse-fly-a.webp",
+"full/dumbbell-reverse-fly-b.webp"
+],
+"source": [
+"images/flat/dumbbell-reverse-fly-start.webp",
+"images/flat/dumbbell-reverse-fly-peak.webp"
+],
+"sourceSha": [
+"c4b139d381faf588",
+"2884a8888668c852"
+]
+},
+"dumbbell-romanian-deadlift": {
+"files": [
+"full/dumbbell-romanian-deadlift-a.webp",
+"full/dumbbell-romanian-deadlift-b.webp"
+],
+"source": [
+"images/flat/dumbbell-romanian-deadlift-start.webp",
+"images/flat/dumbbell-romanian-deadlift-peak.webp"
+],
+"sourceSha": [
+"89cc2f28aea4da32",
+"b314c8ca72f445b5"
+]
+},
+"dumbbell-shoulder-press": {
+"files": [
+"full/dumbbell-shoulder-press-a.webp",
+"full/dumbbell-shoulder-press-b.webp"
+],
+"source": [
+"images/flat/dumbbell-shoulder-press-start.webp",
+"images/flat/dumbbell-shoulder-press-peak.webp"
+],
+"sourceSha": [
+"296d2bd82e662d31",
+"f3586a0a3c0cb913"
+]
+},
+"dumbbell-side-bend": {
+"files": [
+"full/dumbbell-side-bend-a.webp",
+"full/dumbbell-side-bend-b.webp"
+],
+"source": [
+"images/flat/dumbbell-side-bend-start.webp",
+"images/flat/dumbbell-side-bend-peak.webp"
+],
+"sourceSha": [
+"5faecc810c926731",
+"2eb307677a2dbacd"
+]
+},
+"dumbbell-snatch": {
+"files": [
+"full/dumbbell-snatch-a.webp",
+"full/dumbbell-snatch-b.webp"
+],
+"source": [
+"images/flat/dumbbell-snatch-start.webp",
+"images/flat/dumbbell-snatch-peak.webp"
+],
+"sourceSha": [
+"174c404b39e2d99c",
+"2dbbf9e4e2b31d80"
+]
+},
+"dumbbell-split-squat": {
+"files": [
+"full/dumbbell-split-squat-a.webp",
+"full/dumbbell-split-squat-b.webp"
+],
+"source": [
+"images/flat/dumbbell-split-squat-start.webp",
+"images/flat/dumbbell-split-squat-peak.webp"
+],
+"sourceSha": [
+"df1a66358da8fa26",
+"567dfcc163be0472"
+]
+},
+"dumbbell-tricep-extension": {
+"files": [
+"full/dumbbell-tricep-extension-a.webp",
+"full/dumbbell-tricep-extension-b.webp"
+],
+"source": [
+"images/flat/dumbbell-tricep-extension-start.webp",
+"images/flat/dumbbell-tricep-extension-peak.webp"
+],
+"sourceSha": [
+"2641a4f57fd5c1a4",
+"a914b181390db4a5"
+]
+},
+"dumbbell-upright-row": {
+"files": [
+"full/dumbbell-upright-row-a.webp",
+"full/dumbbell-upright-row-b.webp"
+],
+"source": [
+"images/flat/dumbbell-upright-row-start.webp",
+"images/flat/dumbbell-upright-row-peak.webp"
+],
+"sourceSha": [
+"af28a9461539ef5d",
+"f703e65fa24bf763"
+]
+},
+"dumbbell-windmill": {
+"files": [
+"full/dumbbell-windmill-a.webp",
+"full/dumbbell-windmill-b.webp"
+],
+"source": [
+"images/flat/dumbbell-windmill-start.webp",
+"images/flat/dumbbell-windmill-peak.webp"
+],
+"sourceSha": [
+"7e59e4e612c5d406",
+"069947287f0c20e4"
+]
+},
+"dumbbell-wrist-curl": {
+"files": [
+"full/dumbbell-wrist-curl-a.webp",
+"full/dumbbell-wrist-curl-b.webp"
+],
+"source": [
+"images/flat/dumbbell-wrist-curl-start.webp",
+"images/flat/dumbbell-wrist-curl-peak.webp"
+],
+"sourceSha": [
+"2d9490f1135d2ad5",
+"9101baa14643890e"
+]
+},
+"eagle-pose": {
+"files": [
+"full/eagle-pose-a.webp"
+],
+"source": [
+"images/flat/eagle-pose-main.webp"
+],
+"sourceSha": [
+"8009e2873e3d0aa7"
+]
+},
+"easy-pose": {
+"files": [
+"full/easy-pose-a.webp"
+],
+"source": [
+"images/flat/easy-pose-main.webp"
+],
+"sourceSha": [
+"6e0e9ad03909329a"
+]
+},
+"elliptical-trainer": {
+"files": [
+"full/elliptical-trainer-a.webp"
+],
+"source": [
+"images/flat/elliptical-trainer-main.webp"
+],
+"sourceSha": [
+"820fb73d24e4c026"
+]
+},
+"extended-side-angle": {
+"files": [
+"full/extended-side-angle-a.webp"
+],
+"source": [
+"images/flat/extended-side-angle-main.webp"
+],
+"sourceSha": [
+"a9c8b5286aa3d665"
+]
+},
+"ez-bar-bench-press": {
+"files": [
+"full/ez-bar-bench-press-a.webp",
+"full/ez-bar-bench-press-b.webp"
+],
+"source": [
+"images/flat/ez-bar-bench-press-start.webp",
+"images/flat/ez-bar-bench-press-peak.webp"
+],
+"sourceSha": [
+"fd19c5d54677259a",
+"4ea491503be8c3bf"
+]
+},
+"ez-bar-curl": {
+"files": [
+"full/ez-bar-curl-a.webp",
+"full/ez-bar-curl-b.webp"
+],
+"source": [
+"images/flat/ez-bar-curl-start.webp",
+"images/flat/ez-bar-curl-peak.webp"
+],
+"sourceSha": [
+"b3d5cfb5253705af",
+"201a25d51feea381"
+]
+},
+"ez-bar-front-raise": {
+"files": [
+"full/ez-bar-front-raise-a.webp",
+"full/ez-bar-front-raise-b.webp"
+],
+"source": [
+"images/flat/ez-bar-front-raise-start.webp",
+"images/flat/ez-bar-front-raise-peak.webp"
+],
+"sourceSha": [
+"1ae6b455bacd5d47",
+"c0f7cf2015d8ce3b"
+]
+},
+"ez-bar-lying-tricep-extension": {
+"files": [
+"full/ez-bar-lying-tricep-extension-a.webp",
+"full/ez-bar-lying-tricep-extension-b.webp"
+],
+"source": [
+"images/flat/ez-bar-lying-tricep-extension-start.webp",
+"images/flat/ez-bar-lying-tricep-extension-peak.webp"
+],
+"sourceSha": [
+"285a960cd3002581",
+"883667c53a207bd4"
+]
+},
+"ez-bar-overhead-extension": {
+"files": [
+"full/ez-bar-overhead-extension-a.webp",
+"full/ez-bar-overhead-extension-b.webp"
+],
+"source": [
+"images/flat/ez-bar-overhead-extension-start.webp",
+"images/flat/ez-bar-overhead-extension-peak.webp"
+],
+"sourceSha": [
+"ce0574d2b3f15210",
+"05b26c90b40ab651"
+]
+},
+"ez-bar-pullover": {
+"files": [
+"full/ez-bar-pullover-a.webp",
+"full/ez-bar-pullover-b.webp"
+],
+"source": [
+"images/flat/ez-bar-pullover-start.webp",
+"images/flat/ez-bar-pullover-peak.webp"
+],
+"sourceSha": [
+"22927798eb88e2e9",
+"d027215aba9ce904"
+]
+},
+"ez-bar-reverse-curl": {
+"files": [
+"full/ez-bar-reverse-curl-a.webp",
+"full/ez-bar-reverse-curl-b.webp"
+],
+"source": [
+"images/flat/ez-bar-reverse-curl-start.webp",
+"images/flat/ez-bar-reverse-curl-peak.webp"
+],
+"sourceSha": [
+"1de834012846412f",
+"009f7591d540a5dc"
+]
+},
+"ez-bar-reverse-grip-row": {
+"files": [
+"full/ez-bar-reverse-grip-row-a.webp",
+"full/ez-bar-reverse-grip-row-b.webp"
+],
+"source": [
+"images/flat/ez-bar-reverse-grip-row-start.webp",
+"images/flat/ez-bar-reverse-grip-row-peak.webp"
+],
+"sourceSha": [
+"30944a2abfbb6a59",
+"18314e9232545944"
+]
+},
+"ez-bar-romanian-deadlift": {
+"files": [
+"full/ez-bar-romanian-deadlift-a.webp",
+"full/ez-bar-romanian-deadlift-b.webp"
+],
+"source": [
+"images/flat/ez-bar-romanian-deadlift-start.webp",
+"images/flat/ez-bar-romanian-deadlift-peak.webp"
+],
+"sourceSha": [
+"5385feab2763a9d0",
+"88602d0076e4401a"
+]
+},
+"ez-bar-shrug": {
+"files": [
+"full/ez-bar-shrug-a.webp",
+"full/ez-bar-shrug-b.webp"
+],
+"source": [
+"images/flat/ez-bar-shrug-start.webp",
+"images/flat/ez-bar-shrug-peak.webp"
+],
+"sourceSha": [
+"39d72ec91f9f1422",
+"912490c0fc1c6851"
+]
+},
+"ez-bar-spider-curl": {
+"files": [
+"full/ez-bar-spider-curl-a.webp",
+"full/ez-bar-spider-curl-b.webp"
+],
+"source": [
+"images/flat/ez-bar-spider-curl-start.webp",
+"images/flat/ez-bar-spider-curl-peak.webp"
+],
+"sourceSha": [
+"3cdad84de133a6c4",
+"eb2210ce2cdaed98"
+]
+},
+"ez-bar-upright-row": {
+"files": [
+"full/ez-bar-upright-row-a.webp",
+"full/ez-bar-upright-row-b.webp"
+],
+"source": [
+"images/flat/ez-bar-upright-row-start.webp",
+"images/flat/ez-bar-upright-row-peak.webp"
+],
+"sourceSha": [
+"c945b6ac008b1b77",
+"10c3411e883634fb"
+]
+},
+"ez-bar-wrist-curl": {
+"files": [
+"full/ez-bar-wrist-curl-a.webp",
+"full/ez-bar-wrist-curl-b.webp"
+],
+"source": [
+"images/flat/ez-bar-wrist-curl-start.webp",
+"images/flat/ez-bar-wrist-curl-peak.webp"
+],
+"sourceSha": [
+"7147d3edee1b58dc",
+"0203d8056007adb4"
+]
+},
+"face-pull": {
+"files": [
+"full/face-pull-a.webp",
+"full/face-pull-b.webp"
+],
+"source": [
+"images/flat/face-pull-start.webp",
+"images/flat/face-pull-peak.webp"
+],
+"sourceSha": [
+"49cdf614803a02e4",
+"8170fd3885e7fa30"
+]
+},
+"fire-hydrant": {
+"files": [
+"full/fire-hydrant-a.webp",
+"full/fire-hydrant-b.webp"
+],
+"source": [
+"images/flat/fire-hydrant-start.webp",
+"images/flat/fire-hydrant-peak.webp"
+],
+"sourceSha": [
+"1737a2cac8609a69",
+"369c00a753a53d7c"
+]
+},
+"fish-pose": {
+"files": [
+"full/fish-pose-a.webp"
+],
+"source": [
+"images/flat/fish-pose-main.webp"
+],
+"sourceSha": [
+"b92cfd4e6ccc2780"
+]
+},
+"flexed-arm-hang": {
+"files": [
+"full/flexed-arm-hang-a.webp"
+],
+"source": [
+"images/flat/flexed-arm-hang-main.webp"
+],
+"sourceSha": [
+"85e67ad92bbfd941"
+]
+},
+"floor-ez-bar-press": {
+"files": [
+"full/floor-ez-bar-press-a.webp",
+"full/floor-ez-bar-press-b.webp"
+],
+"source": [
+"images/flat/floor-ez-bar-press-start.webp",
+"images/flat/floor-ez-bar-press-peak.webp"
+],
+"sourceSha": [
+"6b80e2d0b52eafbd",
+"a0c8c6c616e1f28a"
+]
+},
+"floor-kettlebell-pullover": {
+"files": [
+"full/floor-kettlebell-pullover-a.webp",
+"full/floor-kettlebell-pullover-b.webp"
+],
+"source": [
+"images/flat/floor-kettlebell-pullover-start.webp",
+"images/flat/floor-kettlebell-pullover-peak.webp"
+],
+"sourceSha": [
+"420b7805b0c4d9c4",
+"6aec9dd7362c84b5"
+]
+},
+"floor-press": {
+"files": [
+"full/floor-press-a.webp",
+"full/floor-press-b.webp"
+],
+"source": [
+"images/flat/floor-press-start.webp",
+"images/flat/floor-press-peak.webp"
+],
+"sourceSha": [
+"c704fbe9e1537883",
+"4bce1e41e9cbd504"
+]
+},
+"flutter-kicks": {
+"files": [
+"full/flutter-kicks-a.webp",
+"full/flutter-kicks-b.webp"
+],
+"source": [
+"images/flat/flutter-kicks-start.webp",
+"images/flat/flutter-kicks-peak.webp"
+],
+"sourceSha": [
+"067a0c1781ec8f58",
+"edcd997e76847da4"
+]
+},
+"frog-stretch": {
+"files": [
+"full/frog-stretch-a.webp"
+],
+"source": [
+"images/flat/frog-stretch-main.webp"
+],
+"sourceSha": [
+"870c16ee7e9f3e6f"
+]
+},
+"front-lever": {
+"files": [
+"full/front-lever-a.webp"
+],
+"source": [
+"images/flat/front-lever-main.webp"
+],
+"sourceSha": [
+"2c9c577c880a7dd2"
+]
+},
+"front-squat": {
+"files": [
+"full/front-squat-a.webp",
+"full/front-squat-b.webp"
+],
+"source": [
+"images/flat/front-squat-start.webp",
+"images/flat/front-squat-peak.webp"
+],
+"sourceSha": [
+"b269fc95e733b4fa",
+"edc325fa97df1ddd"
+]
+},
+"garland-pose": {
+"files": [
+"full/garland-pose-a.webp"
+],
+"source": [
+"images/flat/garland-pose-main.webp"
+],
+"sourceSha": [
+"855a0e3d8a379b15"
+]
+},
+"glute-bridge": {
+"files": [
+"full/glute-bridge-a.webp",
+"full/glute-bridge-b.webp"
+],
+"source": [
+"images/flat/glute-bridge-start.webp",
+"images/flat/glute-bridge-peak.webp"
+],
+"sourceSha": [
+"34e09155d083bea5",
+"e0f8f505ed78bb84"
+]
+},
+"glute-bridge-hold": {
+"files": [
+"full/glute-bridge-hold-a.webp"
+],
+"source": [
+"images/flat/glute-bridge-hold-main.webp"
+],
+"sourceSha": [
+"e0f8f505ed78bb84"
+]
+},
+"glute-kickback": {
+"files": [
+"full/glute-kickback-a.webp",
+"full/glute-kickback-b.webp"
+],
+"source": [
+"images/flat/glute-kickback-start.webp",
+"images/flat/glute-kickback-peak.webp"
+],
+"sourceSha": [
+"e4ba7cf63b8a60e8",
+"5db231a7e86df328"
+]
+},
+"glute-kickback-hold": {
+"files": [
+"full/glute-kickback-hold-a.webp"
+],
+"source": [
+"images/flat/glute-kickback-hold-main.webp"
+],
+"sourceSha": [
+"5db231a7e86df328"
+]
+},
+"goblet-squat": {
+"files": [
+"full/goblet-squat-a.webp",
+"full/goblet-squat-b.webp"
+],
+"source": [
+"images/flat/goblet-squat-start.webp",
+"images/flat/goblet-squat-peak.webp"
+],
+"sourceSha": [
+"83a9a81442b712e4",
+"00aa32e08f1d1beb"
+]
+},
+"good-morning": {
+"files": [
+"full/good-morning-a.webp",
+"full/good-morning-b.webp"
+],
+"source": [
+"images/flat/good-morning-start.webp",
+"images/flat/good-morning-peak.webp"
+],
+"sourceSha": [
+"21083970fa995ae7",
+"6d4bdd77018508c9"
+]
+},
+"hack-squat": {
+"files": [
+"full/hack-squat-a.webp",
+"full/hack-squat-b.webp"
+],
+"source": [
+"images/flat/hack-squat-start.webp",
+"images/flat/hack-squat-peak.webp"
+],
+"sourceSha": [
+"12360ec24033c8dd",
+"a85941141d05801a"
+]
+},
+"hack-squat-calf-raise": {
+"files": [
+"full/hack-squat-calf-raise-a.webp",
+"full/hack-squat-calf-raise-b.webp"
+],
+"source": [
+"images/flat/hack-squat-calf-raise-start.webp",
+"images/flat/hack-squat-calf-raise-peak.webp"
+],
+"sourceSha": [
+"6175b8ecc7788e0d",
+"bb1c8c050722c5c2"
+]
+},
+"half-kneeling-hip-flexor-rock": {
+"files": [
+"full/half-kneeling-hip-flexor-rock-a.webp",
+"full/half-kneeling-hip-flexor-rock-b.webp"
+],
+"source": [
+"images/flat/half-kneeling-hip-flexor-rock-start.webp",
+"images/flat/half-kneeling-hip-flexor-rock-peak.webp"
+],
+"sourceSha": [
+"48f65bc8f8bad665",
+"965235ecdf7ec12d"
+]
+},
+"half-moon-pose": {
+"files": [
+"full/half-moon-pose-a.webp"
+],
+"source": [
+"images/flat/half-moon-pose-main.webp"
+],
+"sourceSha": [
+"a10537da42443499"
+]
+},
+"hammer-curl": {
+"files": [
+"full/hammer-curl-a.webp",
+"full/hammer-curl-b.webp"
+],
+"source": [
+"images/flat/hammer-curl-start.webp",
+"images/flat/hammer-curl-peak.webp"
+],
+"sourceSha": [
+"15f3b7da1ecd7f01",
+"90a5a56b4801abb2"
+]
+},
+"handstand-hold": {
+"files": [
+"full/handstand-hold-a.webp"
+],
+"source": [
+"images/flat/handstand-hold-main.webp"
+],
+"sourceSha": [
+"60171b556473d2cd"
+]
+},
+"handstand-push-ups": {
+"files": [
+"full/handstand-push-ups-a.webp",
+"full/handstand-push-ups-b.webp"
+],
+"source": [
+"images/flat/handstand-push-ups-start.webp",
+"images/flat/handstand-push-ups-peak.webp"
+],
+"sourceSha": [
+"e94fa27c8f8b3c4b",
+"b5979daf30e5aad6"
+]
+},
+"hang-clean": {
+"files": [
+"full/hang-clean-a.webp",
+"full/hang-clean-b.webp"
+],
+"source": [
+"images/flat/hang-clean-start.webp",
+"images/flat/hang-clean-peak.webp"
+],
+"sourceSha": [
+"fbfea8f1358fcb81",
+"deba85c8f784b960"
+]
+},
+"hang-power-clean": {
+"files": [
+"full/hang-power-clean-a.webp",
+"full/hang-power-clean-b.webp"
+],
+"source": [
+"images/flat/hang-power-clean-start.webp",
+"images/flat/hang-power-clean-peak.webp"
+],
+"sourceSha": [
+"08634f1633dedf72",
+"fad18d7198faf8a8"
+]
+},
+"hang-snatch": {
+"files": [
+"full/hang-snatch-a.webp",
+"full/hang-snatch-b.webp"
+],
+"source": [
+"images/flat/hang-snatch-start.webp",
+"images/flat/hang-snatch-peak.webp"
+],
+"sourceSha": [
+"003bc375431d5e3b",
+"d8a7a6a4ae11f742"
+]
+},
+"hanging-knee-raise": {
+"files": [
+"full/hanging-knee-raise-a.webp",
+"full/hanging-knee-raise-b.webp"
+],
+"source": [
+"images/flat/hanging-knee-raise-start.webp",
+"images/flat/hanging-knee-raise-peak.webp"
+],
+"sourceSha": [
+"9495a75cfc52a2fa",
+"7cf8ccb30aef59f6"
+]
+},
+"hanging-l-sit": {
+"files": [
+"full/hanging-l-sit-a.webp"
+],
+"source": [
+"images/flat/hanging-l-sit-main.webp"
+],
+"sourceSha": [
+"cc64da331fff8f4b"
+]
+},
+"hanging-leg-raise": {
+"files": [
+"full/hanging-leg-raise-a.webp",
+"full/hanging-leg-raise-b.webp"
+],
+"source": [
+"images/flat/hanging-leg-raise-start.webp",
+"images/flat/hanging-leg-raise-peak.webp"
+],
+"sourceSha": [
+"b1f318a2e21d44c6",
+"b1b1a0cdb5c21b0b"
+]
+},
+"hanging-pike": {
+"files": [
+"full/hanging-pike-a.webp",
+"full/hanging-pike-b.webp"
+],
+"source": [
+"images/flat/hanging-pike-start.webp",
+"images/flat/hanging-pike-peak.webp"
+],
+"sourceSha": [
+"85b218c93af82965",
+"f3dd632d48f41343"
+]
+},
+"hanging-tuck-hold": {
+"files": [
+"full/hanging-tuck-hold-a.webp"
+],
+"source": [
+"images/flat/hanging-tuck-hold-main.webp"
+],
+"sourceSha": [
+"34b2e490505286f1"
+]
+},
+"happy-baby": {
+"files": [
+"full/happy-baby-a.webp"
+],
+"source": [
+"images/flat/happy-baby-main.webp"
+],
+"sourceSha": [
+"073498b47331eeb5"
+]
+},
+"head-to-knee-pose": {
+"files": [
+"full/head-to-knee-pose-a.webp"
+],
+"source": [
+"images/flat/head-to-knee-pose-main.webp"
+],
+"sourceSha": [
+"b6598ffebd5e43b6"
+]
+},
+"heel-elevated-squat": {
+"files": [
+"full/heel-elevated-squat-a.webp",
+"full/heel-elevated-squat-b.webp"
+],
+"source": [
+"images/flat/heel-elevated-squat-start.webp",
+"images/flat/heel-elevated-squat-peak.webp"
+],
+"sourceSha": [
+"a36b1fe002aa4d56",
+"42ed8615793f944c"
+]
+},
+"heel-flicks": {
+"files": [
+"full/heel-flicks-a.webp"
+],
+"source": [
+"images/flat/heel-flicks-main.webp"
+],
+"sourceSha": [
+"01d37620d6d01108"
+]
+},
+"heel-to-toe-walk": {
+"files": [
+"full/heel-to-toe-walk-a.webp"
+],
+"source": [
+"images/flat/heel-to-toe-walk-main.webp"
+],
+"sourceSha": [
+"f30afe8658d18fc6"
+]
+},
+"heel-touches": {
+"files": [
+"full/heel-touches-a.webp",
+"full/heel-touches-b.webp"
+],
+"source": [
+"images/flat/heel-touches-start.webp",
+"images/flat/heel-touches-peak.webp"
+],
+"sourceSha": [
+"faeab0a8f04c4922",
+"ebbe2828f43f5b3f"
+]
+},
+"hero-pose": {
+"files": [
+"full/hero-pose-a.webp"
+],
+"source": [
+"images/flat/hero-pose-main.webp"
+],
+"sourceSha": [
+"db1bc68ecd26d36d"
+]
+},
+"hex-bar-deadlift": {
+"files": [
+"full/hex-bar-deadlift-a.webp",
+"full/hex-bar-deadlift-b.webp"
+],
+"source": [
+"images/flat/hex-bar-deadlift-start.webp",
+"images/flat/hex-bar-deadlift-peak.webp"
+],
+"sourceSha": [
+"855b07b45129887b",
+"b6bd6f55ceab0a0b"
+]
+},
+"high-foot-leg-press": {
+"files": [
+"full/high-foot-leg-press-a.webp",
+"full/high-foot-leg-press-b.webp"
+],
+"source": [
+"images/flat/high-foot-leg-press-start.webp",
+"images/flat/high-foot-leg-press-peak.webp"
+],
+"sourceSha": [
+"be77b71906ff1737",
+"ec68d17c007d243f"
+]
+},
+"high-knees": {
+"files": [
+"full/high-knees-a.webp"
+],
+"source": [
+"images/flat/high-knees-main.webp"
+],
+"sourceSha": [
+"e2442bb754c0a292"
+]
+},
+"high-plank": {
+"files": [
+"full/high-plank-a.webp"
+],
+"source": [
+"images/flat/high-plank-main.webp"
+],
+"sourceSha": [
+"6ff08cbab2cb993a"
+]
+},
+"hip-abduction": {
+"files": [
+"full/hip-abduction-a.webp",
+"full/hip-abduction-b.webp"
+],
+"source": [
+"images/flat/hip-abduction-start.webp",
+"images/flat/hip-abduction-peak.webp"
+],
+"sourceSha": [
+"c262a71488719ef7",
+"1f2dad8345bcd5be"
+]
+},
+"hip-adduction": {
+"files": [
+"full/hip-adduction-a.webp",
+"full/hip-adduction-b.webp"
+],
+"source": [
+"images/flat/hip-adduction-start.webp",
+"images/flat/hip-adduction-peak.webp"
+],
+"sourceSha": [
+"cc737d6ae70c23af",
+"5a6f3be3f8ad9632"
+]
+},
+"hip-thrust": {
+"files": [
+"full/hip-thrust-a.webp",
+"full/hip-thrust-b.webp"
+],
+"source": [
+"images/flat/hip-thrust-start.webp",
+"images/flat/hip-thrust-peak.webp"
+],
+"sourceSha": [
+"9ebed9ca43e730f9",
+"6794aee8a00e9850"
+]
+},
+"hollow-body-hold": {
+"files": [
+"full/hollow-body-hold-a.webp"
+],
+"source": [
+"images/flat/hollow-body-hold-main.webp"
+],
+"sourceSha": [
+"ca4c0187a748445c"
+]
+},
+"horizontal-leg-press": {
+"files": [
+"full/horizontal-leg-press-a.webp",
+"full/horizontal-leg-press-b.webp"
+],
+"source": [
+"images/flat/horizontal-leg-press-start.webp",
+"images/flat/horizontal-leg-press-peak.webp"
+],
+"sourceSha": [
+"d79838de764195c3",
+"2d34fd87648e9e64"
+]
+},
+"human-flag": {
+"files": [
+"full/human-flag-a.webp"
+],
+"source": [
+"images/flat/human-flag-main.webp"
+],
+"sourceSha": [
+"aa9b7af1ef0c6e47"
+]
+},
+"hyperextension-hold-bench": {
+"files": [
+"full/hyperextension-hold-bench-a.webp"
+],
+"source": [
+"images/flat/hyperextension-hold-bench-main.webp"
+],
+"sourceSha": [
+"da65727b6f969c02"
+]
+},
+"inchworm": {
+"files": [
+"full/inchworm-a.webp",
+"full/inchworm-b.webp"
+],
+"source": [
+"images/flat/inchworm-start.webp",
+"images/flat/inchworm-peak.webp"
+],
+"sourceSha": [
+"f5346bdad67c5d6c",
+"4786c30cc9d16f53"
+]
+},
+"incline-bench-ez-bar-press": {
+"files": [
+"full/incline-bench-ez-bar-press-a.webp",
+"full/incline-bench-ez-bar-press-b.webp"
+],
+"source": [
+"images/flat/incline-bench-ez-bar-press-start.webp",
+"images/flat/incline-bench-ez-bar-press-peak.webp"
+],
+"sourceSha": [
+"c4576a13e6cf87c1",
+"72f81a776c467edf"
+]
+},
+"incline-bench-press": {
+"files": [
+"full/incline-bench-press-a.webp",
+"full/incline-bench-press-b.webp"
+],
+"source": [
+"images/flat/incline-bench-press-start.webp",
+"images/flat/incline-bench-press-peak.webp"
+],
+"sourceSha": [
+"804537bd7f59f42a",
+"76764916f278d91d"
+]
+},
+"incline-db-curl": {
+"files": [
+"full/incline-db-curl-a.webp",
+"full/incline-db-curl-b.webp"
+],
+"source": [
+"images/flat/incline-db-curl-start.webp",
+"images/flat/incline-db-curl-peak.webp"
+],
+"sourceSha": [
+"ef619d81c7b9bdf0",
+"e941128f3a335f7d"
+]
+},
+"incline-db-press": {
+"files": [
+"full/incline-db-press-a.webp",
+"full/incline-db-press-b.webp"
+],
+"source": [
+"images/flat/incline-db-press-start.webp",
+"images/flat/incline-db-press-peak.webp"
+],
+"sourceSha": [
+"6d0b56825dc11ab7",
+"a991276652817062"
+]
+},
+"incline-dumbbell-fly": {
+"files": [
+"full/incline-dumbbell-fly-a.webp",
+"full/incline-dumbbell-fly-b.webp"
+],
+"source": [
+"images/flat/incline-dumbbell-fly-start.webp",
+"images/flat/incline-dumbbell-fly-peak.webp"
+],
+"sourceSha": [
+"20ac8a9c69adad3e",
+"b35d38ba51aa4126"
+]
+},
+"incline-hammer-curl": {
+"files": [
+"full/incline-hammer-curl-a.webp",
+"full/incline-hammer-curl-b.webp"
+],
+"source": [
+"images/flat/incline-hammer-curl-start.webp",
+"images/flat/incline-hammer-curl-peak.webp"
+],
+"sourceSha": [
+"ef1d97e9f2f015b1",
+"471d29c7369b19fd"
+]
+},
+"incline-plank-hold": {
+"files": [
+"full/incline-plank-hold-a.webp"
+],
+"source": [
+"images/flat/incline-plank-hold-main.webp"
+],
+"sourceSha": [
+"8564df3aef8209b3"
+]
+},
+"incline-push-ups": {
+"files": [
+"full/incline-push-ups-a.webp",
+"full/incline-push-ups-b.webp"
+],
+"source": [
+"images/flat/incline-push-ups-start.webp",
+"images/flat/incline-push-ups-peak.webp"
+],
+"sourceSha": [
+"46b0c59719cc2c5f",
+"abb0b2e2996bcdfe"
+]
+},
+"incline-treadmill-walk": {
+"files": [
+"full/incline-treadmill-walk-a.webp"
+],
+"source": [
+"images/flat/incline-treadmill-walk-main.webp"
+],
+"sourceSha": [
+"1fdeebd93050b483"
+]
+},
+"inverted-row": {
+"files": [
+"full/inverted-row-a.webp",
+"full/inverted-row-b.webp"
+],
+"source": [
+"images/flat/inverted-row-start.webp",
+"images/flat/inverted-row-peak.webp"
+],
+"sourceSha": [
+"7f9c309c4a05632e",
+"6b4e7b6bec2ec479"
+]
+},
+"isometric-neck-side": {
+"files": [
+"full/isometric-neck-side-a.webp"
+],
+"source": [
+"images/flat/isometric-neck-side-main.webp"
+],
+"sourceSha": [
+"7f8826ee182e691e"
+]
+},
+"isometric-split-squat": {
+"files": [
+"full/isometric-split-squat-a.webp"
+],
+"source": [
+"images/flat/isometric-split-squat-main.webp"
+],
+"sourceSha": [
+"9415d0f32bfdb381"
+]
+},
+"jackknife-sit-up": {
+"files": [
+"full/jackknife-sit-up-a.webp",
+"full/jackknife-sit-up-b.webp"
+],
+"source": [
+"images/flat/jackknife-sit-up-start.webp",
+"images/flat/jackknife-sit-up-peak.webp"
+],
+"sourceSha": [
+"b63e623ef3d3fa5e",
+"c5f77b69375e815d"
+]
+},
+"jefferson-curl": {
+"files": [
+"full/jefferson-curl-a.webp",
+"full/jefferson-curl-b.webp"
+],
+"source": [
+"images/flat/jefferson-curl-start.webp",
+"images/flat/jefferson-curl-peak.webp"
+],
+"sourceSha": [
+"1c4a92a4251a0817",
+"c9759a4cd5fb5316"
+]
+},
+"jump-rope": {
+"files": [
+"full/jump-rope-a.webp"
+],
+"source": [
+"images/flat/jump-rope-main.webp"
+],
+"sourceSha": [
+"f17c8de312d140ff"
+]
+},
+"jump-squat": {
+"files": [
+"full/jump-squat-a.webp",
+"full/jump-squat-b.webp"
+],
+"source": [
+"images/flat/jump-squat-start.webp",
+"images/flat/jump-squat-peak.webp"
+],
+"sourceSha": [
+"76da50a6dbb1d809",
+"b61416ddd73198e5"
+]
+},
+"jumping-jacks": {
+"files": [
+"full/jumping-jacks-a.webp",
+"full/jumping-jacks-b.webp"
+],
+"source": [
+"images/flat/jumping-jacks-start.webp",
+"images/flat/jumping-jacks-peak.webp"
+],
+"sourceSha": [
+"3f5d49c59ae5ac7d",
+"55568810eb4b5299"
+]
+},
+"kb-step-up-to-balance": {
+"files": [
+"full/kb-step-up-to-balance-a.webp",
+"full/kb-step-up-to-balance-b.webp"
+],
+"source": [
+"images/flat/kb-step-up-to-balance-start.webp",
+"images/flat/kb-step-up-to-balance-peak.webp"
+],
+"sourceSha": [
+"7e24b5dce009c130",
+"6351d721c27d8632"
+]
+},
+"kettlebell-bottoms-up-hold": {
+"files": [
+"full/kettlebell-bottoms-up-hold-a.webp"
+],
+"source": [
+"images/flat/kettlebell-bottoms-up-hold-main.webp"
+],
+"sourceSha": [
+"9219b2ba91f8ffea"
+]
+},
+"kettlebell-bulgarian-split-squat": {
+"files": [
+"full/kettlebell-bulgarian-split-squat-a.webp",
+"full/kettlebell-bulgarian-split-squat-b.webp"
+],
+"source": [
+"images/flat/kettlebell-bulgarian-split-squat-start.webp",
+"images/flat/kettlebell-bulgarian-split-squat-peak.webp"
+],
+"sourceSha": [
+"f19ba2ffe4f1e488",
+"ea05935e833f2cea"
+]
+},
+"kettlebell-close-grip-floor-press": {
+"files": [
+"full/kettlebell-close-grip-floor-press-a.webp",
+"full/kettlebell-close-grip-floor-press-b.webp"
+],
+"source": [
+"images/flat/kettlebell-close-grip-floor-press-start.webp",
+"images/flat/kettlebell-close-grip-floor-press-peak.webp"
+],
+"sourceSha": [
+"08946f444ffb84b7",
+"bb4369c87087bc5a"
+]
+},
+"kettlebell-concentration-curl": {
+"files": [
+"full/kettlebell-concentration-curl-a.webp",
+"full/kettlebell-concentration-curl-b.webp"
+],
+"source": [
+"images/flat/kettlebell-concentration-curl-start.webp",
+"images/flat/kettlebell-concentration-curl-peak.webp"
+],
+"sourceSha": [
+"65d634165cdb7fbc",
+"f5994ea7d482c233"
+]
+},
+"kettlebell-curl": {
+"files": [
+"full/kettlebell-curl-a.webp",
+"full/kettlebell-curl-b.webp"
+],
+"source": [
+"images/flat/kettlebell-curl-start.webp",
+"images/flat/kettlebell-curl-peak.webp"
+],
+"sourceSha": [
+"8527ea76198ed730",
+"1c1e3376af571190"
+]
+},
+"kettlebell-curl-iso-hold": {
+"files": [
+"full/kettlebell-curl-iso-hold-a.webp"
+],
+"source": [
+"images/flat/kettlebell-curl-iso-hold-main.webp"
+],
+"sourceSha": [
+"eec59519382ccc83"
+]
+},
+"kettlebell-deadlift": {
+"files": [
+"full/kettlebell-deadlift-a.webp",
+"full/kettlebell-deadlift-b.webp"
+],
+"source": [
+"images/flat/kettlebell-deadlift-start.webp",
+"images/flat/kettlebell-deadlift-peak.webp"
+],
+"sourceSha": [
+"cc0358ad96a4b361",
+"659f5b49d3bfbdbd"
+]
+},
+"kettlebell-farmers-walk": {
+"files": [
+"full/kettlebell-farmers-walk-a.webp"
+],
+"source": [
+"images/flat/kettlebell-farmers-walk-main.webp"
+],
+"sourceSha": [
+"0e89790cb7f2d6aa"
+]
+},
+"kettlebell-floor-press": {
+"files": [
+"full/kettlebell-floor-press-a.webp",
+"full/kettlebell-floor-press-b.webp"
+],
+"source": [
+"images/flat/kettlebell-floor-press-start.webp",
+"images/flat/kettlebell-floor-press-peak.webp"
+],
+"sourceSha": [
+"937039deff2cac05",
+"bedaf53e6b89dfa3"
+]
+},
+"kettlebell-goblet-lunge": {
+"files": [
+"full/kettlebell-goblet-lunge-a.webp",
+"full/kettlebell-goblet-lunge-b.webp"
+],
+"source": [
+"images/flat/kettlebell-goblet-lunge-start.webp",
+"images/flat/kettlebell-goblet-lunge-peak.webp"
+],
+"sourceSha": [
+"4009b253f15d5339",
+"51b8a6f02beb342b"
+]
+},
+"kettlebell-halo": {
+"files": [
+"full/kettlebell-halo-a.webp",
+"full/kettlebell-halo-b.webp"
+],
+"source": [
+"images/flat/kettlebell-halo-start.webp",
+"images/flat/kettlebell-halo-peak.webp"
+],
+"sourceSha": [
+"7846b8053a5c6e5d",
+"a84056aa458ca09b"
+]
+},
+"kettlebell-hammer-curl": {
+"files": [
+"full/kettlebell-hammer-curl-a.webp",
+"full/kettlebell-hammer-curl-b.webp"
+],
+"source": [
+"images/flat/kettlebell-hammer-curl-start.webp",
+"images/flat/kettlebell-hammer-curl-peak.webp"
+],
+"sourceSha": [
+"b07a9992e53f7020",
+"3c031d048c680275"
+]
+},
+"kettlebell-hip-thrust": {
+"files": [
+"full/kettlebell-hip-thrust-a.webp",
+"full/kettlebell-hip-thrust-b.webp"
+],
+"source": [
+"images/flat/kettlebell-hip-thrust-start.webp",
+"images/flat/kettlebell-hip-thrust-peak.webp"
+],
+"sourceSha": [
+"89a06c739874024e",
+"351fccfaeced48fb"
+]
+},
+"kettlebell-kickstand-deadlift": {
+"files": [
+"full/kettlebell-kickstand-deadlift-a.webp",
+"full/kettlebell-kickstand-deadlift-b.webp"
+],
+"source": [
+"images/flat/kettlebell-kickstand-deadlift-start.webp",
+"images/flat/kettlebell-kickstand-deadlift-peak.webp"
+],
+"sourceSha": [
+"e5dc4f3810d0afaf",
+"796769dea80f3d70"
+]
+},
+"kettlebell-lunge-press": {
+"files": [
+"full/kettlebell-lunge-press-a.webp",
+"full/kettlebell-lunge-press-b.webp"
+],
+"source": [
+"images/flat/kettlebell-lunge-press-start.webp",
+"images/flat/kettlebell-lunge-press-peak.webp"
+],
+"sourceSha": [
+"7ca2c29c9bf42b64",
+"bd4eda2e777f61ea"
+]
+},
+"kettlebell-offset-reverse-lunge-and-press": {
+"files": [
+"full/kettlebell-offset-reverse-lunge-and-press-a.webp",
+"full/kettlebell-offset-reverse-lunge-and-press-b.webp"
+],
+"source": [
+"images/flat/kettlebell-offset-reverse-lunge-and-press-start.webp",
+"images/flat/kettlebell-offset-reverse-lunge-and-press-peak.webp"
+],
+"sourceSha": [
+"6fc6c650abadc92a",
+"a93822b6787a223a"
+]
+},
+"kettlebell-overhead-carry": {
+"files": [
+"full/kettlebell-overhead-carry-a.webp"
+],
+"source": [
+"images/flat/kettlebell-overhead-carry-main.webp"
+],
+"sourceSha": [
+"58417f541f0022c5"
+]
+},
+"kettlebell-overhead-hold": {
+"files": [
+"full/kettlebell-overhead-hold-a.webp"
+],
+"source": [
+"images/flat/kettlebell-overhead-hold-main.webp"
+],
+"sourceSha": [
+"cab19725f2242752"
+]
+},
+"kettlebell-overhead-tricep-extension": {
+"files": [
+"full/kettlebell-overhead-tricep-extension-a.webp",
+"full/kettlebell-overhead-tricep-extension-b.webp"
+],
+"source": [
+"images/flat/kettlebell-overhead-tricep-extension-start.webp",
+"images/flat/kettlebell-overhead-tricep-extension-peak.webp"
+],
+"sourceSha": [
+"e863adfe3c2148dd",
+"4d00f5c67f3725b5"
+]
+},
+"kettlebell-pistol-squat": {
+"files": [
+"full/kettlebell-pistol-squat-a.webp",
+"full/kettlebell-pistol-squat-b.webp"
+],
+"source": [
+"images/flat/kettlebell-pistol-squat-start.webp",
+"images/flat/kettlebell-pistol-squat-peak.webp"
+],
+"sourceSha": [
+"494ccd6f90abbfd9",
+"35a17862d30f1535"
+]
+},
+"kettlebell-pullover": {
+"files": [
+"full/kettlebell-pullover-a.webp",
+"full/kettlebell-pullover-b.webp"
+],
+"source": [
+"images/flat/kettlebell-pullover-start.webp",
+"images/flat/kettlebell-pullover-peak.webp"
+],
+"sourceSha": [
+"0e79489a5c5c1ef1",
+"73a1c1a3a0524805"
+]
+},
+"kettlebell-rack-hold": {
+"files": [
+"full/kettlebell-rack-hold-a.webp"
+],
+"source": [
+"images/flat/kettlebell-rack-hold-main.webp"
+],
+"sourceSha": [
+"3a0a460c96475434"
+]
+},
+"kettlebell-reverse-lunge": {
+"files": [
+"full/kettlebell-reverse-lunge-a.webp",
+"full/kettlebell-reverse-lunge-b.webp"
+],
+"source": [
+"images/flat/kettlebell-reverse-lunge-start.webp",
+"images/flat/kettlebell-reverse-lunge-peak.webp"
+],
+"sourceSha": [
+"166820383d8c18a9",
+"b089b9e3edbc5a43"
+]
+},
+"kettlebell-reverse-wrist-curl": {
+"files": [
+"full/kettlebell-reverse-wrist-curl-a.webp",
+"full/kettlebell-reverse-wrist-curl-b.webp"
+],
+"source": [
+"images/flat/kettlebell-reverse-wrist-curl-start.webp",
+"images/flat/kettlebell-reverse-wrist-curl-peak.webp"
+],
+"sourceSha": [
+"649372274a467ded",
+"5a61992d7fc7d730"
+]
+},
+"kettlebell-rotational-lunge": {
+"files": [
+"full/kettlebell-rotational-lunge-a.webp",
+"full/kettlebell-rotational-lunge-b.webp"
+],
+"source": [
+"images/flat/kettlebell-rotational-lunge-start.webp",
+"images/flat/kettlebell-rotational-lunge-peak.webp"
+],
+"sourceSha": [
+"b16f2f24613af111",
+"2fe00435e50ecb3f"
+]
+},
+"kettlebell-russian-twist": {
+"files": [
+"full/kettlebell-russian-twist-a.webp",
+"full/kettlebell-russian-twist-b.webp"
+],
+"source": [
+"images/flat/kettlebell-russian-twist-start.webp",
+"images/flat/kettlebell-russian-twist-peak.webp"
+],
+"sourceSha": [
+"cd26addb7a1c9097",
+"f8eaefe6184dddb7"
+]
+},
+"kettlebell-shrug": {
+"files": [
+"full/kettlebell-shrug-a.webp",
+"full/kettlebell-shrug-b.webp"
+],
+"source": [
+"images/flat/kettlebell-shrug-start.webp",
+"images/flat/kettlebell-shrug-peak.webp"
+],
+"sourceSha": [
+"0b8ed6719e8ef31c",
+"77eaa655d15d4b65"
+]
+},
+"kettlebell-single-leg-deadlift": {
+"files": [
+"full/kettlebell-single-leg-deadlift-a.webp",
+"full/kettlebell-single-leg-deadlift-b.webp"
+],
+"source": [
+"images/flat/kettlebell-single-leg-deadlift-start.webp",
+"images/flat/kettlebell-single-leg-deadlift-peak.webp"
+],
+"sourceSha": [
+"afc005a43cfdfc91",
+"dcf531cb3a29a0d7"
+]
+},
+"kettlebell-skull-crusher": {
+"files": [
+"full/kettlebell-skull-crusher-a.webp",
+"full/kettlebell-skull-crusher-b.webp"
+],
+"source": [
+"images/flat/kettlebell-skull-crusher-start.webp",
+"images/flat/kettlebell-skull-crusher-peak.webp"
+],
+"sourceSha": [
+"0ad76f6dea470598",
+"c32761727927555b"
+]
+},
+"kettlebell-squat": {
+"files": [
+"full/kettlebell-squat-a.webp",
+"full/kettlebell-squat-b.webp"
+],
+"source": [
+"images/flat/kettlebell-squat-start.webp",
+"images/flat/kettlebell-squat-peak.webp"
+],
+"sourceSha": [
+"1ce3b568deb8011f",
+"57c7e3da3bcfed91"
+]
+},
+"kettlebell-sumo-deadlift": {
+"files": [
+"full/kettlebell-sumo-deadlift-a.webp",
+"full/kettlebell-sumo-deadlift-b.webp"
+],
+"source": [
+"images/flat/kettlebell-sumo-deadlift-start.webp",
+"images/flat/kettlebell-sumo-deadlift-peak.webp"
+],
+"sourceSha": [
+"5e37d9c6d56caea6",
+"f4d12f7d16ec3845"
+]
+},
+"kettlebell-sumo-high-pull": {
+"files": [
+"full/kettlebell-sumo-high-pull-a.webp",
+"full/kettlebell-sumo-high-pull-b.webp"
+],
+"source": [
+"images/flat/kettlebell-sumo-high-pull-start.webp",
+"images/flat/kettlebell-sumo-high-pull-peak.webp"
+],
+"sourceSha": [
+"0659629cdb426f92",
+"57646c24fad4eec4"
+]
+},
+"kettlebell-svend-press": {
+"files": [
+"full/kettlebell-svend-press-a.webp",
+"full/kettlebell-svend-press-b.webp"
+],
+"source": [
+"images/flat/kettlebell-svend-press-start.webp",
+"images/flat/kettlebell-svend-press-peak.webp"
+],
+"sourceSha": [
+"dd393f863761a3bb",
+"ea3acb229293b235"
+]
+},
+"kettlebell-swing": {
+"files": [
+"full/kettlebell-swing-a.webp",
+"full/kettlebell-swing-b.webp"
+],
+"source": [
+"images/flat/kettlebell-swing-start.webp",
+"images/flat/kettlebell-swing-peak.webp"
+],
+"sourceSha": [
+"b4ea6c8462f26dc5",
+"d1a4236c7d110d06"
+]
+},
+"kettlebell-swing-clean": {
+"files": [
+"full/kettlebell-swing-clean-a.webp",
+"full/kettlebell-swing-clean-b.webp"
+],
+"source": [
+"images/flat/kettlebell-swing-clean-start.webp",
+"images/flat/kettlebell-swing-clean-peak.webp"
+],
+"sourceSha": [
+"0583fd979383a58d",
+"b9bbdc87f305493e"
+]
+},
+"kettlebell-tibialis-raise": {
+"files": [
+"full/kettlebell-tibialis-raise-a.webp",
+"full/kettlebell-tibialis-raise-b.webp"
+],
+"source": [
+"images/flat/kettlebell-tibialis-raise-start.webp",
+"images/flat/kettlebell-tibialis-raise-peak.webp"
+],
+"sourceSha": [
+"84bc8a5df06c2b19",
+"116f78e8723d6994"
+]
+},
+"kettlebell-turkish-get-ups": {
+"files": [
+"full/kettlebell-turkish-get-ups-a.webp",
+"full/kettlebell-turkish-get-ups-b.webp"
+],
+"source": [
+"images/flat/kettlebell-turkish-get-ups-start.webp",
+"images/flat/kettlebell-turkish-get-ups-peak.webp"
+],
+"sourceSha": [
+"8bdb0d65a06cde5a",
+"f81fa6cc59253b22"
+]
+},
+"kettlebell-windmills": {
+"files": [
+"full/kettlebell-windmills-a.webp",
+"full/kettlebell-windmills-b.webp"
+],
+"source": [
+"images/flat/kettlebell-windmills-start.webp",
+"images/flat/kettlebell-windmills-peak.webp"
+],
+"sourceSha": [
+"171c15e3bdeb4959",
+"21f70e22ed0ea4de"
+]
+},
+"kettlebell-wrist-curl": {
+"files": [
+"full/kettlebell-wrist-curl-a.webp",
+"full/kettlebell-wrist-curl-b.webp"
+],
+"source": [
+"images/flat/kettlebell-wrist-curl-start.webp",
+"images/flat/kettlebell-wrist-curl-peak.webp"
+],
+"sourceSha": [
+"27af378301569e36",
+"99f5ec4b664cfb3b"
+]
+},
+"knee-push-ups": {
+"files": [
+"full/knee-push-ups-a.webp",
+"full/knee-push-ups-b.webp"
+],
+"source": [
+"images/flat/knee-push-ups-start.webp",
+"images/flat/knee-push-ups-peak.webp"
+],
+"sourceSha": [
+"01c4712abd4f0e4d",
+"504ad6d322b2e0db"
+]
+},
+"knee-to-chest-stretch": {
+"files": [
+"full/knee-to-chest-stretch-a.webp"
+],
+"source": [
+"images/flat/knee-to-chest-stretch-main.webp"
+],
+"sourceSha": [
+"13aa1438925bf899"
+]
+},
+"kneeling-cable-row": {
+"files": [
+"full/kneeling-cable-row-a.webp",
+"full/kneeling-cable-row-b.webp"
+],
+"source": [
+"images/flat/kneeling-cable-row-start.webp",
+"images/flat/kneeling-cable-row-peak.webp"
+],
+"sourceSha": [
+"d83b426cd9b34b3b",
+"74a8caed968d5341"
+]
+},
+"kneeling-hip-flexor-stretch": {
+"files": [
+"full/kneeling-hip-flexor-stretch-a.webp"
+],
+"source": [
+"images/flat/kneeling-hip-flexor-stretch-main.webp"
+],
+"sourceSha": [
+"c33369a88402c4c2"
+]
+},
+"kneeling-wrist-stretch": {
+"files": [
+"full/kneeling-wrist-stretch-a.webp"
+],
+"source": [
+"images/flat/kneeling-wrist-stretch-main.webp"
+],
+"sourceSha": [
+"40e61ec68b55c804"
+]
+},
+"l-sit": {
+"files": [
+"full/l-sit-a.webp"
+],
+"source": [
+"images/flat/l-sit-main.webp"
+],
+"sourceSha": [
+"ea349697ffb6ff08"
+]
+},
+"landmine-press": {
+"files": [
+"full/landmine-press-a.webp",
+"full/landmine-press-b.webp"
+],
+"source": [
+"images/flat/landmine-press-start.webp",
+"images/flat/landmine-press-peak.webp"
+],
+"sourceSha": [
+"fd4a17a6fa4c6350",
+"0d1aba886f88bbc3"
+]
+},
+"landmine-single-arm-overhead-hold": {
+"files": [
+"full/landmine-single-arm-overhead-hold-a.webp"
+],
+"source": [
+"images/flat/landmine-single-arm-overhead-hold-main.webp"
+],
+"sourceSha": [
+"491fab2513df8542"
+]
+},
+"lat-pulldown": {
+"files": [
+"full/lat-pulldown-a.webp",
+"full/lat-pulldown-b.webp"
+],
+"source": [
+"images/flat/lat-pulldown-start.webp",
+"images/flat/lat-pulldown-peak.webp"
+],
+"sourceSha": [
+"4cb61a49bfacf947",
+"5045afd713161db9"
+]
+},
+"lateral-leg-swing": {
+"files": [
+"full/lateral-leg-swing-a.webp",
+"full/lateral-leg-swing-b.webp"
+],
+"source": [
+"images/flat/lateral-leg-swing-start.webp",
+"images/flat/lateral-leg-swing-peak.webp"
+],
+"sourceSha": [
+"50081dc36b3ffd71",
+"a9c2dc25ea44fa9a"
+]
+},
+"lateral-raise": {
+"files": [
+"full/lateral-raise-a.webp",
+"full/lateral-raise-b.webp"
+],
+"source": [
+"images/flat/lateral-raise-start.webp",
+"images/flat/lateral-raise-peak.webp"
+],
+"sourceSha": [
+"6993bfa0e16b0609",
+"65f3e3180a2ff014"
+]
+},
+"lean-back-90-90-hold": {
+"files": [
+"full/lean-back-90-90-hold-a.webp"
+],
+"source": [
+"images/flat/lean-back-90-90-hold-main.webp"
+],
+"sourceSha": [
+"55f843ee5c7506ab"
+]
+},
+"leg-curl": {
+"files": [
+"full/leg-curl-a.webp",
+"full/leg-curl-b.webp"
+],
+"source": [
+"images/flat/leg-curl-start.webp",
+"images/flat/leg-curl-peak.webp"
+],
+"sourceSha": [
+"9eed895562e2a3d7",
+"e1f4229433709ce4"
+]
+},
+"leg-extension": {
+"files": [
+"full/leg-extension-a.webp",
+"full/leg-extension-b.webp"
+],
+"source": [
+"images/flat/leg-extension-start.webp",
+"images/flat/leg-extension-peak.webp"
+],
+"sourceSha": [
+"97c34b7bbd7c3278",
+"04f79670ee65dd0e"
+]
+},
+"leg-press": {
+"files": [
+"full/leg-press-a.webp",
+"full/leg-press-b.webp"
+],
+"source": [
+"images/flat/leg-press-start.webp",
+"images/flat/leg-press-peak.webp"
+],
+"sourceSha": [
+"68c7769b023cab2f",
+"2115ffe5c1363ad8"
+]
+},
+"leg-swing-front-to-back": {
+"files": [
+"full/leg-swing-front-to-back-a.webp",
+"full/leg-swing-front-to-back-b.webp"
+],
+"source": [
+"images/flat/leg-swing-front-to-back-start.webp",
+"images/flat/leg-swing-front-to-back-peak.webp"
+],
+"sourceSha": [
+"438b466d886b81dc",
+"6dad934123657e28"
+]
+},
+"legs-up-the-wall": {
+"files": [
+"full/legs-up-the-wall-a.webp"
+],
+"source": [
+"images/flat/legs-up-the-wall-main.webp"
+],
+"sourceSha": [
+"a30ddf7179f16200"
+]
+},
+"lizard-stretch": {
+"files": [
+"full/lizard-stretch-a.webp"
+],
+"source": [
+"images/flat/lizard-stretch-main.webp"
+],
+"sourceSha": [
+"f9e59117b4b3eeac"
+]
+},
+"locust-pose": {
+"files": [
+"full/locust-pose-a.webp"
+],
+"source": [
+"images/flat/locust-pose-main.webp"
+],
+"sourceSha": [
+"70e3b0b830837416"
+]
+},
+"low-lunge": {
+"files": [
+"full/low-lunge-a.webp"
+],
+"source": [
+"images/flat/low-lunge-main.webp"
+],
+"sourceSha": [
+"a3e43ebac643e5df"
+]
+},
+"low-lunge-to-half-split": {
+"files": [
+"full/low-lunge-to-half-split-a.webp",
+"full/low-lunge-to-half-split-b.webp"
+],
+"source": [
+"images/flat/low-lunge-to-half-split-start.webp",
+"images/flat/low-lunge-to-half-split-peak.webp"
+],
+"sourceSha": [
+"47f52b99e7c4de67",
+"0d4fbb97b8fd6370"
+]
+},
+"lunge": {
+"files": [
+"full/lunge-a.webp",
+"full/lunge-b.webp"
+],
+"source": [
+"images/flat/lunge-start.webp",
+"images/flat/lunge-peak.webp"
+],
+"sourceSha": [
+"ed90d9f5109d3ddb",
+"5a7e7bce85a3e9b0"
+]
+},
+"lying-leg-raise": {
+"files": [
+"full/lying-leg-raise-a.webp",
+"full/lying-leg-raise-b.webp"
+],
+"source": [
+"images/flat/lying-leg-raise-start.webp",
+"images/flat/lying-leg-raise-peak.webp"
+],
+"sourceSha": [
+"85481e15b39c3729",
+"5fb535aca720818e"
+]
+},
+"lying-quad-stretch": {
+"files": [
+"full/lying-quad-stretch-a.webp"
+],
+"source": [
+"images/flat/lying-quad-stretch-main.webp"
+],
+"sourceSha": [
+"de136efc32fa2fc6"
+]
+},
+"lying-tricep-extension": {
+"files": [
+"full/lying-tricep-extension-a.webp",
+"full/lying-tricep-extension-b.webp"
+],
+"source": [
+"images/flat/lying-tricep-extension-start.webp",
+"images/flat/lying-tricep-extension-peak.webp"
+],
+"sourceSha": [
+"dc9789b07aefc77f",
+"ee82de89268f85ba"
+]
+},
+"machine-back-extension": {
+"files": [
+"full/machine-back-extension-a.webp",
+"full/machine-back-extension-b.webp"
+],
+"source": [
+"images/flat/machine-back-extension-start.webp",
+"images/flat/machine-back-extension-peak.webp"
+],
+"sourceSha": [
+"6392e0d77a584fb3",
+"9fda1b8e381b0c33"
+]
+},
+"machine-bicep-curl": {
+"files": [
+"full/machine-bicep-curl-a.webp",
+"full/machine-bicep-curl-b.webp"
+],
+"source": [
+"images/flat/machine-bicep-curl-start.webp",
+"images/flat/machine-bicep-curl-peak.webp"
+],
+"sourceSha": [
+"faf417984d595f57",
+"6a2f9b9e2154ed6c"
+]
+},
+"machine-calf-raise": {
+"files": [
+"full/machine-calf-raise-a.webp",
+"full/machine-calf-raise-b.webp"
+],
+"source": [
+"images/flat/machine-calf-raise-start.webp",
+"images/flat/machine-calf-raise-peak.webp"
+],
+"sourceSha": [
+"811bd64a2b26039e",
+"10b1c0808a7cf81a"
+]
+},
+"machine-chest-fly": {
+"files": [
+"full/machine-chest-fly-a.webp",
+"full/machine-chest-fly-b.webp"
+],
+"source": [
+"images/flat/machine-chest-fly-start.webp",
+"images/flat/machine-chest-fly-peak.webp"
+],
+"sourceSha": [
+"caadbe60f0d42884",
+"58981486c850191e"
+]
+},
+"machine-preacher-curl": {
+"files": [
+"full/machine-preacher-curl-a.webp",
+"full/machine-preacher-curl-b.webp"
+],
+"source": [
+"images/flat/machine-preacher-curl-start.webp",
+"images/flat/machine-preacher-curl-peak.webp"
+],
+"sourceSha": [
+"17958b48805a66df",
+"9ff753a4102e7b88"
+]
+},
+"machine-reverse-fly": {
+"files": [
+"full/machine-reverse-fly-a.webp",
+"full/machine-reverse-fly-b.webp"
+],
+"source": [
+"images/flat/machine-reverse-fly-start.webp",
+"images/flat/machine-reverse-fly-peak.webp"
+],
+"sourceSha": [
+"f8e602c61cd62e90",
+"7573aed858e93219"
+]
+},
+"machine-seated-crunch": {
+"files": [
+"full/machine-seated-crunch-a.webp",
+"full/machine-seated-crunch-b.webp"
+],
+"source": [
+"images/flat/machine-seated-crunch-start.webp",
+"images/flat/machine-seated-crunch-peak.webp"
+],
+"sourceSha": [
+"2e2f42dc7c711d48",
+"3620217c5b652fb2"
+]
+},
+"machine-shoulder-press": {
+"files": [
+"full/machine-shoulder-press-a.webp",
+"full/machine-shoulder-press-b.webp"
+],
+"source": [
+"images/flat/machine-shoulder-press-start.webp",
+"images/flat/machine-shoulder-press-peak.webp"
+],
+"sourceSha": [
+"a2a66f8e85402031",
+"45b9903130aa2869"
+]
+},
+"machine-triceps-extension": {
+"files": [
+"full/machine-triceps-extension-a.webp",
+"full/machine-triceps-extension-b.webp"
+],
+"source": [
+"images/flat/machine-triceps-extension-start.webp",
+"images/flat/machine-triceps-extension-peak.webp"
+],
+"sourceSha": [
+"c85afad1811f614f",
+"845c2612f2c6d1f1"
+]
+},
+"medicine-ball-side-throw": {
+"files": [
+"full/medicine-ball-side-throw-a.webp",
+"full/medicine-ball-side-throw-b.webp"
+],
+"source": [
+"images/flat/medicine-ball-side-throw-start.webp",
+"images/flat/medicine-ball-side-throw-peak.webp"
+],
+"sourceSha": [
+"a9c0fc1759f8fc3f",
+"97087bc4b7dfaa47"
+]
+},
+"medicine-ball-slam": {
+"files": [
+"full/medicine-ball-slam-a.webp",
+"full/medicine-ball-slam-b.webp"
+],
+"source": [
+"images/flat/medicine-ball-slam-start.webp",
+"images/flat/medicine-ball-slam-peak.webp"
+],
+"sourceSha": [
+"0728f7172773d5c3",
+"57a2dbfa964e6062"
+]
+},
+"mountain-climbers": {
+"files": [
+"full/mountain-climbers-a.webp",
+"full/mountain-climbers-b.webp"
+],
+"source": [
+"images/flat/mountain-climbers-start.webp",
+"images/flat/mountain-climbers-peak.webp"
+],
+"sourceSha": [
+"140332bb263e70bf",
+"8dd7f77ab3106dfb"
+]
+},
+"mountain-pose": {
+"files": [
+"full/mountain-pose-a.webp"
+],
+"source": [
+"images/flat/mountain-pose-main.webp"
+],
+"sourceSha": [
+"3cf303af2487ae0c"
+]
+},
+"muscle-snatch": {
+"files": [
+"full/muscle-snatch-a.webp",
+"full/muscle-snatch-b.webp"
+],
+"source": [
+"images/flat/muscle-snatch-start.webp",
+"images/flat/muscle-snatch-peak.webp"
+],
+"sourceSha": [
+"7c7fea5007d55af5",
+"caa1fdf09389e6f9"
+]
+},
+"muscle-ups": {
+"files": [
+"full/muscle-ups-a.webp",
+"full/muscle-ups-b.webp"
+],
+"source": [
+"images/flat/muscle-ups-start.webp",
+"images/flat/muscle-ups-peak.webp"
+],
+"sourceSha": [
+"a4f352fbea7b3308",
+"031e4f3d2a69fe03"
+]
+},
+"neck-side-stretch": {
+"files": [
+"full/neck-side-stretch-a.webp"
+],
+"source": [
+"images/flat/neck-side-stretch-main.webp"
+],
+"sourceSha": [
+"dc1e5c0a4f6f89dc"
+]
+},
+"negative-pull-ups": {
+"files": [
+"full/negative-pull-ups-a.webp",
+"full/negative-pull-ups-b.webp"
+],
+"source": [
+"images/flat/negative-pull-ups-start.webp",
+"images/flat/negative-pull-ups-peak.webp"
+],
+"sourceSha": [
+"20886d28d3e931ae",
+"48c5a209b8680a24"
+]
+},
+"neutral-grip-pull-ups": {
+"files": [
+"full/neutral-grip-pull-ups-a.webp",
+"full/neutral-grip-pull-ups-b.webp"
+],
+"source": [
+"images/flat/neutral-grip-pull-ups-start.webp",
+"images/flat/neutral-grip-pull-ups-peak.webp"
+],
+"sourceSha": [
+"ec4333d5a9a0d197",
+"3fd7977406d9ea49"
+]
+},
+"nordic-hamstring-curl": {
+"files": [
+"full/nordic-hamstring-curl-a.webp",
+"full/nordic-hamstring-curl-b.webp"
+],
+"source": [
+"images/flat/nordic-hamstring-curl-start.webp",
+"images/flat/nordic-hamstring-curl-peak.webp"
+],
+"sourceSha": [
+"4ab9f329301822dc",
+"0ca5f0340b80d77d"
+]
+},
+"ohp": {
+"files": [
+"full/ohp-a.webp",
+"full/ohp-b.webp"
+],
+"source": [
+"images/flat/ohp-start.webp",
+"images/flat/ohp-peak.webp"
+],
+"sourceSha": [
+"4d7cd73c2a1cc1f4",
+"896371a20c1d8c3e"
+]
+},
+"one-arm-dumbbell-preacher-curl": {
+"files": [
+"full/one-arm-dumbbell-preacher-curl-a.webp",
+"full/one-arm-dumbbell-preacher-curl-b.webp"
+],
+"source": [
+"images/flat/one-arm-dumbbell-preacher-curl-start.webp",
+"images/flat/one-arm-dumbbell-preacher-curl-peak.webp"
+],
+"sourceSha": [
+"e61adebab3ae19d0",
+"83e0bebab19657b7"
+]
+},
+"one-arm-dumbbell-push-press": {
+"files": [
+"full/one-arm-dumbbell-push-press-a.webp",
+"full/one-arm-dumbbell-push-press-b.webp"
+],
+"source": [
+"images/flat/one-arm-dumbbell-push-press-start.webp",
+"images/flat/one-arm-dumbbell-push-press-peak.webp"
+],
+"sourceSha": [
+"96961978f6b90eab",
+"8d3bb96ec01e19ff"
+]
+},
+"one-arm-dumbbell-shoulder-press": {
+"files": [
+"full/one-arm-dumbbell-shoulder-press-a.webp",
+"full/one-arm-dumbbell-shoulder-press-b.webp"
+],
+"source": [
+"images/flat/one-arm-dumbbell-shoulder-press-start.webp",
+"images/flat/one-arm-dumbbell-shoulder-press-peak.webp"
+],
+"sourceSha": [
+"9c36c2bc645a08f4",
+"d30e7f97065f48ea"
+]
+},
+"one-arm-dumbbell-swing": {
+"files": [
+"full/one-arm-dumbbell-swing-a.webp",
+"full/one-arm-dumbbell-swing-b.webp"
+],
+"source": [
+"images/flat/one-arm-dumbbell-swing-start.webp",
+"images/flat/one-arm-dumbbell-swing-peak.webp"
+],
+"sourceSha": [
+"40f82054e290632d",
+"0858a478bdce73c6"
+]
+},
+"one-arm-kettlebell-bicep-curl": {
+"files": [
+"full/one-arm-kettlebell-bicep-curl-a.webp",
+"full/one-arm-kettlebell-bicep-curl-b.webp"
+],
+"source": [
+"images/flat/one-arm-kettlebell-bicep-curl-start.webp",
+"images/flat/one-arm-kettlebell-bicep-curl-peak.webp"
+],
+"sourceSha": [
+"0b1cc745d5decff2",
+"c6e43fa5d750f072"
+]
+},
+"one-arm-kettlebell-bottoms-up-press": {
+"files": [
+"full/one-arm-kettlebell-bottoms-up-press-a.webp",
+"full/one-arm-kettlebell-bottoms-up-press-b.webp"
+],
+"source": [
+"images/flat/one-arm-kettlebell-bottoms-up-press-start.webp",
+"images/flat/one-arm-kettlebell-bottoms-up-press-peak.webp"
+],
+"sourceSha": [
+"283750b0e71b887f",
+"342621c56ffdb29e"
+]
+},
+"one-arm-kettlebell-floor-glute-bridge-press": {
+"files": [
+"full/one-arm-kettlebell-floor-glute-bridge-press-a.webp",
+"full/one-arm-kettlebell-floor-glute-bridge-press-b.webp"
+],
+"source": [
+"images/flat/one-arm-kettlebell-floor-glute-bridge-press-start.webp",
+"images/flat/one-arm-kettlebell-floor-glute-bridge-press-peak.webp"
+],
+"sourceSha": [
+"1b39928f93bac8f8",
+"6050e0d54b9953ac"
+]
+},
+"one-arm-kettlebell-floor-press": {
+"files": [
+"full/one-arm-kettlebell-floor-press-a.webp",
+"full/one-arm-kettlebell-floor-press-b.webp"
+],
+"source": [
+"images/flat/one-arm-kettlebell-floor-press-start.webp",
+"images/flat/one-arm-kettlebell-floor-press-peak.webp"
+],
+"sourceSha": [
+"28dff523304a881f",
+"9ecb09c5c5979322"
+]
+},
+"one-arm-kettlebell-front-squat": {
+"files": [
+"full/one-arm-kettlebell-front-squat-a.webp",
+"full/one-arm-kettlebell-front-squat-b.webp"
+],
+"source": [
+"images/flat/one-arm-kettlebell-front-squat-start.webp",
+"images/flat/one-arm-kettlebell-front-squat-peak.webp"
+],
+"sourceSha": [
+"11290444016bc7ab",
+"4c9ff7ad0c449b55"
+]
+},
+"one-arm-kettlebell-push-press": {
+"files": [
+"full/one-arm-kettlebell-push-press-a.webp",
+"full/one-arm-kettlebell-push-press-b.webp"
+],
+"source": [
+"images/flat/one-arm-kettlebell-push-press-start.webp",
+"images/flat/one-arm-kettlebell-push-press-peak.webp"
+],
+"sourceSha": [
+"ac9906d851cc295f",
+"846fceb8e7ce0e5f"
+]
+},
+"one-arm-kettlebell-row": {
+"files": [
+"full/one-arm-kettlebell-row-a.webp",
+"full/one-arm-kettlebell-row-b.webp"
+],
+"source": [
+"images/flat/one-arm-kettlebell-row-start.webp",
+"images/flat/one-arm-kettlebell-row-peak.webp"
+],
+"sourceSha": [
+"7a6e024713da8e32",
+"c24d8dfd1885fbe2"
+]
+},
+"one-arm-kettlebell-shoulder-press": {
+"files": [
+"full/one-arm-kettlebell-shoulder-press-a.webp",
+"full/one-arm-kettlebell-shoulder-press-b.webp"
+],
+"source": [
+"images/flat/one-arm-kettlebell-shoulder-press-start.webp",
+"images/flat/one-arm-kettlebell-shoulder-press-peak.webp"
+],
+"sourceSha": [
+"291fe79ae03f6ca0",
+"30664ef12da3f2c6"
+]
+},
+"one-arm-kettlebell-swing": {
+"files": [
+"full/one-arm-kettlebell-swing-a.webp",
+"full/one-arm-kettlebell-swing-b.webp"
+],
+"source": [
+"images/flat/one-arm-kettlebell-swing-start.webp",
+"images/flat/one-arm-kettlebell-swing-peak.webp"
+],
+"sourceSha": [
+"f13165a78b3cc2c6",
+"039df73038a3c32f"
+]
+},
+"one-arm-kettlebell-tricep-kickback": {
+"files": [
+"full/one-arm-kettlebell-tricep-kickback-a.webp",
+"full/one-arm-kettlebell-tricep-kickback-b.webp"
+],
+"source": [
+"images/flat/one-arm-kettlebell-tricep-kickback-start.webp",
+"images/flat/one-arm-kettlebell-tricep-kickback-peak.webp"
+],
+"sourceSha": [
+"35c46f1f696f4c59",
+"23fec32d21fefe6b"
+]
+},
+"one-arm-landmine-press": {
+"files": [
+"full/one-arm-landmine-press-a.webp",
+"full/one-arm-landmine-press-b.webp"
+],
+"source": [
+"images/flat/one-arm-landmine-press-start.webp",
+"images/flat/one-arm-landmine-press-peak.webp"
+],
+"sourceSha": [
+"1e40ca76ea0e8965",
+"efc9c0879436acd4"
+]
+},
+"one-arm-lat-pulldown": {
+"files": [
+"full/one-arm-lat-pulldown-a.webp",
+"full/one-arm-lat-pulldown-b.webp"
+],
+"source": [
+"images/flat/one-arm-lat-pulldown-start.webp",
+"images/flat/one-arm-lat-pulldown-peak.webp"
+],
+"sourceSha": [
+"3d8bf06d982eff8b",
+"49262f467252c4e4"
+]
+},
+"one-arm-seated-cable-row": {
+"files": [
+"full/one-arm-seated-cable-row-a.webp",
+"full/one-arm-seated-cable-row-b.webp"
+],
+"source": [
+"images/flat/one-arm-seated-cable-row-start.webp",
+"images/flat/one-arm-seated-cable-row-peak.webp"
+],
+"sourceSha": [
+"58dbfd5769ca4c73",
+"91c7e8e967b4a467"
+]
+},
+"one-arm-single-leg-dumbbell-romanian-deadlift": {
+"files": [
+"full/one-arm-single-leg-dumbbell-romanian-deadlift-a.webp",
+"full/one-arm-single-leg-dumbbell-romanian-deadlift-b.webp"
+],
+"source": [
+"images/flat/one-arm-single-leg-dumbbell-romanian-deadlift-start.webp",
+"images/flat/one-arm-single-leg-dumbbell-romanian-deadlift-peak.webp"
+],
+"sourceSha": [
+"57d6c9ae05bae395",
+"9c5bfe7c69632004"
+]
+},
+"one-arm-single-leg-kettlebell-romanian-deadlift": {
+"files": [
+"full/one-arm-single-leg-kettlebell-romanian-deadlift-a.webp",
+"full/one-arm-single-leg-kettlebell-romanian-deadlift-b.webp"
+],
+"source": [
+"images/flat/one-arm-single-leg-kettlebell-romanian-deadlift-start.webp",
+"images/flat/one-arm-single-leg-kettlebell-romanian-deadlift-peak.webp"
+],
+"sourceSha": [
+"134f63aca54e2898",
+"7740e96b067fede6"
+]
+},
+"overhead-squat": {
+"files": [
+"full/overhead-squat-a.webp",
+"full/overhead-squat-b.webp"
+],
+"source": [
+"images/flat/overhead-squat-start.webp",
+"images/flat/overhead-squat-peak.webp"
+],
+"sourceSha": [
+"133bc31c161bd789",
+"70e9eb0fa6c8b91a"
+]
+},
+"overhead-tricep-extension": {
+"files": [
+"full/overhead-tricep-extension-a.webp",
+"full/overhead-tricep-extension-b.webp"
+],
+"source": [
+"images/flat/overhead-tricep-extension-start.webp",
+"images/flat/overhead-tricep-extension-peak.webp"
+],
+"sourceSha": [
+"b3ed4b231cc35471",
+"cd8dba7e3e81e8d8"
+]
+},
+"overhead-triceps-stretch": {
+"files": [
+"full/overhead-triceps-stretch-a.webp"
+],
+"source": [
+"images/flat/overhead-triceps-stretch-main.webp"
+],
+"sourceSha": [
+"e79317072836dab1"
+]
+},
+"pause-deadlift": {
+"files": [
+"full/pause-deadlift-a.webp",
+"full/pause-deadlift-b.webp"
+],
+"source": [
+"images/flat/pause-deadlift-start.webp",
+"images/flat/pause-deadlift-peak.webp"
+],
+"sourceSha": [
+"68a68c1acb151c3f",
+"f0909401d6c8a6c1"
+]
+},
+"pause-pull-up": {
+"files": [
+"full/pause-pull-up-a.webp",
+"full/pause-pull-up-b.webp"
+],
+"source": [
+"images/flat/pause-pull-up-start.webp",
+"images/flat/pause-pull-up-peak.webp"
+],
+"sourceSha": [
+"f39bccf3728dd5ea",
+"a89ac3133828d5e3"
+]
+},
+"pause-squat": {
+"files": [
+"full/pause-squat-a.webp",
+"full/pause-squat-b.webp"
+],
+"source": [
+"images/flat/pause-squat-start.webp",
+"images/flat/pause-squat-peak.webp"
+],
+"sourceSha": [
+"e39e3084f5061755",
+"d6913ea6c3df9962"
+]
+},
+"paused-bench-press": {
+"files": [
+"full/paused-bench-press-a.webp",
+"full/paused-bench-press-b.webp"
+],
+"source": [
+"images/flat/paused-bench-press-start.webp",
+"images/flat/paused-bench-press-peak.webp"
+],
+"sourceSha": [
+"a14c6cf318723633",
+"8d1a88d3e497c87e"
+]
+},
+"paused-incline-bench-press": {
+"files": [
+"full/paused-incline-bench-press-a.webp",
+"full/paused-incline-bench-press-b.webp"
+],
+"source": [
+"images/flat/paused-incline-bench-press-start.webp",
+"images/flat/paused-incline-bench-press-peak.webp"
+],
+"sourceSha": [
+"804537bd7f59f42a",
+"76764916f278d91d"
+]
+},
+"paused-ohp": {
+"files": [
+"full/paused-ohp-a.webp",
+"full/paused-ohp-b.webp"
+],
+"source": [
+"images/flat/paused-ohp-start.webp",
+"images/flat/paused-ohp-peak.webp"
+],
+"sourceSha": [
+"4d7cd73c2a1cc1f4",
+"896371a20c1d8c3e"
+]
+},
+"pec-deck": {
+"files": [
+"full/pec-deck-a.webp",
+"full/pec-deck-b.webp"
+],
+"source": [
+"images/flat/pec-deck-start.webp",
+"images/flat/pec-deck-peak.webp"
+],
+"sourceSha": [
+"5adb46a3da32d2d8",
+"0772af5fc31fe372"
+]
+},
+"pendlay-row": {
+"files": [
+"full/pendlay-row-a.webp",
+"full/pendlay-row-b.webp"
+],
+"source": [
+"images/flat/pendlay-row-start.webp",
+"images/flat/pendlay-row-peak.webp"
+],
+"sourceSha": [
+"2121a37bd722d19b",
+"21a9d2e1e30da406"
+]
+},
+"pigeon-stretch": {
+"files": [
+"full/pigeon-stretch-a.webp"
+],
+"source": [
+"images/flat/pigeon-stretch-main.webp"
+],
+"sourceSha": [
+"2b3cafed93ac8b9e"
+]
+},
+"pike-push-ups": {
+"files": [
+"full/pike-push-ups-a.webp",
+"full/pike-push-ups-b.webp"
+],
+"source": [
+"images/flat/pike-push-ups-start.webp",
+"images/flat/pike-push-ups-peak.webp"
+],
+"sourceSha": [
+"fba7f0b71d774098",
+"21ba1850288bc966"
+]
+},
+"pilates-kneeling-side-kick": {
+"files": [
+"full/pilates-kneeling-side-kick-a.webp",
+"full/pilates-kneeling-side-kick-b.webp"
+],
+"source": [
+"images/flat/pilates-kneeling-side-kick-start.webp",
+"images/flat/pilates-kneeling-side-kick-peak.webp"
+],
+"sourceSha": [
+"2f28917cef1e0352",
+"2ca878929eb4f6e4"
+]
+},
+"pilates-leg-pull-back": {
+"files": [
+"full/pilates-leg-pull-back-a.webp",
+"full/pilates-leg-pull-back-b.webp"
+],
+"source": [
+"images/flat/pilates-leg-pull-back-start.webp",
+"images/flat/pilates-leg-pull-back-peak.webp"
+],
+"sourceSha": [
+"0579cd22f8ec3399",
+"a9c1b86e1c31164b"
+]
+},
+"pilates-leg-pull-front": {
+"files": [
+"full/pilates-leg-pull-front-a.webp",
+"full/pilates-leg-pull-front-b.webp"
+],
+"source": [
+"images/flat/pilates-leg-pull-front-start.webp",
+"images/flat/pilates-leg-pull-front-peak.webp"
+],
+"sourceSha": [
+"f4e33bab977f39b7",
+"db371cd54799f09e"
+]
+},
+"pilates-roll-down": {
+"files": [
+"full/pilates-roll-down-a.webp",
+"full/pilates-roll-down-b.webp"
+],
+"source": [
+"images/flat/pilates-roll-down-start.webp",
+"images/flat/pilates-roll-down-peak.webp"
+],
+"sourceSha": [
+"84d87c5bba7944b3",
+"8ba1cdce65430699"
+]
+},
+"pilates-roll-over": {
+"files": [
+"full/pilates-roll-over-a.webp",
+"full/pilates-roll-over-b.webp"
+],
+"source": [
+"images/flat/pilates-roll-over-start.webp",
+"images/flat/pilates-roll-over-peak.webp"
+],
+"sourceSha": [
+"90e229136f406f34",
+"c21846622cd61825"
+]
+},
+"pilates-saw": {
+"files": [
+"full/pilates-saw-a.webp",
+"full/pilates-saw-b.webp"
+],
+"source": [
+"images/flat/pilates-saw-start.webp",
+"images/flat/pilates-saw-peak.webp"
+],
+"sourceSha": [
+"3a9d5cd2b556a35c",
+"687edcdca237a966"
+]
+},
+"pilates-side-bend": {
+"files": [
+"full/pilates-side-bend-a.webp",
+"full/pilates-side-bend-b.webp"
+],
+"source": [
+"images/flat/pilates-side-bend-start.webp",
+"images/flat/pilates-side-bend-peak.webp"
+],
+"sourceSha": [
+"eb8f9448db2e4c91",
+"25ae4a9a80d9b5b7"
+]
+},
+"pilates-spine-stretch-forward": {
+"files": [
+"full/pilates-spine-stretch-forward-a.webp",
+"full/pilates-spine-stretch-forward-b.webp"
+],
+"source": [
+"images/flat/pilates-spine-stretch-forward-start.webp",
+"images/flat/pilates-spine-stretch-forward-peak.webp"
+],
+"sourceSha": [
+"0eb56f14f08e22dc",
+"d81a7624925ffdec"
+]
+},
+"pilates-spine-twist": {
+"files": [
+"full/pilates-spine-twist-a.webp",
+"full/pilates-spine-twist-b.webp"
+],
+"source": [
+"images/flat/pilates-spine-twist-start.webp",
+"images/flat/pilates-spine-twist-peak.webp"
+],
+"sourceSha": [
+"9fa2a3f62e3417e3",
+"9d286fae64a33474"
+]
+},
+"pistol-squat": {
+"files": [
+"full/pistol-squat-a.webp",
+"full/pistol-squat-b.webp"
+],
+"source": [
+"images/flat/pistol-squat-start.webp",
+"images/flat/pistol-squat-peak.webp"
+],
+"sourceSha": [
+"b536b71c2612d2ca",
+"35ba9d33ee49026a"
+]
+},
+"planche": {
+"files": [
+"full/planche-a.webp"
+],
+"source": [
+"images/flat/planche-main.webp"
+],
+"sourceSha": [
+"cfa35b3e429efa92"
+]
+},
+"planche-lean-floor": {
+"files": [
+"full/planche-lean-floor-a.webp"
+],
+"source": [
+"images/flat/planche-lean-floor-main.webp"
+],
+"sourceSha": [
+"23255de29a09fae3"
+]
+},
+"plank": {
+"files": [
+"full/plank-a.webp"
+],
+"source": [
+"images/flat/plank-main.webp"
+],
+"sourceSha": [
+"cfa10a00babd09bc"
+]
+},
+"plank-knee-tuck": {
+"files": [
+"full/plank-knee-tuck-a.webp",
+"full/plank-knee-tuck-b.webp"
+],
+"source": [
+"images/flat/plank-knee-tuck-start.webp",
+"images/flat/plank-knee-tuck-peak.webp"
+],
+"sourceSha": [
+"9c114849167fed91",
+"7462c108678f27c1"
+]
+},
+"plate-loaded-donkey-calf-raise": {
+"files": [
+"full/plate-loaded-donkey-calf-raise-a.webp",
+"full/plate-loaded-donkey-calf-raise-b.webp"
+],
+"source": [
+"images/flat/plate-loaded-donkey-calf-raise-start.webp",
+"images/flat/plate-loaded-donkey-calf-raise-peak.webp"
+],
+"sourceSha": [
+"3f538b20f85c1f37",
+"e51c29a9650721f6"
+]
+},
+"plate-loaded-glute-drive": {
+"files": [
+"full/plate-loaded-glute-drive-a.webp",
+"full/plate-loaded-glute-drive-b.webp"
+],
+"source": [
+"images/flat/plate-loaded-glute-drive-start.webp",
+"images/flat/plate-loaded-glute-drive-peak.webp"
+],
+"sourceSha": [
+"bc8db0d468191293",
+"57b3804f5b723e84"
+]
+},
+"plate-loaded-lateral-raise": {
+"files": [
+"full/plate-loaded-lateral-raise-a.webp",
+"full/plate-loaded-lateral-raise-b.webp"
+],
+"source": [
+"images/flat/plate-loaded-lateral-raise-start.webp",
+"images/flat/plate-loaded-lateral-raise-peak.webp"
+],
+"sourceSha": [
+"5f64ef7d5db10e2e",
+"143f9c749cfb6a53"
+]
+},
+"plate-loaded-seated-dip-machine": {
+"files": [
+"full/plate-loaded-seated-dip-machine-a.webp",
+"full/plate-loaded-seated-dip-machine-b.webp"
+],
+"source": [
+"images/flat/plate-loaded-seated-dip-machine-start.webp",
+"images/flat/plate-loaded-seated-dip-machine-peak.webp"
+],
+"sourceSha": [
+"367f88e6be4dc707",
+"ea0fe8c21e3bfc96"
+]
+},
+"plate-loaded-shrug": {
+"files": [
+"full/plate-loaded-shrug-a.webp",
+"full/plate-loaded-shrug-b.webp"
+],
+"source": [
+"images/flat/plate-loaded-shrug-start.webp",
+"images/flat/plate-loaded-shrug-peak.webp"
+],
+"sourceSha": [
+"be41b6ab6d066851",
+"a28cd7077e0bb61f"
+]
+},
+"plate-pinch": {
+"files": [
+"full/plate-pinch-a.webp",
+"full/plate-pinch-b.webp"
+],
+"source": [
+"images/flat/plate-pinch-start.webp",
+"images/flat/plate-pinch-peak.webp"
+],
+"sourceSha": [
+"189b326c953ab27b",
+"528e0e5031218305"
+]
+},
+"plate-pullover": {
+"files": [
+"full/plate-pullover-a.webp",
+"full/plate-pullover-b.webp"
+],
+"source": [
+"images/flat/plate-pullover-start.webp",
+"images/flat/plate-pullover-peak.webp"
+],
+"sourceSha": [
+"f94ed6fade043f36",
+"456a875bb20874ef"
+]
+},
+"plow-pose": {
+"files": [
+"full/plow-pose-a.webp"
+],
+"source": [
+"images/flat/plow-pose-main.webp"
+],
+"sourceSha": [
+"9e78f5bea8c61028"
+]
+},
+"plyo-lunge": {
+"files": [
+"full/plyo-lunge-a.webp",
+"full/plyo-lunge-b.webp"
+],
+"source": [
+"images/flat/plyo-lunge-start.webp",
+"images/flat/plyo-lunge-peak.webp"
+],
+"sourceSha": [
+"d293a5d2659cea49",
+"b5cef3ff0f98b8ae"
+]
+},
+"plyo-push-up": {
+"files": [
+"full/plyo-push-up-a.webp",
+"full/plyo-push-up-b.webp"
+],
+"source": [
+"images/flat/plyo-push-up-start.webp",
+"images/flat/plyo-push-up-peak.webp"
+],
+"sourceSha": [
+"12a63efd69587158",
+"f5b6d59c42840677"
+]
+},
+"preacher-curl": {
+"files": [
+"full/preacher-curl-a.webp",
+"full/preacher-curl-b.webp"
+],
+"source": [
+"images/flat/preacher-curl-start.webp",
+"images/flat/preacher-curl-peak.webp"
+],
+"sourceSha": [
+"07bd210521c7961c",
+"75c5d9959105d42b"
+]
+},
+"preacher-hammer-curl": {
+"files": [
+"full/preacher-hammer-curl-a.webp",
+"full/preacher-hammer-curl-b.webp"
+],
+"source": [
+"images/flat/preacher-hammer-curl-start.webp",
+"images/flat/preacher-hammer-curl-peak.webp"
+],
+"sourceSha": [
+"a4c29252a098249d",
+"8b887eb97c7df899"
+]
+},
+"pseudo-planche-push-ups": {
+"files": [
+"full/pseudo-planche-push-ups-a.webp",
+"full/pseudo-planche-push-ups-b.webp"
+],
+"source": [
+"images/flat/pseudo-planche-push-ups-start.webp",
+"images/flat/pseudo-planche-push-ups-peak.webp"
+],
+"sourceSha": [
+"c3eb743b25090d88",
+"8e83990becbb5d39"
+]
+},
+"pull-up": {
+"files": [
+"full/pull-up-a.webp",
+"full/pull-up-b.webp"
+],
+"source": [
+"images/flat/pull-up-start.webp",
+"images/flat/pull-up-peak.webp"
+],
+"sourceSha": [
+"59f142697771f71a",
+"f4c8c624ba27f8f9"
+]
+},
+"puppy-pose": {
+"files": [
+"full/puppy-pose-a.webp"
+],
+"source": [
+"images/flat/puppy-pose-main.webp"
+],
+"sourceSha": [
+"b0fbc8176eab1451"
+]
+},
+"push-jerk": {
+"files": [
+"full/push-jerk-a.webp",
+"full/push-jerk-b.webp"
+],
+"source": [
+"images/flat/push-jerk-start.webp",
+"images/flat/push-jerk-peak.webp"
+],
+"sourceSha": [
+"c6748c6fd35ad19a",
+"fb069381862b2383"
+]
+},
+"push-press": {
+"files": [
+"full/push-press-a.webp",
+"full/push-press-b.webp"
+],
+"source": [
+"images/flat/push-press-start.webp",
+"images/flat/push-press-peak.webp"
+],
+"sourceSha": [
+"dc5cdbbe7d32f4e4",
+"b53ca5cfc535dcbc"
+]
+},
+"push-up": {
+"files": [
+"full/push-up-a.webp",
+"full/push-up-b.webp"
+],
+"source": [
+"images/flat/push-up-start.webp",
+"images/flat/push-up-peak.webp"
+],
+"sourceSha": [
+"55e3ebf775129451",
+"c11e6746ea723d9e"
+]
+},
+"pyramid-pose": {
+"files": [
+"full/pyramid-pose-a.webp"
+],
+"source": [
+"images/flat/pyramid-pose-main.webp"
+],
+"sourceSha": [
+"4fa78a56b0d2449e"
+]
+},
+"rack-pull": {
+"files": [
+"full/rack-pull-a.webp",
+"full/rack-pull-b.webp"
+],
+"source": [
+"images/flat/rack-pull-start.webp",
+"images/flat/rack-pull-peak.webp"
+],
+"sourceSha": [
+"4efa89840abc7d46",
+"bdd7f96f7adfcb70"
+]
+},
+"rear-delt-fly": {
+"files": [
+"full/rear-delt-fly-a.webp",
+"full/rear-delt-fly-b.webp"
+],
+"source": [
+"images/flat/rear-delt-fly-start.webp",
+"images/flat/rear-delt-fly-peak.webp"
+],
+"sourceSha": [
+"44c086a776caf645",
+"93d7b57df7c5de77"
+]
+},
+"reclined-butterfly": {
+"files": [
+"full/reclined-butterfly-a.webp"
+],
+"source": [
+"images/flat/reclined-butterfly-main.webp"
+],
+"sourceSha": [
+"c54ab194b18f2468"
+]
+},
+"renegade-row": {
+"files": [
+"full/renegade-row-a.webp",
+"full/renegade-row-b.webp"
+],
+"source": [
+"images/flat/renegade-row-start.webp",
+"images/flat/renegade-row-peak.webp"
+],
+"sourceSha": [
+"d5c7115e25dc60f3",
+"1ca5587204434f2f"
+]
+},
+"reverse-crunches": {
+"files": [
+"full/reverse-crunches-a.webp",
+"full/reverse-crunches-b.webp"
+],
+"source": [
+"images/flat/reverse-crunches-start.webp",
+"images/flat/reverse-crunches-peak.webp"
+],
+"sourceSha": [
+"fea37b7542c75ce9",
+"c2420dbfb09f90cb"
+]
+},
+"reverse-curl": {
+"files": [
+"full/reverse-curl-a.webp",
+"full/reverse-curl-b.webp"
+],
+"source": [
+"images/flat/reverse-curl-start.webp",
+"images/flat/reverse-curl-peak.webp"
+],
+"sourceSha": [
+"087a27a91b2d7392",
+"b0062454f36b8efe"
+]
+},
+"reverse-grip-bent-over-row": {
+"files": [
+"full/reverse-grip-bent-over-row-a.webp",
+"full/reverse-grip-bent-over-row-b.webp"
+],
+"source": [
+"images/flat/reverse-grip-bent-over-row-start.webp",
+"images/flat/reverse-grip-bent-over-row-peak.webp"
+],
+"sourceSha": [
+"c67faa14513d509c",
+"c2053d414740dad0"
+]
+},
+"reverse-grip-lat-pulldown": {
+"files": [
+"full/reverse-grip-lat-pulldown-a.webp",
+"full/reverse-grip-lat-pulldown-b.webp"
+],
+"source": [
+"images/flat/reverse-grip-lat-pulldown-start.webp",
+"images/flat/reverse-grip-lat-pulldown-peak.webp"
+],
+"sourceSha": [
+"88de72ae7fb07a1d",
+"3e2252ed89fa7d32"
+]
+},
+"reverse-lunge": {
+"files": [
+"full/reverse-lunge-a.webp",
+"full/reverse-lunge-b.webp"
+],
+"source": [
+"images/flat/reverse-lunge-start.webp",
+"images/flat/reverse-lunge-peak.webp"
+],
+"sourceSha": [
+"6fe4ad5959ccf3a4",
+"e30d31de450581e6"
+]
+},
+"reverse-nordic-curl": {
+"files": [
+"full/reverse-nordic-curl-a.webp",
+"full/reverse-nordic-curl-b.webp"
+],
+"source": [
+"images/flat/reverse-nordic-curl-start.webp",
+"images/flat/reverse-nordic-curl-peak.webp"
+],
+"sourceSha": [
+"d8264b178c2c27ec",
+"3d06d28530ee637c"
+]
+},
+"reverse-plank": {
+"files": [
+"full/reverse-plank-a.webp"
+],
+"source": [
+"images/flat/reverse-plank-main.webp"
+],
+"sourceSha": [
+"cfb8f24b3714bee1"
+]
+},
+"reverse-plank-dips": {
+"files": [
+"full/reverse-plank-dips-a.webp",
+"full/reverse-plank-dips-b.webp"
+],
+"source": [
+"images/flat/reverse-plank-dips-start.webp",
+"images/flat/reverse-plank-dips-peak.webp"
+],
+"sourceSha": [
+"7c1f0ab9a59e271f",
+"c3343fd7882e7842"
+]
+},
+"reverse-tabletop-hip-pulses": {
+"files": [
+"full/reverse-tabletop-hip-pulses-a.webp",
+"full/reverse-tabletop-hip-pulses-b.webp"
+],
+"source": [
+"images/flat/reverse-tabletop-hip-pulses-start.webp",
+"images/flat/reverse-tabletop-hip-pulses-peak.webp"
+],
+"sourceSha": [
+"617c6e3d3df8b4dc",
+"a9de4fd5011d085b"
+]
+},
+"reverse-tabletop-hold": {
+"files": [
+"full/reverse-tabletop-hold-a.webp"
+],
+"source": [
+"images/flat/reverse-tabletop-hold-main.webp"
+],
+"sourceSha": [
+"2302c1ed615392c9"
+]
+},
+"revolved-chair-pose": {
+"files": [
+"full/revolved-chair-pose-a.webp"
+],
+"source": [
+"images/flat/revolved-chair-pose-main.webp"
+],
+"sourceSha": [
+"064e11438205a4c0"
+]
+},
+"revolved-crescent-lunge": {
+"files": [
+"full/revolved-crescent-lunge-a.webp"
+],
+"source": [
+"images/flat/revolved-crescent-lunge-main.webp"
+],
+"sourceSha": [
+"9b377f2da370aea2"
+]
+},
+"ring-dead-hang": {
+"files": [
+"full/ring-dead-hang-a.webp"
+],
+"source": [
+"images/flat/ring-dead-hang-main.webp"
+],
+"sourceSha": [
+"4f33d745a9ade40c"
+]
+},
+"ring-dips": {
+"files": [
+"full/ring-dips-a.webp",
+"full/ring-dips-b.webp"
+],
+"source": [
+"images/flat/ring-dips-start.webp",
+"images/flat/ring-dips-peak.webp"
+],
+"sourceSha": [
+"5a8f77b1c2cc1d80",
+"1aad73769cf0dd7e"
+]
+},
+"ring-face-pull": {
+"files": [
+"full/ring-face-pull-a.webp",
+"full/ring-face-pull-b.webp"
+],
+"source": [
+"images/flat/ring-face-pull-start.webp",
+"images/flat/ring-face-pull-peak.webp"
+],
+"sourceSha": [
+"158dff3784e6c2b8",
+"73a5d6da06d7eb56"
+]
+},
+"ring-l-sit": {
+"files": [
+"full/ring-l-sit-a.webp"
+],
+"source": [
+"images/flat/ring-l-sit-main.webp"
+],
+"sourceSha": [
+"ad947d94bef9fc86"
+]
+},
+"ring-muscle-up": {
+"files": [
+"full/ring-muscle-up-a.webp",
+"full/ring-muscle-up-b.webp"
+],
+"source": [
+"images/flat/ring-muscle-up-start.webp",
+"images/flat/ring-muscle-up-peak.webp"
+],
+"sourceSha": [
+"947adb2b46152b91",
+"79543ebf5f8cad39"
+]
+},
+"ring-plank": {
+"files": [
+"full/ring-plank-a.webp"
+],
+"source": [
+"images/flat/ring-plank-main.webp"
+],
+"sourceSha": [
+"b13196f39cb43e95"
+]
+},
+"ring-push-up": {
+"files": [
+"full/ring-push-up-a.webp",
+"full/ring-push-up-b.webp"
+],
+"source": [
+"images/flat/ring-push-up-start.webp",
+"images/flat/ring-push-up-peak.webp"
+],
+"sourceSha": [
+"89c36175ef08ef05",
+"36a551f8baae4088"
+]
+},
+"ring-row": {
+"files": [
+"full/ring-row-a.webp",
+"full/ring-row-b.webp"
+],
+"source": [
+"images/flat/ring-row-start.webp",
+"images/flat/ring-row-peak.webp"
+],
+"sourceSha": [
+"3e2f5436854e5c0c",
+"cfd235eeb769eb14"
+]
+},
+"ring-support-hold": {
+"files": [
+"full/ring-support-hold-a.webp"
+],
+"source": [
+"images/flat/ring-support-hold-main.webp"
+],
+"sourceSha": [
+"97706a2cd0dd765e"
+]
+},
+"rings-inverted-row": {
+"files": [
+"full/rings-inverted-row-a.webp",
+"full/rings-inverted-row-b.webp"
+],
+"source": [
+"images/flat/rings-inverted-row-start.webp",
+"images/flat/rings-inverted-row-peak.webp"
+],
+"sourceSha": [
+"8695e85ffa95909e",
+"7b2a336597c8c45b"
+]
+},
+"romanian-deadlift": {
+"files": [
+"full/romanian-deadlift-a.webp",
+"full/romanian-deadlift-b.webp"
+],
+"source": [
+"images/flat/romanian-deadlift-start.webp",
+"images/flat/romanian-deadlift-peak.webp"
+],
+"sourceSha": [
+"5385feab2763a9d0",
+"88602d0076e4401a"
+]
+},
+"rope-climb": {
+"files": [
+"full/rope-climb-a.webp"
+],
+"source": [
+"images/flat/rope-climb-main.webp"
+],
+"sourceSha": [
+"3fb0b173727f576b"
+]
+},
+"rowing-machine": {
+"files": [
+"full/rowing-machine-a.webp",
+"full/rowing-machine-b.webp"
+],
+"source": [
+"images/flat/rowing-machine-start.webp",
+"images/flat/rowing-machine-peak.webp"
+],
+"sourceSha": [
+"c0b18ba6cc7b0bb4",
+"aa45341305025d0e"
+]
+},
+"running": {
+"files": [
+"full/running-a.webp"
+],
+"source": [
+"images/flat/running-main.webp"
+],
+"sourceSha": [
+"569ec4db15e860c9"
+]
+},
+"russian-twist": {
+"files": [
+"full/russian-twist-a.webp",
+"full/russian-twist-b.webp"
+],
+"source": [
+"images/flat/russian-twist-start.webp",
+"images/flat/russian-twist-peak.webp"
+],
+"sourceSha": [
+"88daeb1d598efa92",
+"53af13e44c67b449"
+]
+},
+"sandbag-carry": {
+"files": [
+"full/sandbag-carry-a.webp"
+],
+"source": [
+"images/flat/sandbag-carry-main.webp"
+],
+"sourceSha": [
+"00a57b99a105c327"
+]
+},
+"savasana": {
+"files": [
+"full/savasana-a.webp"
+],
+"source": [
+"images/flat/savasana-main.webp"
+],
+"sourceSha": [
+"f580b5962469e00d"
+]
+},
+"scapular-pull-ups": {
+"files": [
+"full/scapular-pull-ups-a.webp",
+"full/scapular-pull-ups-b.webp"
+],
+"source": [
+"images/flat/scapular-pull-ups-start.webp",
+"images/flat/scapular-pull-ups-peak.webp"
+],
+"sourceSha": [
+"e94301c05957e9de",
+"a543922934ed53ab"
+]
+},
+"scissor-kicks": {
+"files": [
+"full/scissor-kicks-a.webp",
+"full/scissor-kicks-b.webp"
+],
+"source": [
+"images/flat/scissor-kicks-start.webp",
+"images/flat/scissor-kicks-peak.webp"
+],
+"sourceSha": [
+"db5b3f18433e42e8",
+"8d964e36d4600f59"
+]
+},
+"seated-barbell-overhead-press": {
+"files": [
+"full/seated-barbell-overhead-press-a.webp",
+"full/seated-barbell-overhead-press-b.webp"
+],
+"source": [
+"images/flat/seated-barbell-overhead-press-start.webp",
+"images/flat/seated-barbell-overhead-press-peak.webp"
+],
+"sourceSha": [
+"051d6e9e26851f94",
+"68a203ab6f006cbe"
+]
+},
+"seated-cable-row": {
+"files": [
+"full/seated-cable-row-a.webp",
+"full/seated-cable-row-b.webp"
+],
+"source": [
+"images/flat/seated-cable-row-start.webp",
+"images/flat/seated-cable-row-peak.webp"
+],
+"sourceSha": [
+"6da660d7da5d9cf2",
+"b6c8924875477524"
+]
+},
+"seated-calf-raise": {
+"files": [
+"full/seated-calf-raise-a.webp",
+"full/seated-calf-raise-b.webp"
+],
+"source": [
+"images/flat/seated-calf-raise-start.webp",
+"images/flat/seated-calf-raise-peak.webp"
+],
+"sourceSha": [
+"b885cb14ff2f2bd7",
+"13920bf2d5d75262"
+]
+},
+"seated-db-press": {
+"files": [
+"full/seated-db-press-a.webp",
+"full/seated-db-press-b.webp"
+],
+"source": [
+"images/flat/seated-db-press-start.webp",
+"images/flat/seated-db-press-peak.webp"
+],
+"sourceSha": [
+"5e946e6977716450",
+"7edc80e11acf42ed"
+]
+},
+"seated-dip-machine": {
+"files": [
+"full/seated-dip-machine-a.webp",
+"full/seated-dip-machine-b.webp"
+],
+"source": [
+"images/flat/seated-dip-machine-start.webp",
+"images/flat/seated-dip-machine-peak.webp"
+],
+"sourceSha": [
+"890e0dae2b913e92",
+"7829ee5fcdf504ef"
+]
+},
+"seated-dumbbell-curl": {
+"files": [
+"full/seated-dumbbell-curl-a.webp",
+"full/seated-dumbbell-curl-b.webp"
+],
+"source": [
+"images/flat/seated-dumbbell-curl-start.webp",
+"images/flat/seated-dumbbell-curl-peak.webp"
+],
+"sourceSha": [
+"24bf003425b6774a",
+"b651c6aa3f996447"
+]
+},
+"seated-dumbbell-lateral-raise": {
+"files": [
+"full/seated-dumbbell-lateral-raise-a.webp",
+"full/seated-dumbbell-lateral-raise-b.webp"
+],
+"source": [
+"images/flat/seated-dumbbell-lateral-raise-start.webp",
+"images/flat/seated-dumbbell-lateral-raise-peak.webp"
+],
+"sourceSha": [
+"3c051ae0893aa13d",
+"c275e518b5588a6f"
+]
+},
+"seated-dumbbell-tricep-extension": {
+"files": [
+"full/seated-dumbbell-tricep-extension-a.webp",
+"full/seated-dumbbell-tricep-extension-b.webp"
+],
+"source": [
+"images/flat/seated-dumbbell-tricep-extension-start.webp",
+"images/flat/seated-dumbbell-tricep-extension-peak.webp"
+],
+"sourceSha": [
+"b77a763edcee66b3",
+"6c91f25ab0456f90"
+]
+},
+"seated-forward-fold": {
+"files": [
+"full/seated-forward-fold-a.webp"
+],
+"source": [
+"images/flat/seated-forward-fold-main.webp"
+],
+"sourceSha": [
+"21e3ed52d67b8fd6"
+]
+},
+"seated-leg-curl": {
+"files": [
+"full/seated-leg-curl-a.webp",
+"full/seated-leg-curl-b.webp"
+],
+"source": [
+"images/flat/seated-leg-curl-start.webp",
+"images/flat/seated-leg-curl-peak.webp"
+],
+"sourceSha": [
+"dffec37199e45471",
+"7a493472aa088be7"
+]
+},
+"seated-smith-machine-shoulder-press": {
+"files": [
+"full/seated-smith-machine-shoulder-press-a.webp",
+"full/seated-smith-machine-shoulder-press-b.webp"
+],
+"source": [
+"images/flat/seated-smith-machine-shoulder-press-start.webp",
+"images/flat/seated-smith-machine-shoulder-press-peak.webp"
+],
+"sourceSha": [
+"ae6fc14d976fc381",
+"becb57546a68a115"
+]
+},
+"seated-spinal-twist": {
+"files": [
+"full/seated-spinal-twist-a.webp"
+],
+"source": [
+"images/flat/seated-spinal-twist-main.webp"
+],
+"sourceSha": [
+"120e2ae793c1fed8"
+]
+},
+"seated-straddle-stretch": {
+"files": [
+"full/seated-straddle-stretch-a.webp"
+],
+"source": [
+"images/flat/seated-straddle-stretch-main.webp"
+],
+"sourceSha": [
+"4989eac1e18854ed"
+]
+},
+"shrimp-squat": {
+"files": [
+"full/shrimp-squat-a.webp",
+"full/shrimp-squat-b.webp"
+],
+"source": [
+"images/flat/shrimp-squat-start.webp",
+"images/flat/shrimp-squat-peak.webp"
+],
+"sourceSha": [
+"5992eeaa1084ff21",
+"5ff1a6f805f1a7fa"
+]
+},
+"shrug": {
+"files": [
+"full/shrug-a.webp",
+"full/shrug-b.webp"
+],
+"source": [
+"images/flat/shrug-start.webp",
+"images/flat/shrug-peak.webp"
+],
+"sourceSha": [
+"c910816179140224",
+"69c53c04e2baefd3"
+]
+},
+"side-lunge": {
+"files": [
+"full/side-lunge-a.webp",
+"full/side-lunge-b.webp"
+],
+"source": [
+"images/flat/side-lunge-start.webp",
+"images/flat/side-lunge-peak.webp"
+],
+"sourceSha": [
+"7ef450adfb7c24e4",
+"d344915459d2ca33"
+]
+},
+"side-lying-hip-abduction": {
+"files": [
+"full/side-lying-hip-abduction-a.webp",
+"full/side-lying-hip-abduction-b.webp"
+],
+"source": [
+"images/flat/side-lying-hip-abduction-start.webp",
+"images/flat/side-lying-hip-abduction-peak.webp"
+],
+"sourceSha": [
+"899484ad8f24d15c",
+"eb87b16262682eda"
+]
+},
+"side-lying-hip-abduction-hold": {
+"files": [
+"full/side-lying-hip-abduction-hold-a.webp"
+],
+"source": [
+"images/flat/side-lying-hip-abduction-hold-main.webp"
+],
+"sourceSha": [
+"eb87b16262682eda"
+]
+},
+"side-lying-hip-adduction": {
+"files": [
+"full/side-lying-hip-adduction-a.webp",
+"full/side-lying-hip-adduction-b.webp"
+],
+"source": [
+"images/flat/side-lying-hip-adduction-start.webp",
+"images/flat/side-lying-hip-adduction-peak.webp"
+],
+"sourceSha": [
+"265a41def55466e0",
+"fa367d0de45e90c5"
+]
+},
+"side-lying-hip-adduction-hold": {
+"files": [
+"full/side-lying-hip-adduction-hold-a.webp"
+],
+"source": [
+"images/flat/side-lying-hip-adduction-hold-main.webp"
+],
+"sourceSha": [
+"fa367d0de45e90c5"
+]
+},
+"side-lying-lateral-raise": {
+"files": [
+"full/side-lying-lateral-raise-a.webp",
+"full/side-lying-lateral-raise-b.webp"
+],
+"source": [
+"images/flat/side-lying-lateral-raise-start.webp",
+"images/flat/side-lying-lateral-raise-peak.webp"
+],
+"sourceSha": [
+"c417285a5eeda6e9",
+"205a71d0d7d4908f"
+]
+},
+"side-plank": {
+"files": [
+"full/side-plank-a.webp"
+],
+"source": [
+"images/flat/side-plank-main.webp"
+],
+"sourceSha": [
+"19f057e2af04d0e5"
+]
+},
+"side-plank-leg-lift": {
+"files": [
+"full/side-plank-leg-lift-a.webp",
+"full/side-plank-leg-lift-b.webp"
+],
+"source": [
+"images/flat/side-plank-leg-lift-start.webp",
+"images/flat/side-plank-leg-lift-peak.webp"
+],
+"sourceSha": [
+"acf421c8e9abe5d6",
+"0dffec078046e458"
+]
+},
+"side-plank-leg-lift-hold": {
+"files": [
+"full/side-plank-leg-lift-hold-a.webp"
+],
+"source": [
+"images/flat/side-plank-leg-lift-hold-main.webp"
+],
+"sourceSha": [
+"0dffec078046e458"
+]
+},
+"single-arm-chest-supported-dumbbell-row": {
+"files": [
+"full/single-arm-chest-supported-dumbbell-row-a.webp",
+"full/single-arm-chest-supported-dumbbell-row-b.webp"
+],
+"source": [
+"images/flat/single-arm-chest-supported-dumbbell-row-start.webp",
+"images/flat/single-arm-chest-supported-dumbbell-row-peak.webp"
+],
+"sourceSha": [
+"0479383af6ac8a02",
+"1a4ff8438bd7f983"
+]
+},
+"single-arm-db-row": {
+"files": [
+"full/single-arm-db-row-a.webp",
+"full/single-arm-db-row-b.webp"
+],
+"source": [
+"images/flat/single-arm-db-row-start.webp",
+"images/flat/single-arm-db-row-peak.webp"
+],
+"sourceSha": [
+"e0d787511325cb1e",
+"2b02e7108c14fe6b"
+]
+},
+"single-arm-dumbbell-bench-press": {
+"files": [
+"full/single-arm-dumbbell-bench-press-a.webp",
+"full/single-arm-dumbbell-bench-press-b.webp"
+],
+"source": [
+"images/flat/single-arm-dumbbell-bench-press-start.webp",
+"images/flat/single-arm-dumbbell-bench-press-peak.webp"
+],
+"sourceSha": [
+"d5fb6a5bf4f78b0c",
+"d5cfcc798c594e0f"
+]
+},
+"single-arm-dumbbell-overhead-tricep-extension": {
+"files": [
+"full/single-arm-dumbbell-overhead-tricep-extension-a.webp",
+"full/single-arm-dumbbell-overhead-tricep-extension-b.webp"
+],
+"source": [
+"images/flat/single-arm-dumbbell-overhead-tricep-extension-start.webp",
+"images/flat/single-arm-dumbbell-overhead-tricep-extension-peak.webp"
+],
+"sourceSha": [
+"c67d00c27a8bd323",
+"586a0dc1ef3db8eb"
+]
+},
+"single-arm-hammer-curl": {
+"files": [
+"full/single-arm-hammer-curl-a.webp",
+"full/single-arm-hammer-curl-b.webp"
+],
+"source": [
+"images/flat/single-arm-hammer-curl-start.webp",
+"images/flat/single-arm-hammer-curl-peak.webp"
+],
+"sourceSha": [
+"bca86408c8a85b1e",
+"cfe10bd0ad22d5b5"
+]
+},
+"single-arm-machine-shoulder-press": {
+"files": [
+"full/single-arm-machine-shoulder-press-a.webp",
+"full/single-arm-machine-shoulder-press-b.webp"
+],
+"source": [
+"images/flat/single-arm-machine-shoulder-press-start.webp",
+"images/flat/single-arm-machine-shoulder-press-peak.webp"
+],
+"sourceSha": [
+"7a28905f0e2c225c",
+"872fdc199b22e1e6"
+]
+},
+"single-arm-plank": {
+"files": [
+"full/single-arm-plank-a.webp"
+],
+"source": [
+"images/flat/single-arm-plank-main.webp"
+],
+"sourceSha": [
+"846cc3287041f081"
+]
+},
+"single-arm-plate-loaded-lateral-raise": {
+"files": [
+"full/single-arm-plate-loaded-lateral-raise-a.webp",
+"full/single-arm-plate-loaded-lateral-raise-b.webp"
+],
+"source": [
+"images/flat/single-arm-plate-loaded-lateral-raise-start.webp",
+"images/flat/single-arm-plate-loaded-lateral-raise-peak.webp"
+],
+"sourceSha": [
+"abe6538358831df5",
+"5a1c67fe7c302a85"
+]
+},
+"single-arm-tricep-pushdown": {
+"files": [
+"full/single-arm-tricep-pushdown-a.webp",
+"full/single-arm-tricep-pushdown-b.webp"
+],
+"source": [
+"images/flat/single-arm-tricep-pushdown-start.webp",
+"images/flat/single-arm-tricep-pushdown-peak.webp"
+],
+"sourceSha": [
+"0361016cd31d5c4f",
+"ea7ceb6ff076266b"
+]
+},
+"single-db-svend-press": {
+"files": [
+"full/single-db-svend-press-a.webp",
+"full/single-db-svend-press-b.webp"
+],
+"source": [
+"images/flat/single-db-svend-press-start.webp",
+"images/flat/single-db-svend-press-peak.webp"
+],
+"sourceSha": [
+"48fda3a91bac17c7",
+"318d5d5c4a591bf8"
+]
+},
+"single-leg-box-squat": {
+"files": [
+"full/single-leg-box-squat-a.webp",
+"full/single-leg-box-squat-b.webp"
+],
+"source": [
+"images/flat/single-leg-box-squat-start.webp",
+"images/flat/single-leg-box-squat-peak.webp"
+],
+"sourceSha": [
+"41be80aa027ef9f1",
+"59ca198ffcf74550"
+]
+},
+"single-leg-calf-raise": {
+"files": [
+"full/single-leg-calf-raise-a.webp",
+"full/single-leg-calf-raise-b.webp"
+],
+"source": [
+"images/flat/single-leg-calf-raise-start.webp",
+"images/flat/single-leg-calf-raise-peak.webp"
+],
+"sourceSha": [
+"19dec7926d0d9746",
+"baef3677715b0b8e"
+]
+},
+"single-leg-extension": {
+"files": [
+"full/single-leg-extension-a.webp",
+"full/single-leg-extension-b.webp"
+],
+"source": [
+"images/flat/single-leg-extension-start.webp",
+"images/flat/single-leg-extension-peak.webp"
+],
+"sourceSha": [
+"f2d0d9667fc629dd",
+"92f8a10152a0b6ab"
+]
+},
+"single-leg-glute-bridge": {
+"files": [
+"full/single-leg-glute-bridge-a.webp",
+"full/single-leg-glute-bridge-b.webp"
+],
+"source": [
+"images/flat/single-leg-glute-bridge-start.webp",
+"images/flat/single-leg-glute-bridge-peak.webp"
+],
+"sourceSha": [
+"7b263aa9dac8599e",
+"2bba31c84237c130"
+]
+},
+"single-leg-glute-bridge-hold": {
+"files": [
+"full/single-leg-glute-bridge-hold-a.webp"
+],
+"source": [
+"images/flat/single-leg-glute-bridge-hold-main.webp"
+],
+"sourceSha": [
+"2bba31c84237c130"
+]
+},
+"single-leg-hip-thrust": {
+"files": [
+"full/single-leg-hip-thrust-a.webp",
+"full/single-leg-hip-thrust-b.webp"
+],
+"source": [
+"images/flat/single-leg-hip-thrust-start.webp",
+"images/flat/single-leg-hip-thrust-peak.webp"
+],
+"sourceSha": [
+"0a2821cf502bb8c8",
+"c2f6279a46b91fdf"
+]
+},
+"single-leg-hip-thrust-hold": {
+"files": [
+"full/single-leg-hip-thrust-hold-a.webp"
+],
+"source": [
+"images/flat/single-leg-hip-thrust-hold-main.webp"
+],
+"sourceSha": [
+"65667176f7a00fc6"
+]
+},
+"single-leg-lying-leg-curl": {
+"files": [
+"full/single-leg-lying-leg-curl-a.webp",
+"full/single-leg-lying-leg-curl-b.webp"
+],
+"source": [
+"images/flat/single-leg-lying-leg-curl-start.webp",
+"images/flat/single-leg-lying-leg-curl-peak.webp"
+],
+"sourceSha": [
+"37b917528d517865",
+"d3540d202da1cf8d"
+]
+},
+"single-leg-press": {
+"files": [
+"full/single-leg-press-a.webp",
+"full/single-leg-press-b.webp"
+],
+"source": [
+"images/flat/single-leg-press-start.webp",
+"images/flat/single-leg-press-peak.webp"
+],
+"sourceSha": [
+"36f5899d9ee24634",
+"bb02dbee935f88d8"
+]
+},
+"single-leg-rdl-hold": {
+"files": [
+"full/single-leg-rdl-hold-a.webp"
+],
+"source": [
+"images/flat/single-leg-rdl-hold-main.webp"
+],
+"sourceSha": [
+"416767410057d7e5"
+]
+},
+"single-leg-romanian-deadlift": {
+"files": [
+"full/single-leg-romanian-deadlift-a.webp",
+"full/single-leg-romanian-deadlift-b.webp"
+],
+"source": [
+"images/flat/single-leg-romanian-deadlift-start.webp",
+"images/flat/single-leg-romanian-deadlift-peak.webp"
+],
+"sourceSha": [
+"cd66eaf916aa6803",
+"32ded646f30d0f0b"
+]
+},
+"sissy-squat": {
+"files": [
+"full/sissy-squat-a.webp",
+"full/sissy-squat-b.webp"
+],
+"source": [
+"images/flat/sissy-squat-start.webp",
+"images/flat/sissy-squat-peak.webp"
+],
+"sourceSha": [
+"385925d3dee56df3",
+"aaed04b3d00e250a"
+]
+},
+"sit-ups": {
+"files": [
+"full/sit-ups-a.webp",
+"full/sit-ups-b.webp"
+],
+"source": [
+"images/flat/sit-ups-start.webp",
+"images/flat/sit-ups-peak.webp"
+],
+"sourceSha": [
+"a1265f7a25ca2942",
+"1b2b3238d4292e02"
+]
+},
+"six-inch-hold": {
+"files": [
+"full/six-inch-hold-a.webp"
+],
+"source": [
+"images/flat/six-inch-hold-main.webp"
+],
+"sourceSha": [
+"41cf8e2e3f2e19df"
+]
+},
+"ski-erg": {
+"files": [
+"full/ski-erg-a.webp",
+"full/ski-erg-b.webp"
+],
+"source": [
+"images/flat/ski-erg-start.webp",
+"images/flat/ski-erg-peak.webp"
+],
+"sourceSha": [
+"67586ba26e5921e0",
+"fe065b5fb58b6fc6"
+]
+},
+"skull-crusher": {
+"files": [
+"full/skull-crusher-a.webp",
+"full/skull-crusher-b.webp"
+],
+"source": [
+"images/flat/skull-crusher-start.webp",
+"images/flat/skull-crusher-peak.webp"
+],
+"sourceSha": [
+"94e636b16e8d085e",
+"bf3bf82823c14df3"
+]
+},
+"sled-push": {
+"files": [
+"full/sled-push-a.webp"
+],
+"source": [
+"images/flat/sled-push-main.webp"
+],
+"sourceSha": [
+"7b1a0378b0e6157f"
+]
+},
+"sled-row": {
+"files": [
+"full/sled-row-a.webp",
+"full/sled-row-b.webp"
+],
+"source": [
+"images/flat/sled-row-start.webp",
+"images/flat/sled-row-peak.webp"
+],
+"sourceSha": [
+"f73c78bc50183e39",
+"858769144297a43a"
+]
+},
+"smith-machine-bench-press": {
+"files": [
+"full/smith-machine-bench-press-a.webp",
+"full/smith-machine-bench-press-b.webp"
+],
+"source": [
+"images/flat/smith-machine-bench-press-start.webp",
+"images/flat/smith-machine-bench-press-peak.webp"
+],
+"sourceSha": [
+"e090a03b799cb9cf",
+"d1aa61c3430ae9f9"
+]
+},
+"smith-machine-bent-over-row": {
+"files": [
+"full/smith-machine-bent-over-row-a.webp",
+"full/smith-machine-bent-over-row-b.webp"
+],
+"source": [
+"images/flat/smith-machine-bent-over-row-start.webp",
+"images/flat/smith-machine-bent-over-row-peak.webp"
+],
+"sourceSha": [
+"8152e63fb193cec8",
+"12f73a5b316d0ee9"
+]
+},
+"smith-machine-bulgarian-split": {
+"files": [
+"full/smith-machine-bulgarian-split-a.webp",
+"full/smith-machine-bulgarian-split-b.webp"
+],
+"source": [
+"images/flat/smith-machine-bulgarian-split-start.webp",
+"images/flat/smith-machine-bulgarian-split-peak.webp"
+],
+"sourceSha": [
+"a347a3c7c9510a8a",
+"b9cb864e5fdcc14d"
+]
+},
+"smith-machine-calf-raise": {
+"files": [
+"full/smith-machine-calf-raise-a.webp",
+"full/smith-machine-calf-raise-b.webp"
+],
+"source": [
+"images/flat/smith-machine-calf-raise-start.webp",
+"images/flat/smith-machine-calf-raise-peak.webp"
+],
+"sourceSha": [
+"7b71b38d77ae78eb",
+"8b2cbf8eeb9a4ddc"
+]
+},
+"smith-machine-decline-bench-press": {
+"files": [
+"full/smith-machine-decline-bench-press-a.webp",
+"full/smith-machine-decline-bench-press-b.webp"
+],
+"source": [
+"images/flat/smith-machine-decline-bench-press-start.webp",
+"images/flat/smith-machine-decline-bench-press-peak.webp"
+],
+"sourceSha": [
+"9bf4064d43f1382c",
+"69439c05f2c53050"
+]
+},
+"smith-machine-front-squat": {
+"files": [
+"full/smith-machine-front-squat-a.webp",
+"full/smith-machine-front-squat-b.webp"
+],
+"source": [
+"images/flat/smith-machine-front-squat-start.webp",
+"images/flat/smith-machine-front-squat-peak.webp"
+],
+"sourceSha": [
+"4718c581d7ab9c79",
+"3938ff709c1cc561"
+]
+},
+"smith-machine-hip-thrust": {
+"files": [
+"full/smith-machine-hip-thrust-a.webp",
+"full/smith-machine-hip-thrust-b.webp"
+],
+"source": [
+"images/flat/smith-machine-hip-thrust-start.webp",
+"images/flat/smith-machine-hip-thrust-peak.webp"
+],
+"sourceSha": [
+"583056b86452614f",
+"40ae1fb53432a43b"
+]
+},
+"smith-machine-incline-bench-press": {
+"files": [
+"full/smith-machine-incline-bench-press-a.webp",
+"full/smith-machine-incline-bench-press-b.webp"
+],
+"source": [
+"images/flat/smith-machine-incline-bench-press-start.webp",
+"images/flat/smith-machine-incline-bench-press-peak.webp"
+],
+"sourceSha": [
+"3dad7f1bf3b3c504",
+"c458c9b5b3eca00a"
+]
+},
+"smith-machine-rdl": {
+"files": [
+"full/smith-machine-rdl-a.webp",
+"full/smith-machine-rdl-b.webp"
+],
+"source": [
+"images/flat/smith-machine-rdl-start.webp",
+"images/flat/smith-machine-rdl-peak.webp"
+],
+"sourceSha": [
+"90b4ce1a993ac50c",
+"5b219a8066d65b2a"
+]
+},
+"smith-machine-reverse-grip-bent-over-row": {
+"files": [
+"full/smith-machine-reverse-grip-bent-over-row-a.webp",
+"full/smith-machine-reverse-grip-bent-over-row-b.webp"
+],
+"source": [
+"images/flat/smith-machine-reverse-grip-bent-over-row-start.webp",
+"images/flat/smith-machine-reverse-grip-bent-over-row-peak.webp"
+],
+"sourceSha": [
+"8158fc97320c1ef4",
+"7376e08f13c9d779"
+]
+},
+"smith-machine-reverse-lunge": {
+"files": [
+"full/smith-machine-reverse-lunge-a.webp",
+"full/smith-machine-reverse-lunge-b.webp"
+],
+"source": [
+"images/flat/smith-machine-reverse-lunge-start.webp",
+"images/flat/smith-machine-reverse-lunge-peak.webp"
+],
+"sourceSha": [
+"8aa2e9967c006d45",
+"5aad31663c363927"
+]
+},
+"smith-machine-shoulder-press": {
+"files": [
+"full/smith-machine-shoulder-press-a.webp",
+"full/smith-machine-shoulder-press-b.webp"
+],
+"source": [
+"images/flat/smith-machine-shoulder-press-start.webp",
+"images/flat/smith-machine-shoulder-press-peak.webp"
+],
+"sourceSha": [
+"7b649dda00126486",
+"f099267a679e1f0d"
+]
+},
+"smith-machine-shrug": {
+"files": [
+"full/smith-machine-shrug-a.webp",
+"full/smith-machine-shrug-b.webp"
+],
+"source": [
+"images/flat/smith-machine-shrug-start.webp",
+"images/flat/smith-machine-shrug-peak.webp"
+],
+"sourceSha": [
+"097106e73bdf828e",
+"6ac3c33d1ae0aff9"
+]
+},
+"smith-machine-split-squat": {
+"files": [
+"full/smith-machine-split-squat-a.webp",
+"full/smith-machine-split-squat-b.webp"
+],
+"source": [
+"images/flat/smith-machine-split-squat-start.webp",
+"images/flat/smith-machine-split-squat-peak.webp"
+],
+"sourceSha": [
+"2f823c45cce6fc4d",
+"83340841f3058d10"
+]
+},
+"smith-machine-squat": {
+"files": [
+"full/smith-machine-squat-a.webp",
+"full/smith-machine-squat-b.webp"
+],
+"source": [
+"images/flat/smith-machine-squat-start.webp",
+"images/flat/smith-machine-squat-peak.webp"
+],
+"sourceSha": [
+"b8a8b13b31e8c097",
+"812fabf729ad3153"
+]
+},
+"smith-machine-upright-row": {
+"files": [
+"full/smith-machine-upright-row-a.webp",
+"full/smith-machine-upright-row-b.webp"
+],
+"source": [
+"images/flat/smith-machine-upright-row-start.webp",
+"images/flat/smith-machine-upright-row-peak.webp"
+],
+"sourceSha": [
+"4137512b09577625",
+"27559fa46db476e3"
+]
+},
+"snatch": {
+"files": [
+"full/snatch-a.webp",
+"full/snatch-b.webp"
+],
+"source": [
+"images/flat/snatch-start.webp",
+"images/flat/snatch-peak.webp"
+],
+"sourceSha": [
+"d6ede4f6367c4b26",
+"293159d6993ebff7"
+]
+},
+"sphinx-pose": {
+"files": [
+"full/sphinx-pose-a.webp"
+],
+"source": [
+"images/flat/sphinx-pose-main.webp"
+],
+"sourceSha": [
+"ac658a7682985f02"
+]
+},
+"spider-curl": {
+"files": [
+"full/spider-curl-a.webp",
+"full/spider-curl-b.webp"
+],
+"source": [
+"images/flat/spider-curl-start.webp",
+"images/flat/spider-curl-peak.webp"
+],
+"sourceSha": [
+"b796459dab1debaf",
+"c922655c33e0ddd3"
+]
+},
+"spiderman-push-up": {
+"files": [
+"full/spiderman-push-up-a.webp",
+"full/spiderman-push-up-b.webp"
+],
+"source": [
+"images/flat/spiderman-push-up-start.webp",
+"images/flat/spiderman-push-up-peak.webp"
+],
+"sourceSha": [
+"2db101966ede7cb9",
+"242071269eb7d906"
+]
+},
+"split-jerk": {
+"files": [
+"full/split-jerk-a.webp",
+"full/split-jerk-b.webp"
+],
+"source": [
+"images/flat/split-jerk-start.webp",
+"images/flat/split-jerk-peak.webp"
+],
+"sourceSha": [
+"57bf1e52a06fb9e9",
+"34261a14213d0651"
+]
+},
+"split-squat": {
+"files": [
+"full/split-squat-a.webp",
+"full/split-squat-b.webp"
+],
+"source": [
+"images/flat/split-squat-start.webp",
+"images/flat/split-squat-peak.webp"
+],
+"sourceSha": [
+"afc03740251ae6a5",
+"0d8acb0547555b0d"
+]
+},
+"spoto-press": {
+"files": [
+"full/spoto-press-a.webp",
+"full/spoto-press-b.webp"
+],
+"source": [
+"images/flat/spoto-press-start.webp",
+"images/flat/spoto-press-peak.webp"
+],
+"sourceSha": [
+"a14c6cf318723633",
+"8d1a88d3e497c87e"
+]
+},
+"squat": {
+"files": [
+"full/squat-a.webp",
+"full/squat-b.webp"
+],
+"source": [
+"images/flat/squat-start.webp",
+"images/flat/squat-peak.webp"
+],
+"sourceSha": [
+"e39e3084f5061755",
+"d6913ea6c3df9962"
+]
+},
+"squat-hold": {
+"files": [
+"full/squat-hold-a.webp"
+],
+"source": [
+"images/flat/squat-hold-main.webp"
+],
+"sourceSha": [
+"ba84f46f82947b10"
+]
+},
+"squat-pulse": {
+"files": [
+"full/squat-pulse-a.webp",
+"full/squat-pulse-b.webp"
+],
+"source": [
+"images/flat/squat-pulse-start.webp",
+"images/flat/squat-pulse-peak.webp"
+],
+"sourceSha": [
+"3841406b6bd4dff9",
+"7caba03272eec865"
+]
+},
+"stability-ball-hip-bridge": {
+"files": [
+"full/stability-ball-hip-bridge-a.webp",
+"full/stability-ball-hip-bridge-b.webp"
+],
+"source": [
+"images/flat/stability-ball-hip-bridge-start.webp",
+"images/flat/stability-ball-hip-bridge-peak.webp"
+],
+"sourceSha": [
+"55b3c95d332ea027",
+"2a74059937f31217"
+]
+},
+"stability-ball-knee-tuck": {
+"files": [
+"full/stability-ball-knee-tuck-a.webp",
+"full/stability-ball-knee-tuck-b.webp"
+],
+"source": [
+"images/flat/stability-ball-knee-tuck-start.webp",
+"images/flat/stability-ball-knee-tuck-peak.webp"
+],
+"sourceSha": [
+"fab94e55596acb76",
+"45859232831da67b"
+]
+},
+"stability-ball-push-up": {
+"files": [
+"full/stability-ball-push-up-a.webp",
+"full/stability-ball-push-up-b.webp"
+],
+"source": [
+"images/flat/stability-ball-push-up-start.webp",
+"images/flat/stability-ball-push-up-peak.webp"
+],
+"sourceSha": [
+"fb28abc74632d5d6",
+"2008664805c15175"
+]
+},
+"stability-ball-push-up-hands-on-ball": {
+"files": [
+"full/stability-ball-push-up-hands-on-ball-a.webp",
+"full/stability-ball-push-up-hands-on-ball-b.webp"
+],
+"source": [
+"images/flat/stability-ball-push-up-hands-on-ball-start.webp",
+"images/flat/stability-ball-push-up-hands-on-ball-peak.webp"
+],
+"sourceSha": [
+"d9d954203193b83e",
+"40bff3fca276d323"
+]
+},
+"stability-ball-wall-squat": {
+"files": [
+"full/stability-ball-wall-squat-a.webp",
+"full/stability-ball-wall-squat-b.webp"
+],
+"source": [
+"images/flat/stability-ball-wall-squat-start.webp",
+"images/flat/stability-ball-wall-squat-peak.webp"
+],
+"sourceSha": [
+"299b928ab73a509f",
+"e861d869db486e24"
+]
+},
+"stair-climber": {
+"files": [
+"full/stair-climber-a.webp"
+],
+"source": [
+"images/flat/stair-climber-main.webp"
+],
+"sourceSha": [
+"873cfbb8f2203b16"
+]
+},
+"standing-adductor-stretch": {
+"files": [
+"full/standing-adductor-stretch-a.webp"
+],
+"source": [
+"images/flat/standing-adductor-stretch-main.webp"
+],
+"sourceSha": [
+"40af9e347f2bd7d7"
+]
+},
+"standing-calf-raise": {
+"files": [
+"full/standing-calf-raise-a.webp",
+"full/standing-calf-raise-b.webp"
+],
+"source": [
+"images/flat/standing-calf-raise-start.webp",
+"images/flat/standing-calf-raise-peak.webp"
+],
+"sourceSha": [
+"811bd64a2b26039e",
+"10b1c0808a7cf81a"
+]
+},
+"standing-calf-stretch": {
+"files": [
+"full/standing-calf-stretch-a.webp"
+],
+"source": [
+"images/flat/standing-calf-stretch-main.webp"
+],
+"sourceSha": [
+"5a9f92d36d8ab2cd"
+]
+},
+"standing-forward-fold": {
+"files": [
+"full/standing-forward-fold-a.webp"
+],
+"source": [
+"images/flat/standing-forward-fold-main.webp"
+],
+"sourceSha": [
+"1320b2c497714bc6"
+]
+},
+"standing-forward-fold-to-half-lift": {
+"files": [
+"full/standing-forward-fold-to-half-lift-a.webp",
+"full/standing-forward-fold-to-half-lift-b.webp"
+],
+"source": [
+"images/flat/standing-forward-fold-to-half-lift-start.webp",
+"images/flat/standing-forward-fold-to-half-lift-peak.webp"
+],
+"sourceSha": [
+"6aa817390c260e12",
+"eac2d520ce8068c4"
+]
+},
+"standing-hip-abduction": {
+"files": [
+"full/standing-hip-abduction-a.webp",
+"full/standing-hip-abduction-b.webp"
+],
+"source": [
+"images/flat/standing-hip-abduction-start.webp",
+"images/flat/standing-hip-abduction-peak.webp"
+],
+"sourceSha": [
+"f8f8c423c4b46ccf",
+"3b4c41521daec615"
+]
+},
+"standing-quad-stretch": {
+"files": [
+"full/standing-quad-stretch-a.webp"
+],
+"source": [
+"images/flat/standing-quad-stretch-main.webp"
+],
+"sourceSha": [
+"78af41f4e787ba97"
+]
+},
+"standing-side-bend": {
+"files": [
+"full/standing-side-bend-a.webp"
+],
+"source": [
+"images/flat/standing-side-bend-main.webp"
+],
+"sourceSha": [
+"154835fbd9075cb5"
+]
+},
+"standing-side-bend-flow": {
+"files": [
+"full/standing-side-bend-flow-a.webp",
+"full/standing-side-bend-flow-b.webp"
+],
+"source": [
+"images/flat/standing-side-bend-flow-start.webp",
+"images/flat/standing-side-bend-flow-peak.webp"
+],
+"sourceSha": [
+"550fe9085dafd89c",
+"163af4672806fe55"
+]
+},
+"standing-split": {
+"files": [
+"full/standing-split-a.webp"
+],
+"source": [
+"images/flat/standing-split-main.webp"
+],
+"sourceSha": [
+"bd88f8d07e30ca21"
+]
+},
+"stationary-bike": {
+"files": [
+"full/stationary-bike-a.webp"
+],
+"source": [
+"images/flat/stationary-bike-main.webp"
+],
+"sourceSha": [
+"0c3275ababdecb81"
+]
+},
+"step-up-to-balance": {
+"files": [
+"full/step-up-to-balance-a.webp",
+"full/step-up-to-balance-b.webp"
+],
+"source": [
+"images/flat/step-up-to-balance-start.webp",
+"images/flat/step-up-to-balance-peak.webp"
+],
+"sourceSha": [
+"879d3020086ff275",
+"d9acdfccb2b29431"
+]
+},
+"step-ups": {
+"files": [
+"full/step-ups-a.webp",
+"full/step-ups-b.webp"
+],
+"source": [
+"images/flat/step-ups-start.webp",
+"images/flat/step-ups-peak.webp"
+],
+"sourceSha": [
+"d11c9a89fd52b66b",
+"a696c485ddb70290"
+]
+},
+"stiff-leg-deadlift": {
+"files": [
+"full/stiff-leg-deadlift-a.webp",
+"full/stiff-leg-deadlift-b.webp"
+],
+"source": [
+"images/flat/stiff-leg-deadlift-start.webp",
+"images/flat/stiff-leg-deadlift-peak.webp"
+],
+"sourceSha": [
+"0070a039ee6b2c1e",
+"9b57d666da82a9d6"
+]
+},
+"straight-arm-pulldown": {
+"files": [
+"full/straight-arm-pulldown-a.webp",
+"full/straight-arm-pulldown-b.webp"
+],
+"source": [
+"images/flat/straight-arm-pulldown-start.webp",
+"images/flat/straight-arm-pulldown-peak.webp"
+],
+"sourceSha": [
+"505884f24d576c7f",
+"feb2a6d795b92d3e"
+]
+},
+"straight-bar-cable-front-raise": {
+"files": [
+"full/straight-bar-cable-front-raise-a.webp",
+"full/straight-bar-cable-front-raise-b.webp"
+],
+"source": [
+"images/flat/straight-bar-cable-front-raise-start.webp",
+"images/flat/straight-bar-cable-front-raise-peak.webp"
+],
+"sourceSha": [
+"857e93c30cd775b0",
+"0c15173c6fd232f7"
+]
+},
+"straight-bar-dips": {
+"files": [
+"full/straight-bar-dips-a.webp",
+"full/straight-bar-dips-b.webp"
+],
+"source": [
+"images/flat/straight-bar-dips-start.webp",
+"images/flat/straight-bar-dips-peak.webp"
+],
+"sourceSha": [
+"86cc3c30aefcc5ba",
+"b8fc6da05c9b5b3f"
+]
+},
+"strict-curl": {
+"files": [
+"full/strict-curl-a.webp",
+"full/strict-curl-b.webp"
+],
+"source": [
+"images/flat/strict-curl-start.webp",
+"images/flat/strict-curl-peak.webp"
+],
+"sourceSha": [
+"8d00a73478e616bd",
+"1207231a319c7ec9"
+]
+},
+"suitcase-carry": {
+"files": [
+"full/suitcase-carry-a.webp"
+],
+"source": [
+"images/flat/suitcase-carry-main.webp"
+],
+"sourceSha": [
+"2a41ad110d8add32"
+]
+},
+"sumo-deadlift": {
+"files": [
+"full/sumo-deadlift-a.webp",
+"full/sumo-deadlift-b.webp"
+],
+"source": [
+"images/flat/sumo-deadlift-start.webp",
+"images/flat/sumo-deadlift-peak.webp"
+],
+"sourceSha": [
+"12d4dedfeb2de87c",
+"7a799c518f433d9b"
+]
+},
+"sumo-squat": {
+"files": [
+"full/sumo-squat-a.webp",
+"full/sumo-squat-b.webp"
+],
+"source": [
+"images/flat/sumo-squat-start.webp",
+"images/flat/sumo-squat-peak.webp"
+],
+"sourceSha": [
+"6efe9b45c4123f8f",
+"084302526130fea3"
+]
+},
+"superman": {
+"files": [
+"full/superman-a.webp",
+"full/superman-b.webp"
+],
+"source": [
+"images/flat/superman-start.webp",
+"images/flat/superman-peak.webp"
+],
+"sourceSha": [
+"adb87d3f4a48b381",
+"b2b897657416eafd"
+]
+},
+"supine-spinal-twist": {
+"files": [
+"full/supine-spinal-twist-a.webp"
+],
+"source": [
+"images/flat/supine-spinal-twist-main.webp"
+],
+"sourceSha": [
+"ce1831819ed3970e"
+]
+},
+"supine-windshield-wipers": {
+"files": [
+"full/supine-windshield-wipers-a.webp",
+"full/supine-windshield-wipers-b.webp"
+],
+"source": [
+"images/flat/supine-windshield-wipers-start.webp",
+"images/flat/supine-windshield-wipers-peak.webp"
+],
+"sourceSha": [
+"1290c0350a1036aa",
+"5f2563fef4544f4c"
+]
+},
+"supported-shoulderstand": {
+"files": [
+"full/supported-shoulderstand-a.webp"
+],
+"source": [
+"images/flat/supported-shoulderstand-main.webp"
+],
+"sourceSha": [
+"254e76ce89907809"
+]
+},
+"supported-single-leg-stand": {
+"files": [
+"full/supported-single-leg-stand-a.webp"
+],
+"source": [
+"images/flat/supported-single-leg-stand-main.webp"
+],
+"sourceSha": [
+"0d21262f053cafee"
+]
+},
+"svend-press": {
+"files": [
+"full/svend-press-a.webp",
+"full/svend-press-b.webp"
+],
+"source": [
+"images/flat/svend-press-start.webp",
+"images/flat/svend-press-peak.webp"
+],
+"sourceSha": [
+"232a58c133bb6bd2",
+"2ba6fd82efcdab42"
+]
+},
+"t-bar-row": {
+"files": [
+"full/t-bar-row-a.webp",
+"full/t-bar-row-b.webp"
+],
+"source": [
+"images/flat/t-bar-row-start.webp",
+"images/flat/t-bar-row-peak.webp"
+],
+"sourceSha": [
+"17f730cb03e04284",
+"4073589844755dd5"
+]
+},
+"tandem-stance": {
+"files": [
+"full/tandem-stance-a.webp"
+],
+"source": [
+"images/flat/tandem-stance-main.webp"
+],
+"sourceSha": [
+"2c98f547e1473336"
+]
+},
+"thoracic-bridge": {
+"files": [
+"full/thoracic-bridge-a.webp"
+],
+"source": [
+"images/flat/thoracic-bridge-main.webp"
+],
+"sourceSha": [
+"85207184da93dbfd"
+]
+},
+"thread-the-needle": {
+"files": [
+"full/thread-the-needle-a.webp"
+],
+"source": [
+"images/flat/thread-the-needle-main.webp"
+],
+"sourceSha": [
+"43db993e18a9863d"
+]
+},
+"thread-the-needle-flow": {
+"files": [
+"full/thread-the-needle-flow-a.webp",
+"full/thread-the-needle-flow-b.webp"
+],
+"source": [
+"images/flat/thread-the-needle-flow-start.webp",
+"images/flat/thread-the-needle-flow-peak.webp"
+],
+"sourceSha": [
+"064ae0eeb3025a43",
+"0fa0170ab6fbd577"
+]
+},
+"three-legged-dog": {
+"files": [
+"full/three-legged-dog-a.webp"
+],
+"source": [
+"images/flat/three-legged-dog-main.webp"
+],
+"sourceSha": [
+"7a24d6b66d4ed0d7"
+]
+},
+"thruster": {
+"files": [
+"full/thruster-a.webp",
+"full/thruster-b.webp"
+],
+"source": [
+"images/flat/thruster-start.webp",
+"images/flat/thruster-peak.webp"
+],
+"sourceSha": [
+"5de757b5286dee6b",
+"e137e8137fea975b"
+]
+},
+"toes-to-bar": {
+"files": [
+"full/toes-to-bar-a.webp",
+"full/toes-to-bar-b.webp"
+],
+"source": [
+"images/flat/toes-to-bar-start.webp",
+"images/flat/toes-to-bar-peak.webp"
+],
+"sourceSha": [
+"20adb1f943ad539b",
+"2cc33885742baa28"
+]
+},
+"torso-twists": {
+"files": [
+"full/torso-twists-a.webp"
+],
+"source": [
+"images/flat/torso-twists-main.webp"
+],
+"sourceSha": [
+"3b1780f51407713c"
+]
+},
+"treadmill-running": {
+"files": [
+"full/treadmill-running-a.webp"
+],
+"source": [
+"images/flat/treadmill-running-main.webp"
+],
+"sourceSha": [
+"b212a030c4f4a824"
+]
+},
+"tree-pose": {
+"files": [
+"full/tree-pose-a.webp"
+],
+"source": [
+"images/flat/tree-pose-main.webp"
+],
+"sourceSha": [
+"fc2e523e5a24ce17"
+]
+},
+"triangle-pose": {
+"files": [
+"full/triangle-pose-a.webp"
+],
+"source": [
+"images/flat/triangle-pose-main.webp"
+],
+"sourceSha": [
+"d4c1211dd6929060"
+]
+},
+"tricep-kickback": {
+"files": [
+"full/tricep-kickback-a.webp",
+"full/tricep-kickback-b.webp"
+],
+"source": [
+"images/flat/tricep-kickback-start.webp",
+"images/flat/tricep-kickback-peak.webp"
+],
+"sourceSha": [
+"088e179809edb35a",
+"7808e75802fdc419"
+]
+},
+"tricep-pushdown": {
+"files": [
+"full/tricep-pushdown-a.webp",
+"full/tricep-pushdown-b.webp"
+],
+"source": [
+"images/flat/tricep-pushdown-start.webp",
+"images/flat/tricep-pushdown-peak.webp"
+],
+"sourceSha": [
+"6a95910acc7e2214",
+"81a2548ce43e8e13"
+]
+},
+"triceps-dip-hold-bars": {
+"files": [
+"full/triceps-dip-hold-bars-a.webp"
+],
+"source": [
+"images/flat/triceps-dip-hold-bars-main.webp"
+],
+"sourceSha": [
+"1e8a903f94219410"
+]
+},
+"triceps-dip-hold-bench": {
+"files": [
+"full/triceps-dip-hold-bench-a.webp"
+],
+"source": [
+"images/flat/triceps-dip-hold-bench-main.webp"
+],
+"sourceSha": [
+"c0c29ce7b923f339"
+]
+},
+"trx-bicep-curl": {
+"files": [
+"full/trx-bicep-curl-a.webp",
+"full/trx-bicep-curl-b.webp"
+],
+"source": [
+"images/flat/trx-bicep-curl-start.webp",
+"images/flat/trx-bicep-curl-peak.webp"
+],
+"sourceSha": [
+"ed069fadbdae110c",
+"2c79035691db97ca"
+]
+},
+"trx-chest-press": {
+"files": [
+"full/trx-chest-press-a.webp",
+"full/trx-chest-press-b.webp"
+],
+"source": [
+"images/flat/trx-chest-press-start.webp",
+"images/flat/trx-chest-press-peak.webp"
+],
+"sourceSha": [
+"39a288814db8c4c4",
+"7fc20dc5c4032a1a"
+]
+},
+"trx-face-pull": {
+"files": [
+"full/trx-face-pull-a.webp",
+"full/trx-face-pull-b.webp"
+],
+"source": [
+"images/flat/trx-face-pull-start.webp",
+"images/flat/trx-face-pull-peak.webp"
+],
+"sourceSha": [
+"28654dfefd9d76c3",
+"9d09070a1cd250bb"
+]
+},
+"trx-hamstring-curl": {
+"files": [
+"full/trx-hamstring-curl-a.webp",
+"full/trx-hamstring-curl-b.webp"
+],
+"source": [
+"images/flat/trx-hamstring-curl-start.webp",
+"images/flat/trx-hamstring-curl-peak.webp"
+],
+"sourceSha": [
+"613db55143b0726e",
+"f42e114340b14799"
+]
+},
+"trx-lunge": {
+"files": [
+"full/trx-lunge-a.webp",
+"full/trx-lunge-b.webp"
+],
+"source": [
+"images/flat/trx-lunge-start.webp",
+"images/flat/trx-lunge-peak.webp"
+],
+"sourceSha": [
+"f1abb91782231cd7",
+"d1722218677cdd9d"
+]
+},
+"trx-pistol-squat": {
+"files": [
+"full/trx-pistol-squat-a.webp",
+"full/trx-pistol-squat-b.webp"
+],
+"source": [
+"images/flat/trx-pistol-squat-start.webp",
+"images/flat/trx-pistol-squat-peak.webp"
+],
+"sourceSha": [
+"deaf932395ad128f",
+"dfff2ee2b9d21b4a"
+]
+},
+"trx-plank": {
+"files": [
+"full/trx-plank-a.webp"
+],
+"source": [
+"images/flat/trx-plank-main.webp"
+],
+"sourceSha": [
+"5d9647e41fecc03b"
+]
+},
+"trx-row": {
+"files": [
+"full/trx-row-a.webp",
+"full/trx-row-b.webp"
+],
+"source": [
+"images/flat/trx-row-start.webp",
+"images/flat/trx-row-peak.webp"
+],
+"sourceSha": [
+"19953ed8946d581f",
+"52ad9a7eb519a598"
+]
+},
+"trx-side-plank": {
+"files": [
+"full/trx-side-plank-a.webp"
+],
+"source": [
+"images/flat/trx-side-plank-main.webp"
+],
+"sourceSha": [
+"aff4556bbb6856c7"
+]
+},
+"trx-squat": {
+"files": [
+"full/trx-squat-a.webp",
+"full/trx-squat-b.webp"
+],
+"source": [
+"images/flat/trx-squat-start.webp",
+"images/flat/trx-squat-peak.webp"
+],
+"sourceSha": [
+"52b63c9666a68bea",
+"1ac9c860909dcf6e"
+]
+},
+"trx-tricep-extension": {
+"files": [
+"full/trx-tricep-extension-a.webp",
+"full/trx-tricep-extension-b.webp"
+],
+"source": [
+"images/flat/trx-tricep-extension-start.webp",
+"images/flat/trx-tricep-extension-peak.webp"
+],
+"sourceSha": [
+"de9b1935ea8148de",
+"2b45331a419758a7"
+]
+},
+"trx-y-fly": {
+"files": [
+"full/trx-y-fly-a.webp",
+"full/trx-y-fly-b.webp"
+],
+"source": [
+"images/flat/trx-y-fly-start.webp",
+"images/flat/trx-y-fly-peak.webp"
+],
+"sourceSha": [
+"870956ea0f6a8c11",
+"b870bf4bfc08be82"
+]
+},
+"upright-row": {
+"files": [
+"full/upright-row-a.webp",
+"full/upright-row-b.webp"
+],
+"source": [
+"images/flat/upright-row-start.webp",
+"images/flat/upright-row-peak.webp"
+],
+"sourceSha": [
+"655c2b870213e6f2",
+"6db894fe75709482"
+]
+},
+"upward-dog": {
+"files": [
+"full/upward-dog-a.webp"
+],
+"source": [
+"images/flat/upward-dog-main.webp"
+],
+"sourceSha": [
+"3276073b866144b2"
+]
+},
+"v-bar-lat-pulldown": {
+"files": [
+"full/v-bar-lat-pulldown-a.webp",
+"full/v-bar-lat-pulldown-b.webp"
+],
+"source": [
+"images/flat/v-bar-lat-pulldown-start.webp",
+"images/flat/v-bar-lat-pulldown-peak.webp"
+],
+"sourceSha": [
+"8c84cfe10a31e751",
+"ce166bb33e8761e9"
+]
+},
+"v-bar-tricep-pushdown": {
+"files": [
+"full/v-bar-tricep-pushdown-a.webp",
+"full/v-bar-tricep-pushdown-b.webp"
+],
+"source": [
+"images/flat/v-bar-tricep-pushdown-start.webp",
+"images/flat/v-bar-tricep-pushdown-peak.webp"
+],
+"sourceSha": [
+"71dc92767409446c",
+"d052c3367bf0d212"
+]
+},
+"v-sit": {
+"files": [
+"full/v-sit-a.webp"
+],
+"source": [
+"images/flat/v-sit-main.webp"
+],
+"sourceSha": [
+"1638be3c27a2ca81"
+]
+},
+"v-ups": {
+"files": [
+"full/v-ups-a.webp",
+"full/v-ups-b.webp"
+],
+"source": [
+"images/flat/v-ups-start.webp",
+"images/flat/v-ups-peak.webp"
+],
+"sourceSha": [
+"3ceb5f0c5ef896e0",
+"61131ca3e38e87eb"
+]
+},
+"walking": {
+"files": [
+"full/walking-a.webp"
+],
+"source": [
+"images/flat/walking-main.webp"
+],
+"sourceSha": [
+"3fa1fd7372b06fce"
+]
+},
+"walking-lunge": {
+"files": [
+"full/walking-lunge-a.webp",
+"full/walking-lunge-b.webp"
+],
+"source": [
+"images/flat/walking-lunge-start.webp",
+"images/flat/walking-lunge-peak.webp"
+],
+"sourceSha": [
+"ad5bf849357dbace",
+"39c05a49bc5fc6e6"
+]
+},
+"wall-ball": {
+"files": [
+"full/wall-ball-a.webp"
+],
+"source": [
+"images/flat/wall-ball-main.webp"
+],
+"sourceSha": [
+"44f0261cf8baebd8"
+]
+},
+"wall-hamstring-stretch": {
+"files": [
+"full/wall-hamstring-stretch-a.webp"
+],
+"source": [
+"images/flat/wall-hamstring-stretch-main.webp"
+],
+"sourceSha": [
+"1c20dda607112694"
+]
+},
+"wall-push-ups": {
+"files": [
+"full/wall-push-ups-a.webp",
+"full/wall-push-ups-b.webp"
+],
+"source": [
+"images/flat/wall-push-ups-start.webp",
+"images/flat/wall-push-ups-peak.webp"
+],
+"sourceSha": [
+"53e1f042228c66a9",
+"bc6204c9884a7a42"
+]
+},
+"wall-sit": {
+"files": [
+"full/wall-sit-a.webp"
+],
+"source": [
+"images/flat/wall-sit-main.webp"
+],
+"sourceSha": [
+"a49a3ed6e48fdcd2"
+]
+},
+"warrior-one": {
+"files": [
+"full/warrior-one-a.webp"
+],
+"source": [
+"images/flat/warrior-one-main.webp"
+],
+"sourceSha": [
+"ec7c8ad37ca333ee"
+]
+},
+"warrior-three": {
+"files": [
+"full/warrior-three-a.webp"
+],
+"source": [
+"images/flat/warrior-three-main.webp"
+],
+"sourceSha": [
+"d9bb03d186740a30"
+]
+},
+"warrior-two": {
+"files": [
+"full/warrior-two-a.webp"
+],
+"source": [
+"images/flat/warrior-two-main.webp"
+],
+"sourceSha": [
+"987447ac713a65c0"
+]
+},
+"weighted-dips": {
+"files": [
+"full/weighted-dips-a.webp",
+"full/weighted-dips-b.webp"
+],
+"source": [
+"images/flat/weighted-dips-start.webp",
+"images/flat/weighted-dips-peak.webp"
+],
+"sourceSha": [
+"13e8e533b5a921c9",
+"43867af26676523f"
+]
+},
+"weighted-pull-up": {
+"files": [
+"full/weighted-pull-up-a.webp",
+"full/weighted-pull-up-b.webp"
+],
+"source": [
+"images/flat/weighted-pull-up-start.webp",
+"images/flat/weighted-pull-up-peak.webp"
+],
+"sourceSha": [
+"e4df948ae5617818",
+"05790a258bb90600"
+]
+},
+"weighted-wall-crunch": {
+"files": [
+"full/weighted-wall-crunch-a.webp",
+"full/weighted-wall-crunch-b.webp"
+],
+"source": [
+"images/flat/weighted-wall-crunch-start.webp",
+"images/flat/weighted-wall-crunch-peak.webp"
+],
+"sourceSha": [
+"b5f4015fdc347c8a",
+"aa810decec188795"
+]
+},
+"wide-grip-bench-press": {
+"files": [
+"full/wide-grip-bench-press-a.webp",
+"full/wide-grip-bench-press-b.webp"
+],
+"source": [
+"images/flat/wide-grip-bench-press-start.webp",
+"images/flat/wide-grip-bench-press-peak.webp"
+],
+"sourceSha": [
+"611ee8f0d7599214",
+"0334adb948482cdd"
+]
+},
+"wide-grip-pull-ups": {
+"files": [
+"full/wide-grip-pull-ups-a.webp",
+"full/wide-grip-pull-ups-b.webp"
+],
+"source": [
+"images/flat/wide-grip-pull-ups-start.webp",
+"images/flat/wide-grip-pull-ups-peak.webp"
+],
+"sourceSha": [
+"7ae49f050a99750a",
+"708c640b9f21f742"
+]
+},
+"wide-grip-push-ups": {
+"files": [
+"full/wide-grip-push-ups-a.webp",
+"full/wide-grip-push-ups-b.webp"
+],
+"source": [
+"images/flat/wide-grip-push-ups-start.webp",
+"images/flat/wide-grip-push-ups-peak.webp"
+],
+"sourceSha": [
+"9822729b28d81960",
+"d541ac1409dfa6f1"
+]
+},
+"wide-grip-seated-cable-row": {
+"files": [
+"full/wide-grip-seated-cable-row-a.webp",
+"full/wide-grip-seated-cable-row-b.webp"
+],
+"source": [
+"images/flat/wide-grip-seated-cable-row-start.webp",
+"images/flat/wide-grip-seated-cable-row-peak.webp"
+],
+"sourceSha": [
+"586ad6dfb351d9d0",
+"fc4e5efaf7b3b408"
+]
+},
+"wide-legged-forward-fold": {
+"files": [
+"full/wide-legged-forward-fold-a.webp"
+],
+"source": [
+"images/flat/wide-legged-forward-fold-main.webp"
+],
+"sourceSha": [
+"0eccc2cd5def1fab"
+]
+},
+"wide-stance-leg-press": {
+"files": [
+"full/wide-stance-leg-press-a.webp",
+"full/wide-stance-leg-press-b.webp"
+],
+"source": [
+"images/flat/wide-stance-leg-press-start.webp",
+"images/flat/wide-stance-leg-press-peak.webp"
+],
+"sourceSha": [
+"7dfe4ac1345b2d0e",
+"91c86476c10d3736"
+]
+},
+"worlds-greatest-stretch": {
+"files": [
+"full/worlds-greatest-stretch-a.webp",
+"full/worlds-greatest-stretch-b.webp"
+],
+"source": [
+"images/flat/worlds-greatest-stretch-start.webp",
+"images/flat/worlds-greatest-stretch-peak.webp"
+],
+"sourceSha": [
+"549c6dbcfac30149",
+"d812fcc14f7e21d9"
+]
+},
+"wrist-curl": {
+"files": [
+"full/wrist-curl-a.webp",
+"full/wrist-curl-b.webp"
+],
+"source": [
+"images/flat/wrist-curl-start.webp",
+"images/flat/wrist-curl-peak.webp"
+],
+"sourceSha": [
+"4b2991290b53f717",
+"8f5cf40a845abf79"
+]
+},
+"wrist-roller": {
+"files": [
+"full/wrist-roller-a.webp",
+"full/wrist-roller-b.webp"
+],
+"source": [
+"images/flat/wrist-roller-start.webp",
+"images/flat/wrist-roller-peak.webp"
+],
+"sourceSha": [
+"563e33f5b6c0e217",
+"c6f0a03b31327445"
+]
+},
+"zercher-squat": {
+"files": [
+"full/zercher-squat-a.webp",
+"full/zercher-squat-b.webp"
+],
+"source": [
+"images/flat/zercher-squat-start.webp",
+"images/flat/zercher-squat-peak.webp"
+],
+"sourceSha": [
+"d5400403d332800d",
+"cc3b6b30158665c7"
+]
+},
+"zottman-curl": {
+"files": [
+"full/zottman-curl-a.webp",
+"full/zottman-curl-b.webp"
+],
+"source": [
+"images/flat/zottman-curl-start.webp",
+"images/flat/zottman-curl-peak.webp"
+],
+"sourceSha": [
+"1983d020cd2a3b5a",
+"0577ce7100c7d88d"
+]
+}
+}
