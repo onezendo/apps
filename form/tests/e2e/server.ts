@@ -10,7 +10,7 @@ export async function serve(root = 'dist') {
   const server = createServer(async (q, r) => {
     const path = normalize(decodeURIComponent(new URL(q.url!, 'http://x').pathname)).replace(/\/$/, '/index.html');
     try {
-      const entry = /assets\/index-[\w-]+\.js/, real = hash ? (await readFile(join(from, 'index.html'), 'utf8')).match(entry)?.[0] ?? '' : '';
+      const entry = /assets\/index-[\w-]+\.js(?!on)/, real = hash ? (await readFile(join(from, 'index.html'), 'utf8')).match(entry)?.[0] ?? '' : '';
       let body: Buffer | string = await readFile(join(from, hash && path === `/assets/index-${hash}.js` ? real : path));
       if (hash && (path === '/index.html' || path === '/sw.js')) body = String(body).replace(/form-shell-[0-9a-f]+/, 'form-shell-' + hash).replace(entry, `assets/index-${hash}.js`);
       r.writeHead(200, {'content-type': types[extname(path)] ?? 'application/octet-stream', 'cache-control': 'no-cache'}).end(body);

@@ -73,7 +73,7 @@ test('the library finds, explains and places exercises', async ({app}) => {
   await page.getByRole('searchbox').fill('cable fly'); const first = page.locator('section[aria-label=Library] .exercise-row').first(); await expect(first).toContainText(/cable/i);
   await page.getByRole('button', {name: 'Clear search'}).click();
   await page.getByRole('button', {name: 'Muscle'}).click(); await page.getByRole('menuitemradio', {name: 'Calves'}).click(); await page.getByRole('button', {name: 'Equipment'}).click(); await page.getByRole('menuitemradio', {name: 'Smith machine'}).click();
-  await expect(page.getByRole('button', {name: 'Smith machine'})).toBeVisible(); await expect(first.locator('small')).toHaveText('Calves · Smith machine');
+  await expect(page.locator('.chip[data-on]')).toHaveText(['Calves', 'Smith machine']); await expect(first.locator('small')).toHaveText('Calves · Smith machine');
   for (const t of await page.locator('section[aria-label=Library] .exercise-row small').allTextContents()) expect(t).toBe('Calves · Smith machine');
   await page.getByRole('button', {name: 'Clear', exact: true}).click(); await page.getByRole('searchbox').fill('hip thrust (barbell)'); await page.locator('section[aria-label="Your exercises"] .exercise-row').first().click();
   await expect(page.getByRole('heading', {name: 'How to do it'})).toBeVisible(); await expect(page.locator('.steps li').first()).not.toBeEmpty();
