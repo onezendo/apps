@@ -13,6 +13,7 @@ npm ci
 npm run dev            # development
 npm run build          # type check and production build in dist/
 npm run preview        # serve dist/
+npm run build:preview  # the two embedded previews: the app, and the app in a drawing of the Duo
 ```
 
 ## Check it

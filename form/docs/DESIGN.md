@@ -15,7 +15,7 @@ Amounts stand on zero. Where zero is far away, as with estimated strength, short
 
 ## Colour
 
-Ink on a pale canvas, or the reverse. Blue is for actions and for what is happening now. Green marks a gain. Amber asks for attention. Red is only for destroying something or an error. A falling number is stated in grey, not scolded in red. Obsidian has no colour at all except one lime accent in the running workout.
+Ink on a pale canvas, or the reverse. Blue is for actions and for what is happening now. Green marks a gain. Amber asks for attention. Red is only for destroying something or an error. A falling number is stated in grey, not scolded in red. Obsidian is black and white and keeps colour for meaning only: a gain, a warning, and one lime accent in the running workout.
 
 Tokens live in `src/styles/tokens.css`, and components use only those names. The Lab's values are used as they are, with four exceptions in Light, all for contrast: success text is `#217d37` (was `#248a3d`, 4.4:1), and the chart colours for consistency, records and time are darker so a stroke reaches 3:1 on white.
 
@@ -42,6 +42,7 @@ Placement comes from `src/platform/layout.ts`. Styles only read the result.
 - **Columns.** One below 560 points of content width, two from there, and from 860 a list beside a wider detail. The gap is 12 points and its centre is the fold in UP, so no control or text sits on it.
 - **Camera.** The navigation keeps ordinary screens clear. The running workout has no navigation, so its header ends before the camera in FP, starts after it in FL1 on the camera's own centre line, and its main button ends before it in FL2. Menus move out of the way.
 - **Short and wide (FL1, FL2).** Height is scarce: Today's plan becomes a banner with the picture at the side, and the countdown stays in one line. With room to spare (UP, UL), the countdown becomes the largest thing on the screen.
+- **Round corners.** Fixed controls fit inside the display's corners as drawn in the Lab's hardware files. In FL2 the running-workout bar moves in 12 points for that.
 - **Half open.** When the browser reports two real segments, the gap between columns grows to clear the hinge. Posture is never guessed from the screen size.
 - **Not measured, so not used:** camera position in UP and UL, safe areas in full screen, fold width. System safe areas are added wherever the device reports them.
 - **Any other screen** gets a plain responsive layout from 320 points up.

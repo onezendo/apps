@@ -1,7 +1,7 @@
 import {useMemo, useState} from 'preact/hooks';
 import {data} from '../data/store';
 import {prefs} from '../data/prefs';
-import {DAY, addDays, clean, compact, date, dayDiff, duration, plural, shortDate, startOfDay, toUnit, weight, whole} from '../domain/format';
+import {DAY, addDays, clean, date, dayDiff, duration, plural, shortDate, startOfDay, toUnit, weight, whole} from '../domain/format';
 import {milestones, muscles, records, strength, suspects, weekStreak, weekly, type ExerciseRecord, type MetricKey} from '../domain/analytics';
 import {groupArt, groupOf} from '../domain/library';
 import {dayLetters, plannedOn, weekOrder} from '../domain/schedule';
@@ -89,11 +89,12 @@ function best(r: ExerciseRecord, unit: 'kg' | 'lb'): {value: string; text: strin
   return {value: '—', text: 'Warm-ups only so far'};
 }
 export function Records() {
-  const [view, setView] = useState<View>('bests'), [limit, more] = useState(30), ws = data.value.workouts, list = records(ws).sort((a, b) => b.sessions - a.sessions || b.last - a.last), time = milestones(ws), unit = prefs.value.unit, year = time.filter(m => Date.parse(m.workout.start_time) > Date.now() - 30 * DAY).length;
+  const [view, setView] = useState<View>('bests'), [limit, more] = useState(30), ws = data.value.workouts, list = records(ws).sort((a, b) => b.sessions - a.sessions || b.last - a.last), time = milestones(ws), unit = prefs.value.unit, recent = time.filter(m => Date.parse(m.workout.start_time) > Date.now() - 30 * DAY).length;
   return <Pane id="records" title="Records" back={{page: 'progress', label: 'Progress'}}>
-    <Segmented label="Records" value={view} onChange={setView} options={[{id: 'bests', label: 'Personal bests'}, {id: 'timeline', label: 'Timeline'}]} /><Odd />
-    {view === 'bests' ? list.length ? <><p class="quiet-note">Estimated from your best set of 1 to 12 reps. Other exercises show their heaviest, longest or highest-rep set.</p><div class="card list columns">{list.map(r => { const b = best(r, unit); return <button key={r.id} type="button" class="exercise-row" onClick={() => go('exercise', r.id)}><Thumb exercise={r.exercise} size={48} /><span class="row-text"><strong>{clean(r.name)}</strong><small>{b.text}</small></span><span class="row-value strong">{b.value}</span></button>; })}</div></> : <Empty icon="trophy" title="No records yet" text="Finish a workout to set your first marks." />
-      : time.length ? <><p class="quiet-note">{plural(time.length, 'record')} so far{year ? `, ${compact(year)} in the last 30 days` : ''}. A first session sets the mark and isn’t counted.</p><div class="card list columns">{time.slice(0, limit).map((m, i) => <button key={i} type="button" class="exercise-row" onClick={() => go('workout', m.workout.id)}><Thumb exercise={m.exercise} size={48} /><span class="row-text"><strong>{clean(m.name)}</strong><small>{shortDate(Date.parse(m.workout.start_time))} · {resultText(m.set, unitFor(m.exercise))}</small></span><span class="row-value"><b>{weight(m.value, unit)}</b><small data-tone="good">+{Number(toUnit(m.value - m.previous, unit).toFixed(1))} {unit}</small></span></button>)}</div>{time.length > limit && <button type="button" class="btn secondary" onClick={() => more(limit + 30)}>Show more</button>}</>
-        : <Empty icon="trophy" title="No records yet" text="Beat an earlier session of the same exercise and it’s listed here." />}
+    <div class="grid two"><div class="stack form-side"><Segmented label="Records" value={view} onChange={setView} options={[{id: 'bests', label: 'Personal bests'}, {id: 'timeline', label: 'Timeline'}]} /><Odd />
+      {view === 'bests' ? list.length > 0 && <p class="hint">Estimated 1RM from your best set of 1 to 12 reps. Other exercises show their heaviest, longest or highest-rep set.</p> : time.length > 0 && <p class="hint">{plural(time.length, 'record')} so far{recent ? `, ${recent} in the last 30 days` : ''}. A first session sets the mark and isn’t counted.</p>}</div>
+      <div class="stack">{view === 'bests' ? list.length ? <div class="card list">{list.map(r => { const b = best(r, unit); return <button key={r.id} type="button" class="exercise-row" onClick={() => go('exercise', r.id)}><Thumb exercise={r.exercise} size={48} /><span class="row-text"><strong>{clean(r.name)}</strong><small>{b.text}</small></span><span class="row-value strong">{b.value}</span></button>; })}</div> : <Empty icon="trophy" title="No records yet" text="Finish a workout to set your first marks." />
+        : time.length ? <><div class="card list">{time.slice(0, limit).map((m, i) => <button key={i} type="button" class="exercise-row" onClick={() => go('workout', m.workout.id)}><Thumb exercise={m.exercise} size={48} /><span class="row-text"><strong>{clean(m.name)}</strong><small>{shortDate(Date.parse(m.workout.start_time))} · {resultText(m.set, unitFor(m.exercise))}</small></span><span class="row-value"><b>{weight(m.value, unit)}</b><small data-tone="good">+{Number(toUnit(m.value - m.previous, unit).toFixed(1))} {unit}</small></span></button>)}</div>{time.length > limit && <button type="button" class="btn secondary" onClick={() => more(limit + 30)}>Show more</button>}</>
+          : <Empty icon="trophy" title="No records yet" text="Beat an earlier session of the same exercise and it’s listed here." />}</div></div>
   </Pane>;
 }

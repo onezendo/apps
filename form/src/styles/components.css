@@ -33,8 +33,9 @@
 .large { font: var(--t-large); letter-spacing: -.5px; }
 .title-block { display: flex; flex-direction: column; gap: 4px; padding: 0 4px; }
 /* Beside a list, the detail's own title shares the first line with its buttons. */
-.split .pane:not([data-primary])[data-large] .title-block { margin-top: calc(-1 * (var(--bar-h) + 12px)); min-height: var(--bar-h); }
-.split .pane:not([data-primary])[data-large] .title-block > :is(.eyebrow, .large) { padding-right: 104px; }
+.split .pane:not([data-primary])[data-large] .pane-body > .title-block:first-child { margin-top: calc(-1 * (var(--bar-h) + 12px)); min-height: var(--bar-h); }
+.split .pane:not([data-primary])[data-large] .pane-body > .figure:first-child { margin-top: calc(-1 * var(--bar-h)); }
+.split .pane:not([data-primary])[data-large] .pane-body > .title-block:first-child > :is(.eyebrow, .large) { padding-right: 104px; }
 .facts { display: flex; flex-wrap: wrap; gap: 2px 14px; font: var(--t-caption); color: var(--muted); }
 .pane-body > .facts, .pane-body > .strokes { padding-inline: 4px; }
 .section-title { font: var(--t-card); padding: 12px 4px 0; }
@@ -94,7 +95,8 @@ section > .section-title { padding-top: 12px; margin-bottom: 8px; }
 /* ---------- Rows ---------- */
 .row, .exercise-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 9px 16px; position: relative; transition: background var(--fast); font: var(--t-text); }
 .row + .row, .exercise-row + .exercise-row, .workout-row + .workout-row { background-image: linear-gradient(var(--line), var(--line)); background-repeat: no-repeat; background-size: calc(100% - 32px) 1px; background-position: 16px 0; }
-.exercise-row + .exercise-row { background-size: calc(100% - 100px) 1px; background-position: 84px 0; }
+.exercise-row { --inset: 84px; } .exercise-row:has(> .thumb[style*="48px"]) { --inset: 76px; }
+.exercise-row + .exercise-row { background-size: calc(100% - var(--inset) - 16px) 1px; background-position: var(--inset) 0; }
 .exercise-row { padding: 8px 16px; }
 .row-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
 .row-text > span, .row-text > strong { font: var(--t-label); overflow-wrap: anywhere; }
