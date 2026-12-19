@@ -9,7 +9,7 @@ import sharp from 'sharp';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..'), out = join(root, '.atlas');
 const rows = JSON.parse(readFileSync(join(root, 'src/data/catalog/index.json'), 'utf8')), map = JSON.parse(readFileSync(join(root, 'src/domain/exercise-map.json'), 'utf8'));
 rmSync(out, {recursive: true, force: true}); mkdirSync(join(out, 'atlas'), {recursive: true});
-for (const f of ['icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'manifest.webmanifest']) cpSync(join(root, 'public', f), join(out, f));
+cpSync(join(root, 'public/icon.svg'), join(out, 'icon.svg'));
 cpSync(join(root, 'public/muscles'), join(out, 'muscles'), {recursive: true});
 
 // Exercises from the log first, so the pictures people meet first share the first sheets.
@@ -24,6 +24,6 @@ async function pack(kind, keys, size, cols, quality) {
     let diff = 0; for (let i = 0; i < src.length; i += 7) diff += Math.abs(src[i] - cell[i]); if (diff / (src.length / 7) > 6) throw Error(`${kind}-${n}: cell ${list[probe]} doesn't match its source`); } }));
   return sheets;
 }
-const a = await pack('full', full, 480, 4, 78), b = await pack('thumb', thumb, 144, 12, 82);
-writeFileSync(join(out, 'atlas/index.json'), JSON.stringify({cols: 4, rows: 4, full, thumb, thumbGrid: {cols: 12, rows: 12}}));
+const side = 5, a = await pack('full', full, 480, side, 78), b = await pack('thumb', thumb, 144, 12, 82);
+writeFileSync(join(out, 'atlas/index.json'), JSON.stringify({cols: side, rows: side, full, thumb, thumbGrid: {cols: 12, rows: 12}}));
 console.log(`${full.length} pictures in ${a} sheets, ${thumb.length} thumbnails in ${b} sheets`);

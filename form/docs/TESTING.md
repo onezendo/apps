@@ -8,7 +8,7 @@ Last full run: GitHub Actions, workflow "FORM Definitive Edition", on this branc
 |---|---|---|
 | Unit, 49 tests | Workout engine, storage, schedule, records, imports, layout rules | Pass |
 | Browser, Chromium | 53 journeys and checks against the production build | Pass |
-| Browser, WebKit | The same, without the four that need a service worker | Pass |
+| Browser, WebKit | The same, without the three that need a service worker | Pass |
 | Pictures | 1,229 pictures decoded and traced to their source ([ASSETS](ASSETS.md)) | Pass |
 | Existing app | Its own "FORM quality" workflow, on this branch | Pass, unchanged |
 
@@ -50,7 +50,7 @@ Processor slowed four times. First paint 0.6 s. Changing screens 40 to 400 ms wi
 | Safe areas the system reports in full screen | Never measured, so never assumed. They are added to the calibrated margins. |
 | Half-open postures | Needs a browser that reports two segments |
 | Rest alert with the silent switch and with music playing | Sound rules differ by device. iPhones don't let web apps vibrate. |
-| Keeping the screen on | Supported by Safari, refused in low power mode |
+| Keeping the screen on | Supported by Safari, but the system may refuse it, for example on low battery |
 | Install to the Home Screen, then update and go offline | Playwright's WebKit has no service worker |
 | VoiceOver, and the largest text sizes | axe finds missing names, not awkward ones |
 | Scrolling and glass with the real processor | |
