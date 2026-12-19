@@ -1,5 +1,5 @@
 import {CAMERA_RADIUS, references, type ProfileId} from '../../src/platform/hardware';
-import {at, complete, expect, others, screens, startToday, test} from './helpers';
+import {at, complete, expect, go, others, screens, startToday, test} from './helpers';
 import type {Page} from '@playwright/test';
 
 const ROUTES = ['today', 'workouts', 'exercises', 'history', 'progress', 'records', 'profile', 'data', 'theme', 'exercise-D57C2EC7', 'edit-new'];
@@ -20,6 +20,18 @@ const visible = (page: Page) => page.evaluate(() => {
 });
 type Box = Awaited<ReturnType<typeof visible>>[number];
 const overCamera = (boxes: Box[], id: ProfileId) => { const c = references[id].camera; if (!c) return []; return boxes.filter(q => { const dx = Math.max(q.x - c[0], 0, c[0] - q.r), dy = Math.max(q.y - c[1], 0, c[1] - q.b); return Math.hypot(dx, dy) < CAMERA_RADIUS; }).map(q => q.what); };
+/** Fixed controls must fit inside the display's round corners. Scrolling content may pass under them, as everywhere. */
+const inCorners = (page: Page, id: ProfileId, w: number, h: number) => page.evaluate(([c, w, h]) => {
+  const out: string[] = [];
+  for (const e of document.querySelectorAll<HTMLElement>('.live, .dock, .bar button, .bar h1, .stage-head button, .stage-foot button, .stage-foot .stepper, .toast, dialog[open] .sheet-body')) {
+    const q = e.getBoundingClientRect(); if (!q.width) continue; const own = Math.min(parseFloat(getComputedStyle(e).getPropertyValue('--r')) || parseFloat(getComputedStyle(e).borderTopLeftRadius) || 0, q.width / 2, q.height / 2);
+    ([[q.left + own, q.top + own, c[0], 0, 0], [q.right - own, q.top + own, c[1], w, 0], [q.right - own, q.bottom - own, c[2], w, h], [q.left + own, q.bottom - own, c[3], 0, h]] as const).forEach(([x, y, r, cx, cy], i) => {
+      const ox = cx ? cx - r : r, oy = cy ? cy - r : r, dx = cx ? x - ox : ox - x, dy = cy ? y - oy : oy - y;
+      if (dx > 0 && dy > 0 && Math.hypot(dx, dy) + own > r + .6) out.push(`corner ${i + 1} cuts ${e.className || e.tagName} by ${(Math.hypot(dx, dy) + own - r).toFixed(1)}`);
+    });
+  }
+  return out;
+}, [references[id].corners as readonly number[], w, h] as const);
 const sideways = (page: Page) => page.evaluate(() => [...document.querySelectorAll('.pane-scroll, .stage, .stage-body, .stage-what, .stage-do, .sheet-scroll, html')].filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.className + ' ' + (e.scrollWidth - e.clientWidth)));
 const cut = (page: Page) => page.evaluate(() => [...document.querySelectorAll('.dock a span, .segmented button, .btn, .chip, .stat strong, .readout strong, .stepper-value input, .tag')].filter(e => e.getClientRects().length && e.scrollWidth > e.clientWidth + 1).map(e => `${e.className || e.tagName} "${e.textContent}"`));
 
@@ -28,7 +40,7 @@ for (const s of screens) test(`${s.name} is placed as calibrated and clear of ha
   const root = page.locator('html'); await expect(root).toHaveAttribute('data-profile', s.id); await expect(root).toHaveAttribute('data-env', s.env);
   const problems: string[] = [], look = async (where: string) => {
     const boxes = await visible(page);
-    if (s.env === 'Native') problems.push(...overCamera(boxes, s.id as ProfileId).map(x => `${where}: under the camera: ${x}`));
+    if (s.env === 'Native') problems.push(...overCamera(boxes, s.id as ProfileId).map(x => `${where}: under the camera: ${x}`), ...(await inCorners(page, s.id as ProfileId, s.width, s.height)).map(x => `${where}: ${x}`));
     problems.push(...(await sideways(page)).map(x => `${where}: scrolls sideways: ${x}`), ...(await cut(page)).map(x => `${where}: text is cut: ${x}`), ...boxes.filter(q => q.r > s.width + 1 || q.x < -1).map(q => `${where}: outside the screen: ${q.what}`));
     return boxes;
   };
@@ -42,7 +54,8 @@ for (const s of screens) test(`${s.name} is placed as calibrated and clear of ha
   await expect(page.locator('.stage-go .btn.primary')).toBeInViewport({ratio: 1}); await expect(page.locator('.sets [data-on]')).toBeInViewport({ratio: .9});
   await page.locator('.now .round').click(); await look('exercise menu'); await page.keyboard.press('Escape'); await expect(page.locator('dialog')).toHaveCount(0);
   await page.getByRole('button', {name: 'Workout options'}).click(); await look('workout menu'); await page.keyboard.press('Escape'); await expect(page.locator('dialog')).toHaveCount(0);
-  await page.getByRole('button', {name: 'Finish', exact: true}).click(); await look('finish sheet');
+  await page.getByRole('button', {name: 'Finish', exact: true}).click(); await look('finish sheet'); await page.keyboard.press('Escape'); await expect(page.locator('dialog')).toHaveCount(0);
+  await page.getByRole('button', {name: 'Leave this open and go back'}).click(); await go(page, 'Progress'); await expect(page.locator('.live')).toBeVisible(); await look('workout running elsewhere');
   expect(problems).toEqual([]);
 });
 

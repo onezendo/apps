@@ -3,7 +3,7 @@
 @keyframes stage { from { opacity: 0; translate: 0 32px; } }
 .stage-head { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 var(--cam-head-trail) 0 var(--cam-head-lead); }
 .stage-title { flex: 1; min-width: 0; } .stage-title h1 { font: var(--t-card); letter-spacing: -.2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.stage-title p { display: flex; gap: 10px; font: var(--t-caption); color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; } .stage-title p > :first-child { color: var(--ink); }
+.stage-title p { display: flex; flex-wrap: wrap; gap: 4px 10px; height: 20px; font: var(--t-caption); color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; } /* what doesn't fit is left out, never cut */ .stage-title p > :first-child { color: var(--ink); }
 .stage-progress { padding: 0 max(4px, var(--cam-head-trail)) 0 max(4px, var(--cam-head-lead)); } .stage-progress .stroke-group { min-width: 24px; padding-block: 8px; height: calc(100% + 16px); margin-block: -8px; border-radius: 8px; } .stage-progress .strokes { align-items: center; } .stage-progress .stroke-group { align-items: end; }
 .stage-progress .stroke-group[aria-current] { background: linear-gradient(var(--ink), var(--ink)) bottom / 100% 1.5px no-repeat; }
 .stage-body { min-height: 0; overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: none; display: flex; flex-direction: column; gap: 14px; margin-inline: calc(-1 * var(--margin)); padding: 4px var(--margin) 10px; -webkit-mask: linear-gradient(transparent, #000 10px calc(100% - 12px), transparent); mask: linear-gradient(transparent, #000 10px calc(100% - 12px), transparent); } .stage-body::-webkit-scrollbar { display: none; }
@@ -33,7 +33,7 @@ details.note summary { list-style: none; display: -webkit-box; -webkit-line-clam
 .stepper-value small { position: absolute; inset: auto 0 12px; text-align: center; line-height: 16px; pointer-events: none; }
 @container stepper (width < 168px) { .stepper-value input { font-size: 22px; } }
 .stage-go { display: flex; gap: 8px; padding-right: var(--cam-foot-trail); } .stage-go .btn { flex: 1; padding-inline: 12px; } .stage-go .btn.primary { --fill: var(--live-fill, var(--primary)); --edge: var(--live-fill, var(--primary)); color: var(--live-text, var(--on-primary)); flex: 2; }
-:root[data-theme=obsidian] .stage { --live-fill: var(--live); --live-text: #000; }
+:root[data-scheme=obsidian] .stage { --live-fill: var(--live); --live-text: #000; }
 .timing { font-variant-numeric: tabular-nums; }
 .rest { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 10px 0 0 4px; animation: rise var(--base) var(--enter); }
 .rest-line { position: absolute; inset: 0 0 auto; height: 3px; border-radius: 2px; background: linear-gradient(var(--live), var(--live)) 0 0 / calc(var(--left) * 100%) 100% no-repeat, var(--line); }

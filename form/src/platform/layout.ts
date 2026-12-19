@@ -28,6 +28,8 @@ export interface Frame extends Detected, Placement {
   foldAt: {axis: 'x' | 'y'; at: number} | null;
   /** Insets for full-screen surfaces, where no navigation keeps content away from the camera. */
   camera: {headLead: number; headTrail: number; footTrail: number};
+  /** Extra room a bar at the bottom needs on its leading side so the display's round corner doesn't cut it. */
+  footLead: number;
   /** First-line position for full-screen surfaces. */
   stageTop: number;
 }
@@ -40,6 +42,12 @@ export function posture(segments: Segment[], folded: boolean): {posture: Posture
     if (b.y >= a.y + a.height) return {posture: 'laptop', gap: b.y - a.y - a.height};
   }
   return {posture: 'flat', gap: 0};
+}
+
+/** How far a box with its own corner radius must move in to fit a display corner, `gap` above the edge. */
+export function cornerInset(display: number, own: number, gap: number): number {
+  const reach = display - own, down = display - gap - own;
+  return down <= 0 || reach <= 0 ? 0 : Math.max(0, Math.ceil(display - own - Math.sqrt(Math.max(0, reach * reach - down * down))));
 }
 
 export function resolve(width: number, height: number, angle: number | null, segments: Segment[] = [], folded = false): Frame {
@@ -56,15 +64,20 @@ export function resolve(width: number, height: number, angle: number | null, seg
     gutter,
     foldAt: ref?.fold ? {axis: ref.fold.axis, at: ref.fold.at - (native ? 0 : ref.offset[ref.fold.axis === 'x' ? 0 : 1])} : null,
     camera: {headTrail: native && hit.id === 'FP' ? strip : 0, headLead: native && hit.id === 'FL1' ? strip : 0, footTrail: native && hit.id === 'FL2' ? strip : 0},
+    footLead: native ? Math.max(0, cornerInset(ref!.corners[3], 20, p.margin) + 4 - p.margin) : 0,
     // FL1: the first line shares the camera's centre line (y 48), as approved for FL1 Safari.
     stageTop: hit.id === 'FL1' ? 26 : p.top};
 }
+
+/** Set by the Duo viewer, which shows this app inside a drawing of the device. Real devices report their own angle. */
+let shownAngle: number | null = null;
+export function showAngle(angle: number): void { shownAngle = angle; dispatchEvent(new Event('resize')); }
 
 function read(): Frame {
   const w = window as any;
   const raw = w.viewport?.segments ?? w.visualViewport?.segments ?? [];
   const segments = Array.from(raw as ArrayLike<DOMRect>, s => ({x: s.x, y: s.y, width: s.width, height: s.height}));
-  const angle: number | null = screen.orientation?.angle ?? w.orientation ?? null; // older browsers report −90 for 270
+  const angle: number | null = shownAngle ?? screen.orientation?.angle ?? w.orientation ?? null; // older browsers report −90 for 270
   return resolve(innerWidth, innerHeight, angle === null ? null : (angle + 360) % 360, segments, (navigator as any).devicePosture?.type === 'folded');
 }
 
@@ -78,7 +91,7 @@ export function watchFrame(root: HTMLElement): void {
     if (JSON.stringify(f) !== JSON.stringify(frame.value)) frame.value = f;
     Object.assign(root.dataset, {profile: f.id, env: f.env, rail: String(f.rail), columns: String(f.columns), wide: String(f.wide), landscape: String(f.landscape), short: String(f.short), posture: f.posture});
     for (const [k, v] of Object.entries({width: f.width, height: f.height, margin: f.margin, top: f.top, gutter: f.gutter, 'stage-top': f.stageTop,
-      'cam-head-lead': f.camera.headLead, 'cam-head-trail': f.camera.headTrail, 'cam-foot-trail': f.camera.footTrail})) s.setProperty('--' + k, v + 'px');
+      'cam-head-lead': f.camera.headLead, 'cam-head-trail': f.camera.headTrail, 'cam-foot-trail': f.camera.footTrail, 'foot-lead': f.footLead})) s.setProperty('--' + k, v + 'px');
   };
   apply();
   addEventListener('resize', apply);

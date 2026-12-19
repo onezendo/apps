@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FORM on Duo</title>
+<meta name="claude:search" content="The FORM training app running inside a to-scale drawing of the Duo, for checking its layouts. Pick one of five orientations (FP, FL1, FL2, UP, UL) and full screen or Safari; the same running app turns with the device, so a workout in progress stays open. Camera, round corners and fold are drawn where FORM Lab measured them. Also known as: device frame viewer, responsive preview, workout tracker.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{color-scheme:light;--bg:#dfe1e6;--ink:#18181b;--muted:#55555f;--card:#fff;--edge:#b9bbc0;--off:#eef0f4}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/22px -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:2px solid #007aff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{flex:none;display:flex;flex-wrap:wrap;gap:8px;padding:12px;justify-content:center}
+.set{display:flex;background:rgba(255,255,255,.55);border-radius:14px;padding:3px}
+.set button{min-height:44px;padding:0 13px;border-radius:11px;font-weight:500;color:var(--muted);white-space:nowrap}
+.set button[aria-checked=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(24,24,27,.14)}
+</style>
+<header>
+  <div class="set" id="turn" role="radiogroup" aria-label="Orientation"></div>
+  <div class="set" id="env" role="radiogroup" aria-label="Window"><button type="button" role="radio" id="Native">Full screen</button><button type="button" role="radio" id="Safari">Safari</button></div>
+</header>
+<style>
+main{flex:1;min-height:0;position:relative}
+#device{position:absolute;left:50%;top:50%;transform-origin:0 0;background:var(--off);box-shadow:0 0 0 12px #24252a,0 0 0 13px #4a4b52,0 30px 60px rgba(24,24,27,.28)}
+#clip{position:absolute;inset:0;overflow:hidden;border-radius:inherit}
+iframe{position:absolute;border:0;background:#f5f5f7}
+#bars{position:absolute;display:grid;place-items:center;color:#6b6c75;font-size:15px;text-align:center;line-height:20px;padding:6px}
+#cam{position:absolute;width:37px;height:37px;border-radius:50%;background:#050506;pointer-events:none}
+#fold{position:absolute;pointer-events:none;opacity:0;transition:opacity .2s}
+#fold.on{opacity:1}
+footer{flex:none;padding:4px 16px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;gap:4px 14px;flex-wrap:wrap;font-size:14px;line-height:20px;color:var(--muted);text-align:center}
+footer button{min-height:44px;padding:0 8px;color:#0058b0;font-weight:500}
+</style>
+<main id="room"><div id="device"><div id="clip"><div id="bars">Safari’s<br>controls</div><iframe id="app" title="FORM" allow="clipboard-write"></iframe><div id="cam"></div><div id="fold"></div></div></div></main>
+<footer><span id="what"></span><button type="button" id="again">Start over</button></footer>
+<script>
+{
+// Every number here is FORM Lab's: display sizes, Safari areas, camera centres and radius, corner radii, fold lines. The dark ring is only a frame.
+const D={FP:{n:'Folded, upright',s:[466,678],v:[0,0,382,678],c:[418,48],r:'8px 59px 59px 8px',a:0},FL1:{n:'Folded, turned left',s:[678,466],v:[84,0,594,466],c:[48,48],r:'59px 59px 8px 8px',a:90},FL2:{n:'Folded, turned right',s:[678,466],v:[0,0,594,466],c:[630,418],r:'8px 8px 59px 59px',a:270},UP:{n:'Unfolded, upright',s:[669,951],v:[0,82,669,869],r:'28px',f:['x',334.5],a:0},UL:{n:'Unfolded, on its side',s:[951,669],v:[0,0,867,669],r:'28px',f:['y',334.5],a:90}};
+const $=id=>document.getElementById(id),keep={get(){try{return JSON.parse(localStorage.getItem('duo-viewer')||'{}')}catch{return{}}},set(v){try{localStorage.setItem('duo-viewer',JSON.stringify(v))}catch{}}};
+let {id='FP',env='Native'}=keep.get();if(!D[id])id='FP';let ready=false,seen=0;
+for(const k of Object.keys(D)){const b=document.createElement('button');b.type='button';b.id=k;b.textContent=k;b.setAttribute('role','radio');b.setAttribute('aria-label',k+', '+D[k].n.toLowerCase());$('turn').append(b)}
+function fit(){const d=D[id],[w,h]=d.s,r=$('room').getBoundingClientRect(),k=Math.min(1,(r.width-44)/w,(r.height-40)/h);$('device').style.transform=`scale(${k}) translate(${-w/2}px,${-h/2}px)`}
+function show(){
+  const d=D[id],[w,h]=d.s,n=env==='Native',[x,y,vw,vh]=n?[0,0,w,h]:d.v,f=$('app'),e=$('device');
+  Object.assign(e.style,{width:w+'px',height:h+'px',borderRadius:d.r});Object.assign(f.style,{left:x+'px',top:y+'px',width:vw+'px',height:vh+'px'});
+  if(!ready){ready=true;f.src='app.html?angle='+d.a}else f.contentWindow?.postMessage({formAngle:d.a},'*');
+  const b=$('bars').style;b.display=n?'none':'grid';Object.assign(b,vw<w?{left:x?'0':vw+'px',top:'0',width:w-vw+'px',height:h+'px'}:{left:'0',top:'0',width:w+'px',height:h-vh+'px'});
+  $('bars').innerHTML=vw<w?'Safari’s<br>controls':'Safari’s controls';
+  $('cam').style.display=d.c?'block':'none';if(d.c)Object.assign($('cam').style,{left:d.c[0]-18.5+'px',top:d.c[1]-18.5+'px'});
+  const l=$('fold'),s=l.style;clearTimeout(seen);l.className='';if(d.f){Object.assign(s,d.f[0]==='x'?{left:d.f[1]-.5+'px',top:'0',width:'1px',height:h+'px'}:{top:d.f[1]-.5+'px',left:'0',height:'1px',width:w+'px'},{background:'#ff2d55'});l.className='on';seen=setTimeout(()=>{l.className=''},2200)}
+  $('what').textContent=`${d.n}, ${vw} × ${vh}. `+(d.c?'Camera and corners as measured.':'Fold shown for a moment. No camera position has been measured here.');
+  for(const b of document.querySelectorAll('[role=radio]'))b.setAttribute('aria-checked',b.id===id||b.id===env);
+  keep.set({id,env});fit()
+}
+document.querySelectorAll('[role=radio]').forEach(b=>b.addEventListener('click',()=>{if(D[b.id])id=b.id;else env=b.id;show()}));
+document.querySelectorAll('[role=radiogroup]').forEach(g=>g.addEventListener('keydown',e=>{const i={ArrowRight:1,ArrowLeft:-1}[e.key],a=[...g.children];if(!i)return;e.preventDefault();const b=a[(a.indexOf(document.activeElement)+i+a.length)%a.length];b.focus();b.click()}));
+$('app').addEventListener('load',()=>$('app').contentWindow?.postMessage({formAngle:D[id].a},'*'));
+$('again').addEventListener('click',()=>{const b=$('again');if(b.dataset.sure){try{for(const k of Object.keys(localStorage))if(k.startsWith('form.'))localStorage.removeItem(k);sessionStorage.clear()}catch{}b.textContent='Start over';delete b.dataset.sure;$('app').src='app.html?angle='+D[id].a+'&t='+Date.now()}else{b.dataset.sure=1;b.textContent='Clear what was recorded here?';setTimeout(()=>{b.textContent='Start over';delete b.dataset.sure},4000)}});
+addEventListener('resize',fit);show()
+}
+</script>
+</body>
+</html>

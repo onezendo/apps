@@ -3,7 +3,7 @@
 @container pane (width >= 560px) {
   .grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px var(--gutter); align-items: start; }
   .card.columns { display: grid; grid-template-columns: 1fr 1fr; } .card.columns .exercise-row:nth-child(2) { background-image: none; }
-  .pane-body > :is(.callout, .segmented, .quiet-note) { max-width: calc(50% - var(--gutter) / 2); }
+  .view > .pane > .pane-scroll > .pane-body > :is(.callout, .segmented, .quiet-note) { max-width: calc(50% - var(--gutter) / 2); }
   .form-side { position: sticky; top: 0; } .form-side + .stack > .section-title { padding-top: 0; }
 }
 .pane-body > .segmented { width: 100%; }

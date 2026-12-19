@@ -22,7 +22,7 @@ test('an installed Build 239 moves to this edition with its log, and can go back
   // The new edition is published at the same address. The old app notices by itself.
   site.publish(resolve('dist'));
   await expect(page.locator('.pane, .stage').first()).toBeVisible({timeout: 20000});
-  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  await expect(page.locator('html')).toHaveAttribute('data-scheme', 'dark');
   await expect(page.getByText(/In progress/)).toBeVisible(); expect(await log()).toEqual(before);
   await page.getByRole('button', {name: 'Resume workout'}).click(); await page.locator('.stage-go .btn.primary').click(); await expect(page.locator('.stage-title')).toContainText('1 of 20 sets');
   await page.getByRole('button', {name: 'Finish', exact: true}).click(); await page.getByRole('button', {name: 'Finish workout'}).click(); await expect(page.getByText('Workout saved')).toBeVisible();

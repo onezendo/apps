@@ -90,11 +90,11 @@ test('settings apply everywhere and persist', async ({app}) => {
   const {page, open} = await app(); await open('profile');
   await page.getByRole('button', {name: /Add your name/}).click(); await page.getByLabel('What should FORM call you?').fill('Sam'); await page.getByRole('button', {name: 'Save name'}).click();
   await page.getByRole('button', {name: /Units/}).click(); await page.getByRole('radio', {name: /Pounds/}).click(); await page.getByRole('button', {name: 'Back to Profile'}).click();
-  await page.getByRole('button', {name: /Appearance/}).click(); await page.getByRole('radio', {name: /Obsidian/}).click(); await expect(page.locator('html')).toHaveAttribute('data-theme', 'obsidian'); await page.getByRole('button', {name: 'Back to Profile'}).click();
+  await page.getByRole('button', {name: /Appearance/}).click(); await page.getByRole('radio', {name: /Obsidian/}).click(); await expect(page.locator('html')).toHaveAttribute('data-scheme', 'obsidian'); await page.getByRole('button', {name: 'Back to Profile'}).click();
   await page.getByRole('button', {name: /Rest and screen/}).click(); await page.getByRole('switch', {name: /Start rest by itself/}).click(); await page.getByRole('radio', {name: '2:00'}).click();
   await page.reload();
   expect(await stored(page, KEY.prefs)).toMatchObject({name: 'Sam', unit: 'lb', restSeconds: 120, autoRest: false});
-  await expect(page.locator('html')).toHaveAttribute('data-theme', 'obsidian');
+  await expect(page.locator('html')).toHaveAttribute('data-scheme', 'obsidian');
   await go(page, 'Today'); await page.getByRole('button', {name: 'Start workout'}).first().click();
   await expect(page.getByRole('textbox', {name: 'Weight'})).toHaveValue('44.1');
   await page.getByRole('button', {name: 'More, weight'}).click(); await expect(page.getByRole('textbox', {name: 'Weight'})).toHaveValue('45');

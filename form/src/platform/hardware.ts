@@ -10,6 +10,8 @@ export interface Reference {
   offset: readonly [number, number];
   /** Camera centre in full-display points; null = not measured. */
   camera: readonly [number, number] | null;
+  /** Corner radii of the display as drawn in the canonical hardware asset: top left, top right, bottom right, bottom left. */
+  corners: readonly [number, number, number, number];
   /** Fold line drawn in the canonical hardware asset; null when folded. */
   fold: {axis: 'x' | 'y'; at: number} | null;
 }
@@ -18,11 +20,11 @@ export const CAMERA_RADIUS = 18.5;
 /** Width of the display edge the Lab records as excluded beside the camera. */
 export const CAMERA_STRIP = 84;
 export const references: Record<ProfileId, Reference> = {
-  FP: {full: [466, 678], safari: [382, 678], offset: [0, 0], camera: [418, 48], fold: null},
-  FL1: {full: [678, 466], safari: [594, 466], offset: [84, 0], camera: [48, 48], fold: null},
-  FL2: {full: [678, 466], safari: [594, 466], offset: [0, 0], camera: [630, 418], fold: null},
-  UP: {full: [669, 951], safari: [669, 869], offset: [0, 82], camera: null, fold: {axis: 'x', at: 334.5}},
-  UL: {full: [951, 669], safari: [867, 669], offset: [0, 0], camera: null, fold: {axis: 'y', at: 334.5}}
+  FP: {full: [466, 678], safari: [382, 678], offset: [0, 0], camera: [418, 48], corners: [8, 59, 59, 8], fold: null},
+  FL1: {full: [678, 466], safari: [594, 466], offset: [84, 0], camera: [48, 48], corners: [59, 59, 8, 8], fold: null},
+  FL2: {full: [678, 466], safari: [594, 466], offset: [0, 0], camera: [630, 418], corners: [8, 8, 59, 59], fold: null},
+  UP: {full: [669, 951], safari: [669, 869], offset: [0, 82], camera: null, corners: [28, 28, 28, 28], fold: {axis: 'x', at: 334.5}},
+  UL: {full: [951, 669], safari: [867, 669], offset: [0, 0], camera: null, corners: [28, 28, 28, 28], fold: {axis: 'y', at: 334.5}}
 };
 
 export interface Detected { id: ProfileId | 'Unknown'; env: Env | 'Unknown' }

@@ -14,7 +14,7 @@ import {milestones, records, strokes, suspects, weekStreak, weekly} from '../../
 import {hevyDate, merge, parseCsv, readHevyCsv, readHevyJson} from '../../src/data/hevy';
 import {clock, countdown, relativeDay} from '../../src/domain/format';
 import {references, detect} from '../../src/platform/hardware';
-import {placements, posture, resolve} from '../../src/platform/layout';
+import {cornerInset, placements, posture, resolve} from '../../src/platform/layout';
 
 const data = () => copy(seed) as unknown as Dataset;
 const seeded = async () => data();
@@ -280,6 +280,14 @@ describe('Duo layout', () => {
     expect(resolve(678, 466, 270).camera).toEqual({headLead: 0, headTrail: 0, footTrail: 76});
     for (const [w, h] of [[669, 951], [951, 669], [382, 678], [393, 852]]) expect(resolve(w, h, 0).camera).toEqual({headLead: 0, headTrail: 0, footTrail: 0});
     expect([references.UP.camera, references.UL.camera]).toEqual([null, null]);
+  });
+  it('reads display corners from the canonical drawings and keeps bottom bars inside them', () => {
+    const folded = /M0 458V59A59 59 0 0 1 59 0H619A59 59 0 0 1 678 59V458A8 8 0 0 1 670 466H8A8 8 0 0 1 0 458Z/;
+    for (const id of ['FP', 'FL1', 'FL2'] as const) expect(readFileSync(`../design/duo/${id}.svg`, 'utf8')).toMatch(folded);
+    for (const id of ['UP', 'UL'] as const) expect(readFileSync(`../design/duo/${id}.svg`, 'utf8')).toContain('rx="28"');
+    expect([references.FP.corners, references.FL1.corners, references.FL2.corners]).toEqual([[8, 59, 59, 8], [59, 59, 8, 8], [8, 8, 59, 59]]);
+    expect(cornerInset(59, 20, 8)).toBe(16);
+    expect([[466, 678, 0], [678, 466, 90], [678, 466, 270], [594, 466, 270]].map(([w, h, a]) => resolve(w, h, a).footLead)).toEqual([0, 0, 12, 0]);
   });
   it('reacts to a half-open hinge only when the browser reports segments', () => {
     expect(posture([], true)).toEqual({posture: 'flat', gap: 0});

@@ -16,7 +16,7 @@
 
   --safe-t: env(safe-area-inset-top, 0px); --safe-r: env(safe-area-inset-right, 0px); --safe-b: env(safe-area-inset-bottom, 0px); --safe-l: env(safe-area-inset-left, 0px);
 }
-:root[data-theme=dark], :root[data-theme=obsidian] {
+:root[data-scheme=dark], :root[data-scheme=obsidian] {
   --canvas: #000; --surface: #1c1c1e; --raised: #2c2c2e; --ink: #fff; --muted: #98989d; --faint: #77777d; --line: #38383a; --outline: #363638; --selected: #38383a; --well: #2c2c2e;
   --primary: #0a84ff; --on-primary: #000; --focus: #0a84ff; --live: #0a84ff; --on-live: #000; --live-ink: #4da3ff;
   --good: #30d158; --bad: #ff6961; --bad-tint: rgba(255, 105, 97, .12); --warn: #ffb340; --warn-tint: rgba(255, 179, 64, .12); --gold: #ffd60a;
@@ -25,10 +25,10 @@
   color-scheme: dark;
 }
 /* Obsidian: black and white. Colour appears once, in the running workout. */
-:root[data-theme=obsidian] {
+:root[data-scheme=obsidian] {
   --ink: #f5f5f7; --selected: #2c2c2e; --well: #2c2c2e; --primary: #f5f5f7; --on-primary: #000; --focus: #f5f5f7; --live: #a3e635; --on-live: #000; --live-ink: #a3e635; --gold: #f5f5f7; --warn: #ffd60a;
   --m-volume: #f5f5f7; --m-strength: #f5f5f7; --m-consistency: #f5f5f7; --m-muscles: #f5f5f7; --m-records: #f5f5f7; --m-time: #f5f5f7;
 }
 @media (prefers-reduced-motion: reduce) { :root { --fast: 0ms; --base: 0ms; --slow: 0ms; --leave: 0ms; } }
-@media (prefers-contrast: more) { :root { --muted: #45454d; --line: #9a9aa2; --outline: #8a8a92; } :root[data-theme=dark], :root[data-theme=obsidian] { --muted: #d0d0d5; --line: #77777d; --outline: #8a8a92; } }
+@media (prefers-contrast: more) { :root { --muted: #45454d; --line: #9a9aa2; --outline: #8a8a92; } :root[data-scheme=dark], :root[data-scheme=obsidian] { --muted: #d0d0d5; --line: #77777d; --outline: #8a8a92; } }
 @media (prefers-reduced-transparency: reduce) { :root { --glass: var(--surface); --headline: var(--canvas); } }

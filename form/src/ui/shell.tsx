@@ -91,10 +91,10 @@ export function Dock() {
   </nav>;
 }
 
-/** Shown on every other screen while a workout runs, so it is never more than one tap away. */
+/** Shown while a workout runs, so it is never more than one tap away. Today opens with the workout itself. */
 export function LiveBar() {
   const s = session.value, now = useClock(!!s);
-  if (!s || route.value.page === 'session') return null;
+  if (!s || route.value.page === 'session' || route.value.page === 'today') return null;
   const c = counts(s), rest = restLeft(s, now), paused = s.pausedAt !== null, state = paused ? 'Paused' : rest > 0 ? `Rest ${countdown(rest)}` : clock(elapsed(s, now));
   return <a class="live" href="#session" onClick={e => { e.preventDefault(); go('session'); }} aria-label={`Return to ${clean(s.title)}, ${c.done} of ${c.total} sets done`}>
     <span class="live-text"><strong>{clean(s.title)}</strong><small data-tone={rest > 0 && !paused ? 'live' : undefined}>{state} · {c.done} of {c.total} sets</small></span>

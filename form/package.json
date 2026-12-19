@@ -8,7 +8,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "build:preview": "node scripts/pack-atlas.mjs && vite build --mode preview",
+    "build:preview": "node scripts/build-preview.mjs",
     "preview": "vite preview",
     "test": "vitest run",
     "test:e2e": "playwright test",

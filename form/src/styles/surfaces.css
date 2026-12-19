@@ -42,7 +42,7 @@
 .round.primary:active { background: var(--primary); }
 @media (hover: hover) {
   .btn:hover:not(:disabled) { filter: brightness(.97); }
-  :root:not([data-theme=light]) .btn:hover:not(:disabled) { filter: brightness(1.08); }
+  :root:not([data-scheme=light]) .btn:hover:not(:disabled) { filter: brightness(1.08); }
   .round:not(.primary):hover:not(:disabled) { background: var(--selected); }
 }
 
