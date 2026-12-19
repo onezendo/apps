@@ -1,0 +1,52 @@
+name: FORM Definitive Edition
+# Checks the new app in form/. The existing app keeps its own workflow and is not touched by this one.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'form/**'
+      - '.github/workflows/form-definitive.yml'
+permissions:
+  contents: read
+concurrency:
+  group: form-definitive-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: form
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: form/package-lock.json
+      - run: npm ci
+      - name: Types
+        run: npx tsc --noEmit
+      - name: Engine, data and layout rules
+        run: npm test
+      - name: Every exercise picture
+        run: npm run verify:assets
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Journeys, ten Duo layouts, offline and accessibility
+        run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: form-definitive-reports
+          path: |
+            form/reports
+            form/test-results
+            form/docs/ASSETS.md
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        if: ${{ success() }}
+        with:
+          name: form-definitive-build
+          path: form/dist

@@ -1,0 +1,72 @@
+/* Placement comes from platform/layout.ts as attributes and lengths on :root. Nothing here guesses at hardware. */
+:root { --rail-space: 0px; --dock-bottom: calc(var(--safe-b) + 12px); --under: calc(var(--dock-bottom) + 58px); --live-space: 0px; --bar-h: 44px; --pad-t: calc(var(--safe-t) + var(--top)); --pad-l: calc(var(--safe-l) + var(--margin)); --pad-r: calc(var(--safe-r) + var(--margin) + var(--rail-space)); }
+:root[data-rail=true] { --rail-space: 66px; --under: max(var(--margin), var(--safe-b)); }
+:root[data-rail=false]:is([data-profile=UP], [data-profile=FP]) { --dock-bottom: max(8px, var(--safe-b)); }
+:root[data-profile=FP][data-env=Safari] { --bar-h: 36px; }
+:root:has(.live) { --live-space: 64px; }
+
+.view { position: absolute; inset: 0; }
+.pane { position: absolute; inset: 0; min-width: 0; }
+.pane-scroll { position: absolute; inset: 0; overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  padding: calc(var(--pad-t) + var(--bar-h) + 12px) var(--pad-r) calc(var(--under) + var(--live-space) + 24px) var(--pad-l); scroll-padding: calc(var(--pad-t) + var(--bar-h) + 12px) 0 calc(var(--under) + var(--live-space) + 24px); }
+.pane-scroll::-webkit-scrollbar { display: none; }
+.pane-body { container: pane / inline-size; display: flex; flex-direction: column; gap: 12px; min-height: 100%; }
+
+.bar { position: absolute; z-index: 2; inset: 0 0 auto; display: flex; align-items: center; gap: 10px; height: calc(var(--pad-t) + var(--bar-h)); padding: var(--pad-t) var(--pad-r) 0 var(--pad-l); pointer-events: none; }
+.bar > * { pointer-events: auto; }
+.bar::before { content: ""; position: absolute; z-index: -1; inset: 0 var(--rail-space) -16px 0; background: var(--headline); -webkit-backdrop-filter: blur(20px) saturate(125%); backdrop-filter: blur(20px) saturate(125%); -webkit-mask: linear-gradient(#000 calc(100% - 16px), transparent); mask: linear-gradient(#000 calc(100% - 16px), transparent); opacity: 0; transition: opacity var(--base) var(--ease); pointer-events: none; }
+.bar[data-away]::before { opacity: 1; }
+.bar h1, .bar h2 { flex: 1; min-width: 0; font: var(--t-page); letter-spacing: -.7px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar-actions { display: flex; align-items: center; gap: 8px; }
+.bar-date { font: var(--t-text); color: var(--muted); }
+.pane[data-large] .bar h1, .pane[data-large] .bar h2 { font: var(--t-card); letter-spacing: -.2px; opacity: 0; translate: 0 6px; transition: opacity var(--base) var(--ease), translate var(--base) var(--ease); }
+.pane[data-large] .bar[data-away="2"] :is(h1, h2) { opacity: 1; translate: none; }
+/* FORM's mark: one vertical stroke. It opens every tab and returns as the stroke that stands for a set. */
+.signature { flex: none; width: 3px; height: 22px; border-radius: 2px; background: var(--ink); margin: 0 1px 0 2px; }
+.signature.big { width: 5px; height: 44px; border-radius: 3px; }
+
+.split { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--gutter); padding: 0 var(--pad-r) 0 var(--pad-l); }
+:root[data-wide=true] .split { grid-template-columns: minmax(312px, 5fr) 7fr; }
+.split .pane { position: relative; inset: auto; --pad-l: 0px; --pad-r: 0px; --rail-space: 0px; }
+.split .bar { inset-inline: -6px; padding-inline: 6px; }
+
+/* ---------- Dock ---------- */
+.chrome { position: absolute; z-index: 5; inset: auto var(--pad-r) var(--under) var(--pad-l); display: flex; flex-direction: column; align-items: center; gap: 8px; pointer-events: none; }
+.chrome > * { pointer-events: auto; }
+:root[data-rail=false] .chrome { padding-bottom: 8px; }
+:root[data-rail=false] .chrome::before { content: ""; position: fixed; z-index: -1; inset: auto 0 0; height: calc(var(--under) + 28px); background: linear-gradient(transparent, var(--canvas) 78%); pointer-events: none; }
+:root[data-rail=true] .chrome:has(.live)::before { content: ""; position: fixed; z-index: -1; inset: auto calc(var(--safe-r) + var(--rail-space) + var(--margin) - 8px) 0 0; height: calc(var(--under) + 92px); background: linear-gradient(transparent, var(--canvas) 60%); pointer-events: none; }
+.dock { position: fixed; z-index: 1; display: flex; padding: 4px; border-radius: 29px; touch-action: none; background: var(--glass); -webkit-backdrop-filter: blur(24px) saturate(var(--glass-sat)); backdrop-filter: blur(24px) saturate(var(--glass-sat)); box-shadow: inset 0 0 0 1px var(--glass-rim), var(--shadow); }
+:root[data-rail=false] .dock { left: calc(50% - 120px); bottom: var(--dock-bottom); width: 240px; height: 58px; }
+:root[data-rail=true] .dock { flex-direction: column; right: calc(var(--safe-r) + 8px); top: calc(50% - 120px); width: 58px; height: 240px; }
+:root[data-rail=true][data-env=Native] .dock { top: calc(var(--safe-t) + 76px); }
+.dock a { position: relative; flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; border-radius: 25px; color: var(--muted); transition: color var(--base) var(--ease); -webkit-user-drag: none; user-select: none; -webkit-user-select: none; }
+.dock a span { font: var(--t-micro); font-weight: 500; letter-spacing: -.15px; line-height: 13px; }
+.dock a[aria-current] { color: var(--ink); }
+.dock-lens { position: absolute; border-radius: 25px; background: var(--lens); transition: translate var(--slow) var(--ease), scale var(--fast) var(--ease); }
+:root[data-rail=false] .dock-lens { left: 4px; top: 4px; width: 58px; height: 50px; translate: calc(var(--at, 0) * 58px) 0; }
+:root[data-rail=true] .dock-lens { left: 4px; top: 4px; width: 50px; height: 58px; translate: 0 calc(var(--at, 0) * 58px); }
+.dock[data-drag] .dock-lens { transition: scale var(--fast) var(--ease); scale: 1.04; }
+
+/* ---------- Running workout, from anywhere ---------- */
+.live { --r: 20px; --fill: var(--ink); --edge: var(--ink); width: 100%; max-width: 520px; min-height: 56px; display: flex; align-items: center; gap: 12px; padding: 8px 14px 8px 18px; color: var(--canvas); filter: drop-shadow(0 6px 16px rgba(24, 24, 27, .18)); animation: rise var(--base) var(--enter); }
+:root:not([data-theme=light]) .live { --fill: var(--raised); --edge: var(--line); color: var(--ink); }
+.live-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.live strong { font: var(--t-label); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.live small { color: inherit; opacity: .72; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.live small[data-tone=live] { opacity: 1; color: color-mix(in srgb, var(--live) 55%, #fff); }
+.live .strokes { flex: none; max-width: 38%; overflow: hidden; gap: 5px; --s-todo: color-mix(in srgb, currentColor 28%, transparent); --s-now: currentColor; --s-done: color-mix(in srgb, var(--live) 70%, #fff); }
+.live .stroke-group { gap: 2px; } .live .strokes i { width: 2px; border-radius: 1px; }
+.offline { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 16px; font: var(--t-caption); color: var(--muted); background: var(--surface); box-shadow: inset 0 0 0 1px var(--outline); }
+
+/* ---------- Arrivals ---------- */
+@keyframes push { from { opacity: 0; translate: 28px 0; } }
+@keyframes pop { from { opacity: 0; translate: -20px 0; } }
+@keyframes tab { from { opacity: 0; translate: 0 6px; } }
+@keyframes rise { from { opacity: 0; translate: 0 16px; } }
+@keyframes fade { from { opacity: 0; } }
+.pane[data-move=push] .pane-body { animation: push var(--base) var(--enter); }
+.pane[data-move=pop] .pane-body { animation: pop var(--base) var(--enter); }
+.pane[data-move=tab] .pane-body { animation: tab var(--base) var(--enter); }
+.split .pane .pane-body { animation-name: fade; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0s !important; transition-duration: 0s !important; scroll-behavior: auto !important; } }

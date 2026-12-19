@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-preview/
+test-results/
+playwright-report/
+reports/
+.atlas/
+*.tsbuildinfo
+__pycache__/

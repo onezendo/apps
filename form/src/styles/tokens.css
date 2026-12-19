@@ -1,0 +1,34 @@
+/* Studio palette and type roles from FORM's design standard (docs/DESIGN.md). Components use these names only. */
+:root {
+  --canvas: #f5f5f7; --surface: #fff; --raised: #fff; --ink: #18181b; --muted: #62626c; --faint: #8e8e96; --line: #e4e5e8; --outline: #e5e5e8; --selected: #ececf1; --well: #f5f5f7;
+  --primary: #0066cc; --on-primary: #fff; --focus: #007aff; --live: #007aff; --on-live: #fff; --live-ink: #0062c4;
+  --good: #217d37; --bad: #d70015; --bad-tint: rgba(255, 59, 48, .07); --warn: #8a5a00; --warn-tint: rgba(255, 149, 0, .1); --gold: #a66f00;
+  --m-volume: #007aff; --m-strength: #af52de; --m-consistency: #e07b00; --m-muscles: #ff2d55; --m-records: #248a3d; --m-time: #0086bd;
+  --glass: rgba(255, 255, 255, .62); --glass-rim: rgba(100, 100, 115, .24); --glass-sat: 160%; --lens: rgba(24, 24, 27, .08); --headline: rgba(245, 245, 247, .86); --scrim: rgba(24, 24, 27, .32); --shadow: 0 8px 30px rgba(24, 24, 27, .1);
+  color-scheme: light;
+
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", Inter, system-ui, sans-serif;
+  --t-metric: 600 36px/44px var(--font); --t-display: 600 30px/36px var(--font); --t-page: 600 26px/32px var(--font); --t-large: 600 24px/30px var(--font); --t-value: 600 20px/26px var(--font);
+  --t-card: 500 18px/24px var(--font); --t-button: 500 18px/24px var(--font); --t-body: 400 17px/25px var(--font); --t-label: 500 16px/22px var(--font); --t-text: 400 16px/22px var(--font); --t-caption: 400 14px/20px var(--font); --t-micro: 400 11px/16px var(--font);
+
+  --r-card: 24px; --r-button: 16px; --r-tile: 14px;
+  --fast: 120ms; --base: 240ms; --slow: 320ms; --ease: cubic-bezier(.2, 0, 0, 1); --enter: cubic-bezier(0, 0, .2, 1); --leave: 200ms;
+
+  --safe-t: env(safe-area-inset-top, 0px); --safe-r: env(safe-area-inset-right, 0px); --safe-b: env(safe-area-inset-bottom, 0px); --safe-l: env(safe-area-inset-left, 0px);
+}
+:root[data-theme=dark], :root[data-theme=obsidian] {
+  --canvas: #000; --surface: #1c1c1e; --raised: #2c2c2e; --ink: #fff; --muted: #a1a1a8; --faint: #77777d; --line: #323235; --outline: #2f2f32; --selected: #38383a; --well: #2c2c2e;
+  --primary: #0a84ff; --on-primary: #000; --focus: #0a84ff; --live: #0a84ff; --on-live: #000; --live-ink: #4da3ff;
+  --good: #30d158; --bad: #ff6961; --bad-tint: rgba(255, 105, 97, .12); --warn: #ffb340; --warn-tint: rgba(255, 179, 64, .12); --gold: #ffd60a;
+  --m-volume: #0a84ff; --m-strength: #bf5af2; --m-consistency: #ff9f0a; --m-muscles: #ff375f; --m-records: #30d158; --m-time: #64d2ff;
+  --glass: rgba(28, 28, 30, .66); --glass-rim: rgba(255, 255, 255, .22); --lens: rgba(255, 255, 255, .14); --headline: rgba(0, 0, 0, .84); --scrim: rgba(0, 0, 0, .6); --shadow: 0 8px 30px rgba(0, 0, 0, .5);
+  color-scheme: dark;
+}
+/* Obsidian: black and white. Colour appears once, in the running workout. */
+:root[data-theme=obsidian] {
+  --ink: #f5f5f7; --selected: #2c2c2e; --well: #2c2c2e; --primary: #f5f5f7; --on-primary: #000; --focus: #f5f5f7; --live: #a3e635; --on-live: #000; --live-ink: #a3e635; --gold: #f5f5f7; --warn: #ffd60a;
+  --m-volume: #f5f5f7; --m-strength: #f5f5f7; --m-consistency: #f5f5f7; --m-muscles: #f5f5f7; --m-records: #f5f5f7; --m-time: #f5f5f7;
+}
+@media (prefers-reduced-motion: reduce) { :root { --fast: 0ms; --base: 0ms; --slow: 0ms; --leave: 0ms; } }
+@media (prefers-contrast: more) { :root { --muted: #45454d; --line: #9a9aa2; --outline: #8a8a92; } :root[data-theme=dark], :root[data-theme=obsidian] { --muted: #d0d0d5; --line: #77777d; --outline: #8a8a92; } }
+@media (prefers-reduced-transparency: reduce) { :root { --glass: var(--surface); --headline: var(--canvas); } }

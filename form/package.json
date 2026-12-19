@@ -1,0 +1,33 @@
+{
+  "name": "form",
+  "private": true,
+  "version": "1.0.0",
+  "build": 1000,
+  "description": "FORM, Definitive Edition",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:preview": "node scripts/pack-atlas.mjs && vite build --mode preview",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "verify:assets": "node scripts/verify-assets.mjs",
+    "icons": "node scripts/build-icons.mjs"
+  },
+  "dependencies": {
+    "@preact/signals": "2.12.0",
+    "preact": "11.3.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.63.0",
+    "@preact/preset-vite": "2.10.6",
+    "@types/node": "^22.0.0",
+    "lucide-static": "0.468.0",
+    "sharp": "^0.34.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
+  }
+}
