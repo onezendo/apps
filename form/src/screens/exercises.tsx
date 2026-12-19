@@ -31,9 +31,9 @@ export const mine = computed<Mine[]>(() => {
 const Meta = ({e}: {e: Entry}) => <small>{e.group} · {equipmentName(e.equipment)}</small>;
 /** One list for browsing and for picking. Your own exercises come first and never need the library to load. */
 export function Browser({onPick, selected, picked, focus}: {onPick: (c: Choice, key: string) => void; selected?: string; picked?: ReadonlySet<string>; focus?: boolean}) {
-  const [query, setQuery] = useState(''), [group, setGroup] = useState(''), [kit, setKit] = useState(''), [limit, setLimit] = useState(40), end = useRef<HTMLDivElement>(null), state = catalogState.value;
+  const [query, setQuery] = useState(''), [group, setGroup] = useState(''), [kit, setKit] = useState(''), [limit, setLimit] = useState(24), end = useRef<HTMLDivElement>(null), state = catalogState.value;
   useEffect(() => { void loadCatalog(); }, []);
-  useEffect(() => { setLimit(40); }, [query, group, kit]);
+  useEffect(() => { setLimit(24); }, [query, group, kit]);
   const own = mine.value, words = query.toLowerCase().split(/\s+/).filter(Boolean);
   const yours = kit ? own.filter(x => { const e = catalog.value.get(entryIdFor(x.exercise) ?? ''); return !!e && search([e], {query: '', group: '', equipment: kit}).length > 0 && (!group || x.group === group) && words.every(w => x.text.includes(w)); }) : own.filter(x => (!group || x.group === group) && words.every(w => x.text.includes(w)));
   const taken = useMemo(() => new Set(own.map(x => x.key)), [own]);

@@ -14,15 +14,14 @@
 .hero h2 { font: var(--t-display); letter-spacing: -.9px; }
 .hero .figure { height: clamp(150px, 27vh, 300px); aspect-ratio: auto; }
 .hero .strokes { margin-top: 2px; }
-.hero-next { font: var(--t-text); color: var(--muted); text-align: center; }
 @container pane (width >= 560px) { .hero .figure { height: clamp(120px, 34vh, 340px); } }
-:root[data-landscape=true] .hero .figure { height: clamp(120px, calc(100vh - 416px), 320px); }
+:root[data-landscape=true] .hero .figure { height: clamp(120px, calc(100vh - 440px), 320px); }
 /* Sideways and short: the hero becomes a banner, picture on the trailing side. */
 :root[data-short=true] .grid.today { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 :root[data-short=true] .today > .hero { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) 38%; column-gap: 20px; align-items: center; }
 :root[data-short=true] .today > .hero > * { grid-column: 1; } :root[data-short=true] .today > .hero > .figure { grid-area: 1 / 2 / span 5; height: 100%; min-height: 190px; }
 :root[data-short=true] .today > .stack { display: contents; }
-.rhythm-days { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); margin-inline: -8px; }
+.rhythm-days { display: grid; grid-template-columns: repeat(var(--days), minmax(0, 1fr)); margin-inline: -8px; }
 .rhythm-days button { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0 4px; border-radius: 10px; font: var(--t-micro); color: var(--muted); }
 .rhythm-days [aria-checked=true] { background: var(--well); color: var(--ink); }
 .rhythm-days [data-today] { font-weight: 600; color: var(--ink); }

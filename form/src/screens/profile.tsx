@@ -1,7 +1,7 @@
 import {useEffect, useRef, useState} from 'preact/hooks';
 import {data, damaged, isDurable, log, messageOf, phase, refresh, replaceAll, session, switchLog, undoReplace} from '../data/store';
 import {prefs, setPrefs, setTheme, theme, themes, type Theme} from '../data/prefs';
-import {keptLog} from '../data/storage';
+import {keptLog, spaceUsed} from '../data/storage';
 import {backupName, buildBackup, readBackup} from '../data/backup';
 import {merge, readHevyCsv, readHevyJson} from '../data/hevy';
 import {plural, restLabel, shortDate} from '../domain/format';
@@ -99,7 +99,7 @@ export async function importFile(f: File): Promise<void> {
 }
 
 export function DataPage({primary}: Sub) {
-  const file = useRef<HTMLInputElement>(null), d = data.value, earlier = keptLog(log.value), [safe, setSafe] = useState<boolean | null>(null);
+  const file = useRef<HTMLInputElement>(null), d = data.value, earlier = keptLog(log.value), used = spaceUsed(), [safe, setSafe] = useState<boolean | null>(null);
   useEffect(() => { void protect(false).then(setSafe); }, []);
   const other = async (to: 'personal' | 'standard') => {
     if (to === log.value) return;
@@ -115,7 +115,7 @@ export function DataPage({primary}: Sub) {
     <p class="hint">To bring in workouts from Hevy, open Hevy and go to Profile, Settings, Export & Import Data, Export Data, Export Workouts. Then add the file here. Adding the same file twice changes nothing.</p>
     <h2 class="section-title">Which log is open</h2>
     <div class="card list" role="radiogroup" aria-label="Training log"><Choice label="Standard log" detail="Comes with FORM, with your changes" checked={log.value === 'standard'} onPick={() => void other('standard')} /><Choice label="My own log" detail="Separate, and empty until you use it" checked={log.value === 'personal'} onPick={() => void other('personal')} /></div>
-    <p class="hint">Your log is stored only on this device. There’s no account and nothing is uploaded. {safe === false ? <>The browser may clear it if you don’t open FORM for a while, so add FORM to your Home Screen and save a backup now and then. <button type="button" class="link" onClick={async () => { const ok = await protect(true); setSafe(ok); toast(ok ? 'The browser will keep your log' : 'The browser didn’t agree. A Home Screen app or a backup is the safe option.'); }}>Ask the browser to keep it</button></> : safe ? 'The browser has agreed to keep it.' : 'Save a backup now and then.'}</p>
+    <p class="hint">Your log is stored only on this device. There’s no account and nothing is uploaded. {safe === false ? <>The browser may clear it if you don’t open FORM for a while, so add FORM to your Home Screen and save a backup now and then. <button type="button" class="link" onClick={async () => { const ok = await protect(true); setSafe(ok); toast(ok ? 'The browser will keep your log' : 'The browser didn’t agree. A Home Screen app or a backup is the safe option.'); }}>Ask the browser to keep it</button></> : safe ? 'The browser has agreed to keep it.' : 'Save a backup now and then.'}{used !== null && used >= .01 ? ` It uses about ${Math.round(used * 100)}% of the room a browser allows.` : ''}</p>
   </Pane>;
 }
 

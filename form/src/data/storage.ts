@@ -107,6 +107,11 @@ export function replaceLog(log: Log, incoming: Dataset, s: Store = store, now = 
   });
 }
 
+/** Share of the room browsers give one site. Safari's limit is the smallest: five megabytes at two bytes per character. */
+export function spaceUsed(s: Pick<Storage, 'length' | 'key' | 'getItem'> | null = globalThis.localStorage ?? null): number | null {
+  try { let n = 0; for (let i = 0; i < s!.length; i++) { const k = s!.key(i)!; n += k.length + (s!.getItem(k)?.length ?? 0); } return n / 2.5e6; } catch { return null; }
+}
+
 export interface Kept { saved_at: string; key: string; raw: string }
 
 export function keptLog(log: Log, s: Store = store): Kept | null {

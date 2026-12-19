@@ -1,21 +1,5 @@
-import {createServer} from 'node:http';
-import {readFile} from 'node:fs/promises';
-import {extname, join, normalize} from 'node:path';
-import type {AddressInfo} from 'node:net';
 import {expect, primary, startToday, stored, test} from './helpers';
-
-/** The built site on its own address, able to publish a second release. */
-async function serve() {
-  const types: Record<string, string> = {'.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.json': 'application/json', '.webmanifest': 'application/manifest+json'};
-  let hash = '';
-  const server = createServer(async (q, r) => {
-    const path = normalize(decodeURIComponent(new URL(q.url!, 'http://x').pathname)).replace(/\/$/, '/index.html');
-    try { let body: Buffer | string = await readFile(join('dist', path)); if (path === '/sw.js' && hash) body = String(body).replace(/form-shell-[0-9a-f]+/, 'form-shell-' + hash); r.writeHead(200, {'content-type': types[extname(path)] ?? 'application/octet-stream', 'cache-control': 'no-cache'}).end(body); }
-    catch { r.writeHead(404).end(); }
-  }).listen(0, '127.0.0.1');
-  await new Promise(f => server.once('listening', f));
-  return {url: `http://127.0.0.1:${(server.address() as AddressInfo).port}/`, release: (h: string) => { hash = h; }, close: () => { server.closeAllConnections(); server.close(); }};
-}
+import {serve} from './server';
 
 // These use the real service worker and the real clock.
 test.describe('without a connection', () => {
@@ -54,9 +38,9 @@ test.describe('without a connection', () => {
   });
 
   test('a lost library can be asked for again, and the log still works', async ({app}) => {
-    const {page, context, open} = await app(); await context.route('**/assets/catalog-*.js', r => r.abort()); const errors: string[] = [];
+    const {page, context, open} = await app(); await context.route('**/assets/index-*.json', r => r.abort()); const errors: string[] = [];
     await open('exercises'); await expect(page.getByText('The library didn’t load')).toBeVisible(); await expect(page.locator('section[aria-label="Your exercises"] .exercise-row')).toHaveCount(41);
-    await context.unroute('**/assets/catalog-*.js'); await page.getByRole('button', {name: 'Try again'}).click(); await expect(page.locator('section[aria-label=Library] .exercise-row').first()).toBeVisible(); expect(errors).toEqual([]);
+    await context.unroute('**/assets/index-*.json'); await page.getByRole('button', {name: 'Try again'}).click(); await expect(page.locator('section[aria-label=Library] .exercise-row').first()).toBeVisible(); expect(errors).toEqual([]);
   });
 
   test('a missing picture becomes muscle artwork, never a broken image or a wrong one', async ({app}) => {

@@ -63,9 +63,9 @@ test('turning the phone keeps the screen, the place in it and what was typed', a
   await a.rotate(at('FP')); await expect(page.locator('.pane .large')).toHaveText(title!); await page.getByRole('button', {name: 'Back to History'}).click(); await expect(page.locator('.workout-row').first()).toBeVisible();
 });
 
-test('touch targets are large enough', async ({app}) => {
-  const {page, open} = await app({screen: at('FP', 'Safari')}); const small: string[] = [];
+for (const screen of [at('FP', 'Safari'), at('FL1'), at('UP'), others[1]]) test(`touch targets are large enough: ${screen.name}`, async ({app}) => {
+  const {page, open} = await app({screen}); const small: string[] = [];
   for (const r of [...ROUTES, 'session']) { if (r === 'session') { await open(); await startToday(page); } else await open(r); await page.waitForTimeout(40);
-    small.push(...await page.evaluate(r => [...document.querySelectorAll<HTMLElement>('#app :is(a, button, input, [role=radio])')].filter(e => e.getClientRects().length && !e.closest('.prose-card, .hint')).flatMap(e => { const q = e.getBoundingClientRect(), p = getComputedStyle(e, '::after'), grow = p.content !== 'none' && p.position === 'absolute' ? Math.max(0, -parseFloat(p.top)) : 0, h = q.height + 2 * grow, w = q.width + (grow && p.left.startsWith('-') ? 2 * grow : 0); const dense = e.closest('.rhythm-days, .bars, .month, .week-days, .stage-progress'); return h < (dense ? 24 : 43.5) || w < (dense ? 22 : 36) ? [`${r}: ${e.className || e.tagName} "${(e.getAttribute('aria-label') ?? e.textContent ?? '').slice(0, 24)}" ${Math.round(w)}×${Math.round(h)}`] : []; }), r)); }
+    small.push(...await page.evaluate(r => [...document.querySelectorAll<HTMLElement>('#app :is(a, button, input, [role=radio])')].filter(e => e.getClientRects().length && !e.closest('.prose-card, .hint')).flatMap(e => { const q = e.getBoundingClientRect(), p = getComputedStyle(e, '::after'), grow = p.content !== 'none' && p.position === 'absolute' ? Math.max(0, -parseFloat(p.top)) : 0, h = q.height + 2 * grow, w = q.width + (grow && p.left.startsWith('-') ? 2 * grow : 0); const dense = e.closest('.rhythm-days, .bars, .month, .week-days, .stage-progress'); return h < (dense ? 24 : 43.5) || w < (dense ? 23.9 : 36) ? [`${r}: ${e.className || e.tagName} "${(e.getAttribute('aria-label') ?? e.textContent ?? '').slice(0, 24)}" ${Math.round(w)}×${Math.round(h)}`] : []; }), r)); }
   expect([...new Set(small)]).toEqual([]);
 });

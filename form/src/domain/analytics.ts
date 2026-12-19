@@ -90,7 +90,9 @@ export function records(ws: Workout[]): ExerciseRecord[] {
       for (const s of e.sets) {
         if (!worked(s)) continue;
         const keep = (k: 'oneRepMax' | 'weight' | 'volume' | 'reps' | 'time' | 'distance', v: number | null | undefined) => { if (num(v) && v > 0 && v > (r[k]?.value ?? 0)) r[k] = {value: v, set: s, workout: w}; };
-        keep('oneRepMax', oneRepMax(s)); keep('weight', num(s.reps) && s.reps > 0 ? s.weight_kg : null); keep('volume', setVolume(s)); keep('reps', s.reps);
+        keep('oneRepMax', oneRepMax(s)); keep('weight', num(s.reps) && s.reps > 0 ? s.weight_kg : null);
+        if (r.weight && s.weight_kg === r.weight.value && (s.reps ?? 0) > (r.weight.set.reps ?? 0)) r.weight = {value: r.weight.value, set: s, workout: w}; // same weight, more reps
+        keep('volume', setVolume(s)); keep('reps', s.reps);
         keep('time', s.duration_seconds); keep('distance', s.distance_meters);
       }
       m.set(id, r);

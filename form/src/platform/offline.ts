@@ -64,8 +64,13 @@ export function watchVersion(tell: (reload: () => void) => void): void {
   addEventListener('online', () => { online.value = true; }); addEventListener('offline', () => { online.value = false; });
   if (!supported || !import.meta.env.PROD) return;
   const had = !!navigator.serviceWorker.controller; let told = false;
-  navigator.serviceWorker.addEventListener('controllerchange', () => { if (had && !told) { told = true; tell(() => location.reload()); } });
+  // A worker also changes hands right after an upgrade, when this page is already the new one. Compare what it would serve.
+  const own = document.querySelector<HTMLScriptElement>('script[type=module][src]')?.src.split('/').pop() ?? '';
+  const different = async () => { try { return !(await (await fetch('./', {cache: 'no-store'})).text()).includes(own); } catch { return false; } };
+  navigator.serviceWorker.addEventListener('controllerchange', async () => { if (had && !told && await different() && !told) { told = true; tell(() => location.reload()); } });
   const begin = async () => {
+    // Earlier builds kept their own offline copy. Their worker can still write to it while it hands over, so clear it a little later.
+    setTimeout(() => { void caches.keys().then(all => Promise.all(all.filter(k => k.startsWith('form-offline-')).map(k => caches.delete(k)))).catch(() => { /* nothing depends on it */ }); }, 6000);
     try {
       const reg: ServiceWorkerRegistration | undefined = await navigator.serviceWorker.register('sw.js'); let last = Date.now();
       if (!reg) return; // some managed browsers accept the call and do nothing

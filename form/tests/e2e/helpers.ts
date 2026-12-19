@@ -20,8 +20,10 @@ export const test = base.extend<{app: (o?: Options) => Promise<App>}>({
       const context = await browser.newContext({viewport: {width: s.width, height: s.height}, hasTouch: true, reducedMotion: 'reduce', serviceWorkers: o.worker ? 'allow' : 'block', acceptDownloads: true});
       await context.addInitScript(([angle, seed]) => {
         const w = window as any; w.__angle = angle;
-        if (screen.orientation) Object.defineProperty(screen.orientation, 'angle', {configurable: true, get: () => Number(sessionStorage.getItem('test-angle') ?? w.__angle)});
-        Object.defineProperty(window, 'orientation', {configurable: true, get: () => Number(sessionStorage.getItem('test-angle') ?? w.__angle)});
+        // On the prototype: WebKit may hand out a new screen.orientation object at any time.
+        const angleNow = () => Number(sessionStorage.getItem('test-angle') ?? w.__angle);
+        if (w.ScreenOrientation) Object.defineProperty(w.ScreenOrientation.prototype, 'angle', {configurable: true, get: angleNow});
+        Object.defineProperty(window, 'orientation', {configurable: true, get: angleNow});
         if (!sessionStorage.getItem('test-seeded')) { sessionStorage.setItem('test-seeded', '1'); for (const [k, v] of Object.entries(seed as Record<string, string>)) localStorage.setItem(k, v); }
       }, [s.angle, o.storage ?? {}] as const);
       const page = await context.newPage();

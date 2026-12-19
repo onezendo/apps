@@ -1,11 +1,13 @@
 // Application state. Screens read signals and call commit(); nothing else touches the training log.
 import {computed, signal} from '@preact/signals';
-import {copy, type Dataset, type Workout, emptyDataset} from './types';
+import {type Dataset, type Workout, emptyDataset} from './types';
+import {loadJson} from './json';
+import seedUrl from './seed.json?url';
 import {KEYS, StoreError, activeLog, dataKey, durable, load, replaceLog, revertLog, store, transact, type Log} from './storage';
 import {prefs, readPrefs, readTheme, theme} from './prefs';
 import {transition, type SessionAction} from '../domain/session';
 
-const seed = async (): Promise<Dataset> => copy((await import('./seed.json')).default as unknown as Dataset);
+const seed = (): Promise<Dataset> => loadJson<Dataset>(seedUrl);
 
 export type Phase = 'loading' | 'ready' | 'corrupt' | 'failed';
 export const log = signal<Log>(activeLog());

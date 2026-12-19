@@ -2,6 +2,9 @@
 // Log identifiers are never rewritten. Pictures are attached only through a reviewed mapping or an exact library id.
 import {signal} from '@preact/signals';
 import map from './exercise-map.json';
+import indexUrl from '../data/catalog/index.json?url';
+import detailsUrl from '../data/catalog/details.json?url';
+import {loadJson} from '../data/json';
 import {prefs} from '../data/prefs';
 import type {Pick as Choice} from './session';
 
@@ -55,7 +58,7 @@ export function loadCatalog(): Promise<void> {
   return pending ??= (async () => {
     catalogState.value = 'loading';
     try {
-      const rows = (await import('../data/catalog/index.json')).default as unknown as Row[];
+      const rows = await loadJson<Row[]>(indexUrl);
       catalog.value = new Map(rows.map(r => [r[0], toEntry(r)]));
       catalogState.value = 'ready';
     } catch { catalogState.value = 'error'; }
@@ -64,7 +67,7 @@ export function loadCatalog(): Promise<void> {
 }
 let details: Record<string, [string, string[], string[]]> | null = null;
 export async function loadDetails(id: string): Promise<Details | null> {
-  details ??= (await import('../data/catalog/details.json')).default as unknown as typeof details;
+  details ??= await loadJson(detailsUrl);
   const d = details![id];
   return d ? {about: d[0], steps: d[1], tips: d[2]} : null;
 }

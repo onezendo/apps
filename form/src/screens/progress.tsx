@@ -5,6 +5,7 @@ import {DAY, addDays, clean, compact, date, dayDiff, duration, plural, shortDate
 import {milestones, muscles, records, strength, suspects, weekStreak, weekly, type ExerciseRecord, type MetricKey} from '../domain/analytics';
 import {groupArt, groupOf} from '../domain/library';
 import {dayLetters, plannedOn, weekOrder} from '../domain/schedule';
+import {frame} from '../platform/layout';
 import {MuscleArt, Thumb} from '../ui/figure';
 import {Icon} from '../ui/icon';
 import {Empty, Segmented, change} from '../ui/bits';
@@ -17,13 +18,13 @@ import {WorkoutRow, resultText, secondsText, unitFor} from './shared';
 const Delta = ({now, before, of}: {now: number; before: number; of: string}) => { const c = change(now, before); return <small data-tone={c.tone}>{c.text === 'Same' ? `Same as ${of}` : c.text === 'New' ? `Nothing ${of}` : c.text === '—' ? '' : `${c.text} on ${of}`}</small>; };
 
 function Weekly() {
-  const [key, setKey] = useState<MetricKey>('volume'), [chosen, pick] = useState<number | null>(null), unit = prefs.value.unit, weeks = weekly(data.value.workouts, 12, new Date()), latest = weeks.findLastIndex(x => x.totals.count), at = chosen ?? (latest < 0 ? 11 : latest), w = weeks[at], before = weeks[at - 1];
+  const [key, setKey] = useState<MetricKey>('volume'), [chosen, pick] = useState<number | null>(null), unit = prefs.value.unit, span = frame.value.column >= 312 ? 12 : 10, weeks = weekly(data.value.workouts, span, new Date()), latest = weeks.findLastIndex(x => x.totals.count), at = Math.min(chosen ?? (latest < 0 ? span - 1 : latest), span - 1), w = weeks[at], before = weeks[at - 1];
   const show = (v: number) => key === 'ms' ? duration(v) : key === 'volume' ? whole(toUnit(v, unit)) : whole(v), word = {volume: unit, sets: 'sets', reps: 'reps', ms: '', count: ''}[key];
   const name = (x: typeof w) => x.current ? 'This week' : `${date(x.start)} – ${date(addDays(x.end, -1))}`;
-  return <section class="card" data-metric={key} aria-labelledby="weekly-title"><header class="card-head"><h2 id="weekly-title">Week by week</h2><small>12 weeks</small></header>
+  return <section class="card" data-metric={key} aria-labelledby="weekly-title"><header class="card-head"><h2 id="weekly-title">Week by week</h2><small>{span} weeks</small></header>
     <div class="readout"><p><strong>{show(w.totals[key])}</strong>{word && <span>{word}</span>}</p><small>{name(w)}{w.totals.count ? ` · ${plural(w.totals.count, 'workout')}` : ''}</small>{before && w.totals[key] > 0 && before.totals[key] > 0 && <Delta now={w.totals[key]} before={before.totals[key]} of="the week before" />}</div>
     <Bars values={weeks.map(x => x.totals[key])} names={weeks.map(x => `${name(x)}: ${show(x.totals[key])} ${word}`)} selected={at} onSelect={pick} label="Weeks" height={104} tone="accent" />
-    <div class="axis" aria-hidden="true"><span>{date(weeks[0].start)}</span><span>{date(weeks[6].start)}</span><span>This week</span></div>
+    <div class="axis" aria-hidden="true"><span>{date(weeks[0].start)}</span><span>{date(weeks[span / 2].start)}</span><span>This week</span></div>
     <Segmented<MetricKey> label="Measure" value={key} onChange={setKey} options={[{id: 'volume', label: 'Volume'}, {id: 'sets', label: 'Sets'}, {id: 'reps', label: 'Reps'}, {id: 'ms', label: 'Time'}]} /></section>;
 }
 

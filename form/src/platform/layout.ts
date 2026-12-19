@@ -21,6 +21,8 @@ export interface Frame extends Detected, Placement {
   /** Folded on its side, or any phone held sideways: height is the scarce dimension. */
   short: boolean;
   posture: Posture;
+  /** Width of one column of content. Decides how many days or weeks fit at a comfortable size. */
+  column: number;
   /** Space to leave between two columns or rows so content never sits on the hinge. */
   gutter: number;
   foldAt: {axis: 'x' | 'y'; at: number} | null;
@@ -48,10 +50,10 @@ export function resolve(width: number, height: number, angle: number | null, seg
   const inner = width - 2 * p.margin - (p.rail ? 66 : 0);
   const ref = known ? references[hit.id as ProfileId] : null;
   const native = hit.env === 'Native';
-  const state = posture(segments, folded);
+  const state = posture(segments, folded), gutter = Math.max(GAP, state.gap ? state.gap + 16 : 0), two = inner >= 560;
   const strip = CAMERA_STRIP - p.margin;
-  return {...hit, ...p, width, height, landscape, columns: inner >= 560 ? 2 : 1, wide: inner >= 860, short: landscape && height < 520, posture: state.posture,
-    gutter: Math.max(GAP, state.gap ? state.gap + 16 : 0),
+  return {...hit, ...p, width, height, landscape, columns: two ? 2 : 1, column: two ? (inner - gutter) / 2 : inner, wide: inner >= 860, short: landscape && height < 520, posture: state.posture,
+    gutter,
     foldAt: ref?.fold ? {axis: ref.fold.axis, at: ref.fold.at - (native ? 0 : ref.offset[ref.fold.axis === 'x' ? 0 : 1])} : null,
     camera: {headTrail: native && hit.id === 'FP' ? strip : 0, headLead: native && hit.id === 'FL1' ? strip : 0, footTrail: native && hit.id === 'FL2' ? strip : 0},
     // FL1: the first line shares the camera's centre line (y 48), as approved for FL1 Safari.
@@ -62,7 +64,8 @@ function read(): Frame {
   const w = window as any;
   const raw = w.viewport?.segments ?? w.visualViewport?.segments ?? [];
   const segments = Array.from(raw as ArrayLike<DOMRect>, s => ({x: s.x, y: s.y, width: s.width, height: s.height}));
-  return resolve(innerWidth, innerHeight, screen.orientation?.angle ?? w.orientation ?? null, segments, (navigator as any).devicePosture?.type === 'folded');
+  const angle: number | null = screen.orientation?.angle ?? w.orientation ?? null; // older browsers report −90 for 270
+  return resolve(innerWidth, innerHeight, angle === null ? null : (angle + 360) % 360, segments, (navigator as any).devicePosture?.type === 'folded');
 }
 
 export const frame = signal<Frame>(resolve(390, 844, 0));

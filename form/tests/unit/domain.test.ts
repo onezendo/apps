@@ -215,6 +215,13 @@ describe('progress', () => {
   });
 });
 
+describe('records', () => {
+  it('prefers more reps when the weight is the same', () => {
+    const r = records(data().workouts).find(x => x.name === 'Hip Thrust (Barbell)')!;
+    expect([r.weight!.value, r.weight!.set.reps]).toEqual([180, 12]);
+  });
+});
+
 describe('unlikely weights', () => {
   it('finds the one impossible weight in the real log and nothing else', () => {
     const d = data(), hits = suspects(d.workouts);
