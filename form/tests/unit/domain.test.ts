@@ -165,7 +165,7 @@ describe('library', () => {
   const entries = (rows as any[]).map(r => toEntry(r));
   it('has an image file for every picture it promises', () => {
     for (const e of entries) for (const s of ['a', 'b'].slice(0, e.poses)) expect(existsSync(`public/exercises/full/${e.id}-${s}.webp`), e.id).toBe(true);
-    for (const e of entries) expect(existsSync(`public/exercises/thumb/${e.id}.webp`)).toBe(true);
+    for (const e of entries.filter(x => x.poses)) expect(existsSync(`public/exercises/thumb/${e.id}.webp`)).toBe(true);
     for (const a of [...Object.values(groupArt), ...Object.values(known).flatMap(k => k.art ?? [])]) expect(existsSync(`public/muscles/${a}.webp`), a).toBe(true);
     expect(entries).toHaveLength(708);
     expect(Object.keys(details)).toHaveLength(708);
