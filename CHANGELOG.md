@@ -812,3 +812,6 @@ Removed the headline build/profile marker, the Diagnostics page and Profile row,
 
 ## Build 239 — rest timer bar
 Owner-approved redesign of the Active Workout rest timer: resting shows the next set, a large countdown, a draining progress bar and −15s/+15s/Skip (Skip primary) with Pause as a circular icon; paused greys the clock and bar and offers a primary Resume; ready collapses to a single line. Adds the Lucide pause icon. Active workout browser suite asserts resting/paused states, the next-set label and the draining bar. Verification (local): unit 89/89; Chromium browser 89/89 across all ten configurations; WebKit and layout gate by CI.
+
+## FORM Definitive Edition beside the app (next/, build 1000)
+Built files of the new app, from `form/` on branch `form-definitive` (f673247), added in `next/` with approval so it can be tried on the device. Build 239 is unchanged and still served at the site root. Both use the same storage keys, so in one browser they share the log. Verified by automated tests only; not yet accepted on a physical Duo. Do not edit `next/` by hand. Remove the folder to withdraw it.
