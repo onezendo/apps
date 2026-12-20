@@ -7,8 +7,8 @@ Last full run: GitHub Actions, workflow "FORM Definitive Edition", on this branc
 | Suite | What it covers | Result |
 |---|---|---|
 | Unit, 56 tests | Workout engine, storage, schedule, records, imports, layout rules | Pass |
-| Browser, Chromium | 63 journeys and checks against the production build | Pass |
-| Browser, WebKit | The same, without the three that need a service worker | Pass |
+| Browser, Chromium | 64 journeys and checks against the production build | Pass |
+| Browser, WebKit | The same, without the four that need a service worker | Pass |
 | Pictures | 1,229 pictures decoded and traced to their source ([ASSETS](ASSETS.md)) | Pass |
 | Existing app | Its own "FORM quality" workflow, on this branch | Pass, unchanged |
 

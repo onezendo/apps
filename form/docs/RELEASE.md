@@ -1,6 +1,6 @@
 # Releasing it
 
-Nothing here has been published. `main` and the live site still serve Build 239.
+Published beside the live app in `/apps/next/` on 19 December 2026 (Option A). The live app itself is still Build 239.
 
 ## Before
 
@@ -10,7 +10,7 @@ Nothing here has been published. `main` and the live site still serve Build 239.
 
 ## Option A: beside the live app
 
-Build, and publish `dist/` in a folder of the same site, for example `/apps/next/`. Both apps share the same storage there, so your real log appears in both. This is the gentlest way to start using it.
+Build, and publish `dist/` in a folder of the same site, for example `/apps/next/`. Both apps share the same storage there, so your real log appears in both. This is the gentlest way to start using it. They share it within one browser: an app installed on the Home Screen of an iPhone has its own storage, separate from Safari. The two keep separate offline copies (`tests/e2e/migration.spec.ts`).
 
 ## Option B: replace the live app
 

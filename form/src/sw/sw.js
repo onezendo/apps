@@ -7,6 +7,9 @@ const MEDIA = 'form-media-v1';
 const PAGE = new URL('./', self.registration.scope).href;
 const inScope = path => new URL(path, PAGE).href;
 
+/** An earlier build keeps its copy in a form-offline cache. If that build lives in a folder above this one, it is still in use. */
+const neighbour = async name => (await (await caches.open(name)).keys()).some(r => r.url !== PAGE && r.url.endsWith('/') && PAGE.startsWith(r.url));
+
 self.addEventListener('install', event => {
   // All or nothing: a half-downloaded release never becomes active.
   event.waitUntil((async () => {
@@ -20,7 +23,8 @@ self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     // Keep the release before this one: a page opened with it may still ask for its own files.
     const shells = (await caches.keys()).filter(k => k.startsWith('form-shell-')), keep = new Set([SHELL, ...shells.filter(k => k !== SHELL).slice(-1)]);
-    await Promise.all((await caches.keys()).filter(k => (k.startsWith('form-shell-') && !keep.has(k)) || k.startsWith('form-offline-')).map(k => caches.delete(k)));
+    await Promise.all((await caches.keys()).filter(k => k.startsWith('form-shell-') && !keep.has(k)).map(k => caches.delete(k)));
+    for (const k of await caches.keys()) if (k.startsWith('form-offline-') && !await neighbour(k)) await caches.delete(k);
     await self.clients.claim();
   })());
 });

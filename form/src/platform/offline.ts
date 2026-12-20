@@ -59,6 +59,23 @@ export async function protect(ask: boolean): Promise<boolean | null> {
   try { const s = navigator.storage; if (!s?.persisted) return null; return (await s.persisted()) || (ask && s.persist ? await s.persist() : false); } catch { return null; }
 }
 
+/** Clear the offline copy of the build this one replaced. A build in the folder above is still in use, so its copy stays:
+    its worker answers the very first visit here and files this page as its own, which is put right again. */
+async function settle(script: string): Promise<void> {
+  const own = url('./');
+  for (const name of (await caches.keys()).filter(k => k.startsWith('form-offline-'))) {
+    const cache = await caches.open(name), keys = (await cache.keys()).map(r => r.url), home = keys.find(u => u !== own && u.endsWith('/') && own.startsWith(u));
+    if (!home) { await caches.delete(name); continue; }
+    const mine = keys.filter(u => u.startsWith(own)), saved = await (await cache.match(home))?.text() ?? '';
+    if (!mine.length && !saved.includes(script)) continue;
+    const fresh = await fetch(home, {cache: 'no-store'}); if (!fresh.ok) continue;
+    const html = await fresh.clone().text(), files = [...html.matchAll(/(?:src|href)="([^"#]+)"/g)].map(m => new URL(m[1], home).href).filter(u => u.startsWith(home));
+    await cache.put(home, fresh);
+    await Promise.allSettled(files.map(u => cache.add(new Request(u, {cache: 'no-store'}))));
+    await Promise.all(mine.map(u => cache.delete(u)));
+  }
+}
+
 /** Look for a newer release now and then. It installs in the background; the person chooses when to switch to it. */
 export function watchVersion(tell: (reload: () => void) => void): void {
   addEventListener('online', () => { online.value = true; }); addEventListener('offline', () => { online.value = false; });
@@ -70,7 +87,7 @@ export function watchVersion(tell: (reload: () => void) => void): void {
   navigator.serviceWorker.addEventListener('controllerchange', async () => { if (had && !told && await different() && !told) { told = true; tell(() => location.reload()); } });
   const begin = async () => {
     // Earlier builds kept their own offline copy. Their worker can still write to it while it hands over, so clear it a little later.
-    setTimeout(() => { void caches.keys().then(all => Promise.all(all.filter(k => k.startsWith('form-offline-')).map(k => caches.delete(k)))).catch(() => { /* nothing depends on it */ }); }, 6000);
+    setTimeout(() => { void settle(own).catch(() => { /* tried again on the next visit */ }); }, 6000);
     try {
       const reg: ServiceWorkerRegistration | undefined = await navigator.serviceWorker.register('sw.js'); let last = Date.now();
       if (!reg) return; // some managed browsers accept the call and do nothing
