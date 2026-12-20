@@ -113,9 +113,9 @@ function ahead(t: TrainingSet, was: TrainingSet | undefined, m: Metric, unit: 'k
   return resultText({index: 0, weight_kg: load, ...only(m, {weight: null, reps: t.reps ?? null, duration: t.duration_seconds || was?.duration_seconds || null, distance: t.distance_meters || was?.distance_meters || null})}, unit);
 }
 function Sets({s, p, unit, metric, locked, onToggle}: {s: Session; p: At; unit: 'kg' | 'lb'; metric: Metric; locked: boolean; onToggle: (i: number) => void}) {
-  const e = s.exercises[p.exercise], before = previousFor(data.value.workouts, s.exercises, p.exercise)?.exercise;
+  const e = s.exercises[p.exercise], before = previousFor(data.value.workouts, s.exercises, p.exercise)?.exercise, v = offered(s, p);
   return <ol class="sets" aria-label="Sets">{e.sets.map((t, i) => {
-    const on = i === p.set, kind = t.type ?? 'normal', was = previousSet(e, i, before), v = offered(s, p);
+    const on = i === p.set, kind = t.type ?? 'normal', was = previousSet(e, i, before);
     const plan = t.completed ? resultText(t, unit) : on ? resultText({index: 0, weight_kg: v.weight, ...only(metric, v)}, unit) : ahead(t, was, metric, unit);
     return <li key={i} data-on={on || undefined} data-done={t.completed || undefined} data-kind={kindLetter[kind] ? kind : undefined}>
       <button type="button" class="set-main" aria-current={on ? 'step' : undefined} onClick={() => look(s, {exercise: p.exercise, set: i})}><b><span class="sr">{kindName[kind] ?? 'Set'} </span>{setLabel(e.sets, i)}</b><span>{plan}</span>{was && <small><span class="sr">, last time </span>{resultText(was, unit)}</small>}{t.completed && <span class="sr">, done</span>}</button>
