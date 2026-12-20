@@ -39,8 +39,9 @@ export function Thumb({exercise, size = 56}: {exercise: Ref; size?: number}) {
 }
 
 const still = () => typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
-/** Large picture. Start and end position alternate; motion can always be stopped and is off when the system asks for less. */
-export function Figure({exercise, entryId, class: c, controls = true}: {exercise: Ref; entryId?: string; class?: string; controls?: boolean}) {
+/** Large picture. Start and end position alternate; motion can always be stopped and is off when the system asks for less.
+    `still` shows the start position only, where the picture is too small for its control. */
+export function Figure({exercise, entryId, class: c, controls = true, still: quiet = false}: {exercise: Ref; entryId?: string; class?: string; controls?: boolean; still?: boolean}) {
   catalog.value;
   const base: Picture = entryId ? {kind: 'library', id: entryId, poses: catalog.value.get(entryId)?.poses ?? 1} : pictureFor(exercise);
   const p = usable(base, 'a'), id = p.kind === 'library' ? p.id : '';
@@ -48,17 +49,18 @@ export function Figure({exercise, entryId, class: c, controls = true}: {exercise
   const [playing, play] = useState(!still()), [end, setEnd] = useState(false);
   useEffect(() => { setEnd(false); }, [id]);
   useEffect(() => {
-    if (!two || !playing) return;
+    if (quiet) setEnd(false);
+    if (!two || !playing || quiet) return;
     const t = setInterval(() => { if (!document.hidden) setEnd(e => !e); }, 1300);
     return () => clearInterval(t);
-  }, [id, two, playing]);
+  }, [id, two, playing, quiet]);
   const name = clean(exercise.title);
   return <div class={'figure' + (c ? ' ' + c : '')} data-kind={p.kind} data-pose={end ? 'b' : 'a'}>
     {p.kind === 'library' ? <><span class="pose" data-on={!end || undefined}><Image id={id} pose="a" alt={`${name}, ${two ? 'start position' : 'position'}`} eager /></span>
       {two && <span class="pose" data-on={end || undefined}><Image id={id} pose="b" alt={`${name}, end position`} eager /></span>}</>
       : p.kind === 'provider' ? <img class="provider" src={p.url} alt={`${name}, demonstration`} referrerpolicy="no-referrer" onError={() => fail(p.url)} />
         : <><Stand p={p} /><small class="figure-note">{p.kind === 'muscle' ? `Works ${artName(p.art).toLowerCase()}. No exact picture yet.` : 'No picture for this exercise yet.'}</small></>}
-    {two && controls && <button type="button" class="figure-toggle" aria-label={playing ? 'Stop movement' : 'Show movement'} onClick={() => { play(!playing); if (playing) setEnd(true); }}><Icon name={playing ? 'pause' : 'play'} size={16} /></button>}
+    {two && controls && !quiet && <button type="button" class="figure-toggle" aria-label={playing ? 'Stop movement' : 'Show movement'} onClick={() => { play(!playing); if (playing) setEnd(true); }}><Icon name={playing ? 'pause' : 'play'} size={16} /></button>}
   </div>;
 }
 

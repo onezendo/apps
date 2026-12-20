@@ -28,7 +28,7 @@
 .btn.sm { min-height: 44px; --iy: 4px; --r: 12px; padding: 4px 14px; font: var(--t-label); gap: 6px; }
 .btn.primary { --fill: var(--primary); --edge: var(--primary); color: var(--on-primary); }
 .btn.secondary { color: var(--ink); }
-.card .btn.secondary, .sheet-body .btn.secondary, .stage-foot .btn.secondary { --fill: var(--well); --edge: var(--well); }
+.card .btn.secondary, .sheet-body .btn.secondary { --fill: var(--well); --edge: var(--well); } /* on a surface; on the canvas itself a button is a surface */
 .btn.danger { --fill: var(--bad-tint); --edge: transparent; color: var(--bad); }
 .btn small { color: inherit; opacity: .7; }
 

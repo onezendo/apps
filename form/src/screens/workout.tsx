@@ -2,7 +2,7 @@ import {useMemo, useState} from 'preact/hooks';
 import {commit, data, find, messageOf, newId} from '../data/store';
 import {prefs} from '../data/prefs';
 import {copy, num, same, type Exercise, type TrainingSet, type Workout} from '../data/types';
-import {clean, date, duration, fromUnit, plural, relativeDay, toUnit, volume, weight} from '../domain/format';
+import {clean, date, dayDiff, duration, fromUnit, plural, relativeDay, toUnit, volume, weight} from '../domain/format';
 import {strokes, suspects} from '../domain/analytics';
 import {identity, metricOf} from '../domain/session';
 import {asRoutine, correctWorkout, lasted, routineFromWorkout, saveRoutine, summarize, workoutProblem} from '../domain/training';
@@ -13,13 +13,13 @@ import {confirm, menu, toast} from '../ui/overlay';
 import {Strokes} from '../ui/strokes';
 import {Pane} from '../ui/shell';
 import {back, go} from '../ui/router';
-import {attempt, justFinished, kindLetter, removeWorkout, resultText, setLabel, start, unitFor} from './shared';
+import {attempt, fromTime, justFinished, kindLetter, removeWorkout, resultText, setLabel, start, timeUnit, toTime, unitFor} from './shared';
 import {draftFrom} from './edit';
 
 function UpdatePlan({w}: {w: Workout}) {
-  const r = find.routine(w.routine_id), plan = useMemo(() => r ? routineFromWorkout(r, w) : null, [r, w]);
-  if (!r || !plan || !plan.changed) return null;
-  return <section class="card callout" aria-labelledby="plan-title"><div><h2 id="plan-title">Plan next time with this</h2><p class="meta">Update {plural(plan.changed, 'target')} in {clean(r.title)} to what you did today.</p></div>
+  const r = find.routine(w.routine_id), plan = useMemo(() => r ? routineFromWorkout(r, w) : null, [r, w]), t = Date.parse(w.start_time), all = data.value.workouts;
+  if (!r || !plan || !plan.changed || all.some(x => x.routine_id === r.id && Date.parse(x.start_time) > t) || suspects(all).some(x => x.workout.id === w.id)) return null; // only the latest session, and never a likely typo, is worth planning from
+  return <section class="card callout" aria-labelledby="plan-title"><div><h2 id="plan-title">Plan next time with this</h2><p class="meta">Update {plural(plan.changed, 'target')} in {clean(r.title)} to what you did {dayDiff(Date.now(), t) ? `on ${date(t)}` : 'today'}.</p></div>
     <button type="button" class="btn secondary" onClick={async () => { if (await attempt(() => commit(d => saveRoutine(d, plan.routine, r)))) toast(`${clean(r.title)} updated`, {action: 'Undo', run: () => void attempt(() => commit(d => { const i = d.routines.findIndex(x => x.id === r.id); if (i >= 0) d.routines[i] = r; return d; }))}); }}>Update routine</button></section>;
 }
 
@@ -55,13 +55,13 @@ export function FixWorkout({id}: {id: string}) {
   const close = async () => { if (!changed || await confirm({title: 'Discard your changes?', body: 'The workout stays as it was recorded.', action: 'Discard', danger: true, cancel: 'Keep editing'})) back('workout', id); };
   const save = async () => { const problem = workoutProblem(draft); if (problem) { toast(problem, {tone: 'error'}); return; } try { await commit(d => correctWorkout(d, base, draft)); back('workout', id); toast('Workout corrected'); } catch (e) { toast(messageOf(e), {tone: 'error'}); } };
   const set = (i: number, j: number, f: (t: TrainingSet) => void) => edit(w => f(w.exercises[i].sets[j]));
-  const cell = (e: Exercise, i: number, t: TrainingSet, j: number) => { const m = metricOf({...e, sets: [t]}), n = `Set ${j + 1}`; return m === 'duration' ? <NumberInput whole value={t.duration_seconds ?? null} label={`${n} seconds`} placeholder="—" onCommit={v => set(i, j, x => { x.duration_seconds = v; })} /> : m === 'distance' ? <NumberInput value={t.distance_meters ?? null} label={`${n} metres`} placeholder="—" onCommit={v => set(i, j, x => { x.distance_meters = v; })} /> : <NumberInput whole value={t.reps ?? null} label={`${n} reps`} placeholder="—" onCommit={v => set(i, j, x => { x.reps = v; })} />; };
+  const cell = (e: Exercise, i: number, t: TrainingSet, j: number) => { const m = num(t.reps) ? 'reps' : metricOf(base.exercises[i] ?? e), n = `Set ${j + 1}`; return m === 'duration' ? <NumberInput whole={timeUnit(e).whole} value={toTime(e, t.duration_seconds)} label={`${n} ${timeUnit(e).unit}`} placeholder="—" onCommit={v => set(i, j, x => { x.duration_seconds = fromTime(e, v); })} /> : m === 'distance' ? <NumberInput value={t.distance_meters ?? null} label={`${n} metres`} placeholder="—" onCommit={v => set(i, j, x => { x.distance_meters = v; })} /> : <NumberInput whole value={t.reps ?? null} label={`${n} reps`} placeholder="—" onCommit={v => set(i, j, x => { x.reps = v; })} />; };
   return <Pane id={'fix-' + id} title="Correct workout" class="editing" actions={<><button type="button" class="btn sm secondary" onClick={close}>{changed ? 'Discard' : 'Close'}</button><button type="button" class="btn sm primary" disabled={!changed} onClick={save}>Save</button></>}>
     <div class="grid two"><div class="stack form-side"><div class="field"><label for="fix-name">Name</label><input id="fix-name" type="text" maxLength={120} value={draft.title} onInput={e => { const v = e.currentTarget.value; edit(w => { w.title = v; }); }} /></div>
     <div class="field-pair"><div class="field"><label for="fix-start">Started</label><input id="fix-start" type="datetime-local" value={local(draft.start_time)} onChange={e => { const d = new Date(e.currentTarget.value); if (!Number.isNaN(+d)) setTimes(d.toISOString(), lasted(draft)); }} /></div>
       <div class="field"><label>Minutes</label><NumberInput whole allowEmpty={false} value={minutes} label="Duration in minutes" onCommit={v => setTimes(draft.start_time, (v ?? 0) * 60000)} /></div></div></div>
     <div class="stack">{draft.exercises.map((e, i) => { const u = unitFor(e); return <section key={i} class="card edit-exercise" aria-label={clean(e.title)}><header><Thumb exercise={e} size={48} /><span class="row-text"><strong>{clean(e.title)}</strong><small>{plural(e.sets.length, 'set')}</small></span></header>
-      {e.sets.length > 0 && <div class="edit-head" data-mode="reps" aria-hidden="true"><span>Set</span><span>{u}</span><span>{metricOf(e) === 'duration' ? 'Seconds' : metricOf(e) === 'distance' ? 'Metres' : 'Reps'}</span><span /></div>}
+      {e.sets.length > 0 && <div class="edit-head" data-mode="reps" aria-hidden="true"><span>Set</span><span>{u}</span><span>{{reps: 'Reps', duration: timeUnit(e).head, distance: 'Metres'}[metricOf(base.exercises[i] ?? e)]}</span><span /></div>}
       {e.sets.map((t, j) => <div key={j} class="edit-set" data-mode="reps" data-odd={num(t.weight_kg) && odd.has(t.weight_kg) || undefined}><span class="set-kind" data-kind={kindLetter[t.type ?? ''] ? t.type : undefined}>{setLabel(e.sets, j)}</span><NumberInput value={num(t.weight_kg) ? toUnit(t.weight_kg, u) : null} label={`Set ${j + 1} weight in ${u}`} placeholder="—" onCommit={v => set(i, j, x => { x.weight_kg = v === null ? null : fromUnit(v, u); })} />{cell(e, i, t, j)}
         <button type="button" class="round sm" aria-label={`Remove set ${j + 1}`} onClick={() => { const was = draft; edit(w => { w.exercises[i].sets.splice(j, 1); }); toast('Set removed', {action: 'Undo', run: () => setDraft(was)}); }}><Icon name="minus" size={18} /></button></div>)}
       <button type="button" class="add-set" onClick={() => edit(w => { const x = w.exercises[i].sets, p = x.at(-1); x.push({...(p ? copy(p) : {type: 'normal', weight_kg: null, reps: null}), index: x.length}); })}><Icon name="plus" size={18} />Add set</button></section>; })}</div></div>

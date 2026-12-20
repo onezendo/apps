@@ -9,7 +9,7 @@ import {KEYS, StoreError, keptLog, load, replaceLog, revertLog, transact} from '
 import {choose, entryIdFor, groupArt, groupOf, known, pictureFor, search, toEntry} from '../../src/domain/library';
 import {daysOf, expectedLength, plannedOn, today, upcoming} from '../../src/domain/schedule';
 import {asRoutine, byWeek, changeRoutine, correctWorkout, deleteWorkout, lasted, restore, routineFromWorkout, saveRoutine} from '../../src/domain/training';
-import {counts, elapsed, nextOpen, previousFor, restLeft, suggest, transition, validIdentity} from '../../src/domain/session';
+import {counts, elapsed, metricOf, nextOpen, previousFor, previousSet, restLeft, suggest, transition, validIdentity} from '../../src/domain/session';
 import {milestones, records, strokes, suspects, weekStreak, weekly} from '../../src/domain/analytics';
 import {hevyDate, merge, parseCsv, readHevyCsv, readHevyJson} from '../../src/data/hevy';
 import {clock, countdown, relativeDay} from '../../src/domain/format';
@@ -87,6 +87,41 @@ describe('schedule', () => {
   });
 });
 
+describe('what a set measures', () => {
+  const d = data(), plans = d.routines.flatMap(r => { const s = transition(d, {type: 'start', id: 'x', routineId: r.id}, +sat).formSession!; return s.exercises.map((e, i) => ({r, e, before: previousFor(d.workouts, s.exercises, i)})); });
+  it('counts reps for every planned exercise except the one that is held', () => {
+    // Thursday Pull came out of Hevy with a time of 0 on most sets. That used to turn five exercises into timed ones.
+    expect(plans.filter(x => x.e.sets.some(t => t.duration_seconds === 0))).not.toHaveLength(0);
+    expect([...new Set(plans.filter(x => metricOf(x.e, x.before?.exercise) !== 'reps').map(x => x.e.title))]).toEqual(['Dead Hang']);
+  });
+  it('offers something to do for every set of every routine', () => {
+    for (const {r, e, before} of plans) e.sets.forEach((t, i) => { const v = suggest(t, previousSet(e, i, before?.exercise)); expect(metricOf(e, before?.exercise) === 'reps' ? v.reps : v.duration, `${r.title}: ${e.title}`).toBeGreaterThan(0); });
+  });
+  it('compares working sets with working sets, and warm-ups with warm-ups', () => {
+    const warm = (e: {sets: {type?: string}[]}) => e.sets.every(t => t.type === 'warmup');
+    for (const {e, before} of plans) if (before) expect(warm(before.exercise), e.title).toBe(warm(e));
+    const bench = plans.find(x => x.r.title.startsWith('Saturday') && x.e.title.startsWith('Incline'))!;
+    expect(bench.before!.exercise.sets.map(t => t.weight_kg), 'not the warm-up that opened the last push day').toEqual([50, 50, 50]);
+    const mixed = {index: 0, title: 'X', sets: ['warmup', 'normal', 'normal'].map((type, index) => ({index, type}))}, last = {index: 0, title: 'X', sets: [{index: 0, type: 'normal', reps: 9}, {index: 1, type: 'normal', reps: 7}]};
+    expect([0, 1, 2].map(i => previousSet(mixed, i, last)?.reps)).toEqual([undefined, 9, 7]);
+  });
+  it('lets the person choose, and starts clean when an exercise is replaced', () => {
+    const r = d.routines.find(x => x.title.startsWith('Monday'))!, at = r.exercises.findIndex(e => e.title === 'Dead Hang');
+    let x = transition(d, {type: 'start', id: 'm', routineId: r.id}, +sat);
+    x = transition(x, {type: 'replaceExercise', id: 'm', exercise: at, title: 'Pull-Up', measure: 'reps'}, +sat);
+    expect(metricOf(x.formSession!.exercises[at])).toBe('reps'); expect(suggest(x.formSession!.exercises[at].sets[0])).toMatchObject({reps: null, duration: null});
+    x = transition(x, {type: 'setMeasure', id: 'm', exercise: at, measure: 'distance'}, +sat);
+    expect(metricOf(x.formSession!.exercises[at])).toBe('distance');
+    x = transition(x, {type: 'addExercise', id: 'm', title: 'Plank', exercise_template_id: 'repdb_plank', measure: 'duration'}, +sat);
+    expect(metricOf(x.formSession!.exercises.at(-1)!)).toBe('duration');
+  });
+  it('knows which library exercises are timed, and agrees with the log on those it already holds', () => {
+    const entries = new Map((rows as any[]).map(x => [x[0], toEntry(x)]));
+    expect(['plank', 'dead-hang', 'rowing-machine', 'burpees'].map(id => entries.get(id)?.timed)).toEqual(['s', 's', 'min', '']);
+    for (const w of [...d.workouts, ...d.routines]) for (const e of w.exercises) { const id = entryIdFor(e), known = id && entries.get(id); if (known) expect(!!known.timed, e.title).toBe(metricOf(e) === 'duration'); }
+  });
+});
+
 describe('routines and workouts', () => {
   it('creates, edits, refuses stale edits, duplicates without copying the plan', () => {
     let d = data(); const draft: Routine = {id: 'r1', title: ' Arms 💪 ', exercises: [{index: 4, title: 'Curl', sets: [{index: 9, weight_kg: 10, reps: 8}]}]};
@@ -116,6 +151,16 @@ describe('routines and workouts', () => {
     expect(out.changed).toBe(1);
     expect(out.routine.exercises[0].sets).toMatchObject([{weight_kg: 20}, {weight_kg: 55, reps: null, rep_range: {start: 8, end: 12}}]);
     expect(isDataset({workouts: [], routines: [asRoutine(w, 'n', 90)]})).toBe(true);
+  });
+  it('updates the working sets even when the warm-up block was skipped', () => {
+    const press = (type: string, kg: number, reps: number | null) => ({index: 0, title: 'Press', sets: [{index: 0, type, weight_kg: kg, reps}]});
+    const r: Routine = {id: 'r', title: 'R', exercises: [press('warmup', 20, 10), press('normal', 50, 8)]}, w = {id: 'w', title: 'R', start_time: sat.toISOString(), end_time: sat.toISOString(), exercises: [press('normal', 55, 8)]};
+    expect(routineFromWorkout(r, w)).toMatchObject({changed: 1, routine: {exercises: [{sets: [{weight_kg: 20}]}, {sets: [{weight_kg: 55}]}]}});
+  });
+  it('ignores the zero times and distances that exports write for sets nobody timed', () => {
+    const r: Routine = {id: 'r', title: 'R', exercises: [{index: 0, title: 'Row', sets: [{index: 0, weight_kg: 45, reps: 10}]}]}, w = {id: 'w', title: 'R', start_time: sat.toISOString(), end_time: sat.toISOString(), exercises: [{index: 0, title: 'Row', sets: [{index: 0, weight_kg: 45, reps: 10, duration_seconds: 0, distance_meters: 0}]}]};
+    expect(routineFromWorkout(r, w).changed).toBe(0);
+    expect(asRoutine(w, 'n', 90).exercises[0].sets[0]).toEqual({index: 0, type: 'normal', weight_kg: 45, reps: 10});
   });
   it('groups history into Monday-first weeks', () => {
     const weeks = byWeek(data().workouts, new Date(2026, 10, 29));

@@ -3,7 +3,7 @@ import {signal} from '@preact/signals';
 import {useEffect, useRef} from 'preact/hooks';
 import {commit, find, messageOf, newId} from '../data/store';
 import {prefs, type Unit} from '../data/prefs';
-import {copy, num, same, type Exercise, type Routine, type TrainingSet} from '../data/types';
+import {copy, num, same, some, type Exercise, type Routine, type TrainingSet} from '../data/types';
 import {clean, fromUnit, plural, restLabel, toUnit} from '../domain/format';
 import {metricOf, type Pick as Picked} from '../domain/session';
 import {dayLetters, dayNames, daysOf, weekOrder} from '../domain/schedule';
@@ -16,7 +16,7 @@ import {Pane} from '../ui/shell';
 import {back, go} from '../ui/router';
 import {pickExercises} from './exercises';
 import {chooseRest} from './session';
-import {kindLetter, kindName, setLabel} from './shared';
+import {fromTime, kindLetter, kindName, measureFor, planned, setLabel, timeUnit, toTime} from './shared';
 
 interface Draft { id: string; original: Routine | null; routine: Routine }
 const KEY = 'form.draft.v1';
@@ -40,9 +40,10 @@ function setMode(e: Exercise, to: Mode): void {
     const reps = num(t.reps) ? t.reps : num(t.rep_range?.end) ? t.rep_range!.end : num(t.rep_range?.start) ? t.rep_range!.start : null;
     if (to === 'range') { t.rep_range = {start: t.rep_range?.start ?? reps ?? 8, end: t.rep_range?.end ?? (reps !== null ? Math.max(reps, (t.rep_range?.start ?? reps)) : 12)}; t.reps = null; t.duration_seconds = null; t.distance_meters = null; }
     if (to === 'reps') { t.reps = reps; t.rep_range = null; t.duration_seconds = null; t.distance_meters = null; }
-    if (to === 'duration') { t.duration_seconds = num(t.duration_seconds) && t.duration_seconds ? t.duration_seconds : 30; t.reps = null; t.rep_range = null; t.distance_meters = null; }
-    if (to === 'distance') { t.distance_meters = num(t.distance_meters) && t.distance_meters ? t.distance_meters : 500; t.reps = null; t.rep_range = null; t.duration_seconds = null; }
+    if (to === 'duration') { t.duration_seconds = some(t.duration_seconds) ? t.duration_seconds : timeUnit(e).factor === 60 ? 600 : 30; t.reps = null; t.rep_range = null; t.distance_meters = null; }
+    if (to === 'distance') { t.distance_meters = some(t.distance_meters) ? t.distance_meters : 500; t.reps = null; t.rep_range = null; t.duration_seconds = null; }
   }
+  if (to === 'duration' || to === 'distance') e.measure = to; else delete e.measure;
   e.rep_mode = to === 'range' ? 'range' : 'single';
 }
 
@@ -65,14 +66,14 @@ export function EditRoutine({id}: {id: string}) {
     try { await commit(x => saveRoutine(x, r, d.original)); write(null); fallback.current = null; if (d.original) back('routine', r.id); else go('routine', r.id, true); toast(d.original ? 'Routine saved' : 'Routine created'); }
     catch (e) { toast(messageOf(e), {tone: 'error'}); }
   };
-  const add = async () => { const picks = await pickExercises('Add exercises', true); if (!picks.length) return; change(x => { for (const p of picks) x.exercises.push({index: x.exercises.length, ...p, notes: null, rest_seconds: prefs.value.restSeconds, rep_mode: 'range', sets: newSets().map(t => ({...t, rep_range: {start: 8, end: 12}}))}); }); requestAnimationFrame(() => list.current?.children[r.exercises.length]?.scrollIntoView({block: 'start', behavior: 'smooth'})); };
+  const add = async () => { const picks = await pickExercises('Add exercises', true); if (!picks.length) return; change(x => { for (const p of picks) x.exercises.push(planned(p, x.exercises.length)); }); requestAnimationFrame(() => list.current?.children[r.exercises.length]?.scrollIntoView({block: 'start', behavior: 'smooth'})); };
   const days = daysOf(r), toggleDay = (w: number) => change(x => { const on = daysOf(x); x.schedule_days = on.includes(w) ? on.filter(y => y !== w) : [...on, w].sort(); });
   const more = (ev: Event, e: Exercise, i: number) => { const mode = modeOf(e), unit = unitOf(e); void menu(ev, clean(e.title), [
     {label: `Rest ${restLabel(e.rest_seconds)}`, icon: 'timer', run: async () => { const n = await chooseRest(e.rest_seconds); if (n !== undefined) ex(i, x => { x.rest_seconds = n; }); }},
     ...(['reps', 'range', 'duration', 'distance'] as const).map(m => ({label: `Target ${modeName[m].toLowerCase()}`, icon: m === 'duration' ? 'clock' as const : m === 'distance' ? 'ruler' as const : 'target' as const, checked: mode === m, run: () => ex(i, x => setMode(x, m))})),
     {label: `Weights in ${unit === 'kg' ? 'lb' : 'kg'}`, icon: 'scale', run: () => ex(i, x => { x.weight_unit = unit === 'kg' ? 'lb' : 'kg'; })},
     {label: e.notes == null ? 'Add a note' : 'Remove the note', icon: 'notebook-pen', run: () => ex(i, x => { x.notes = x.notes == null ? '' : null; })},
-    {label: 'Replace', icon: 'repeat', run: async () => { const [p] = await pickExercises('Replace with', false); if (p) undoable('Exercise replaced', x => { const t: Exercise & Picked = x.exercises[i]; t.title = p.title; if (p.exercise_template_id) t.exercise_template_id = p.exercise_template_id; else delete t.exercise_template_id; }); }},
+    {label: 'Replace', icon: 'repeat', run: async () => { const [p] = await pickExercises('Replace with', false); if (p) undoable('Exercise replaced', x => { const t: Exercise & Picked = x.exercises[i], m = measureFor(p); t.title = p.title; if (p.exercise_template_id) t.exercise_template_id = p.exercise_template_id; else delete t.exercise_template_id; if (m !== metricOf(t)) setMode(t, m === 'reps' ? 'range' : m); }); }},
     {label: 'Duplicate', icon: 'copy', run: () => change(x => { x.exercises.splice(i + 1, 0, copy(x.exercises[i])); })},
     {label: 'Move up', icon: 'arrow-up', disabled: i === 0, run: () => change(x => { x.exercises.splice(i - 1, 0, ...x.exercises.splice(i, 1)); })}, {label: 'Move down', icon: 'arrow-down', disabled: i === r.exercises.length - 1, run: () => change(x => { x.exercises.splice(i + 1, 0, ...x.exercises.splice(i, 1)); })},
     {label: 'Remove', icon: 'trash-2', danger: true, run: () => undoable(`${clean(e.title)} removed`, x => { x.exercises.splice(i, 1); })}]); };
@@ -86,14 +87,14 @@ export function EditRoutine({id}: {id: string}) {
     <div class="stack" ref={list}>{r.exercises.map((e, i) => { const mode = modeOf(e), unit = unitOf(e); return <section key={i} class="card edit-exercise" aria-label={clean(e.title)}>
       <header><Thumb exercise={e} size={48} /><span class="row-text"><strong>{clean(e.title)}</strong><small>Rest {restLabel(e.rest_seconds)}{e.weight_unit && e.weight_unit !== 'default' && e.weight_unit !== prefs.value.unit ? ` · in ${e.weight_unit}` : ''}</small></span><button type="button" class="round" aria-label={`More for ${clean(e.title)}`} aria-haspopup="menu" onClick={ev => more(ev, e, i)}><Icon name="ellipsis" /></button></header>
       {e.notes != null && <textarea class="small" rows={2} maxLength={1000} value={e.notes} aria-label={`Note for ${clean(e.title)}`} placeholder="A note you’ll see while training" onInput={ev => { const v = ev.currentTarget.value; ex(i, x => { x.notes = v; }); }} />}
-      {e.sets.length > 0 && <div class="edit-head" data-mode={mode} aria-hidden="true"><span>Set</span><span>{unit}</span><span>{mode === 'range' ? 'Rep range' : mode === 'reps' ? 'Reps' : mode === 'duration' ? 'Seconds' : 'Metres'}</span><span /></div>}
+      {e.sets.length > 0 && <div class="edit-head" data-mode={mode} aria-hidden="true"><span>Set</span><span>{unit}</span><span>{mode === 'range' ? 'Rep range' : mode === 'reps' ? 'Reps' : mode === 'duration' ? timeUnit(e).head : 'Metres'}</span><span /></div>}
       {e.sets.map((t, j) => { const n = `Set ${j + 1}`, kind = t.type ?? 'normal'; return <div key={j} class="edit-set" data-mode={mode}>
         <button type="button" class="set-kind" data-kind={kindLetter[kind] ? kind : undefined} aria-haspopup="menu" aria-label={`${n}: ${kindName[kind] ?? 'set'}. Change type`} onClick={ev => menu(ev, `${n} type`, (['normal', 'warmup', 'dropset', 'failure'] as const).map(k => ({label: kindName[k], icon: 'layers' as const, checked: kind === k, run: () => set(i, j, x => { x.type = k; })})))}>{setLabel(e.sets, j)}</button>
         <NumberInput value={num(t.weight_kg) ? toUnit(t.weight_kg, unit) : null} placeholder="—" label={`${n} weight in ${unit}`} onCommit={v => set(i, j, x => { x.weight_kg = v === null ? null : fromUnit(v, unit); })} />
         {mode === 'range' ? <span class="range"><NumberInput whole value={t.rep_range?.start ?? null} placeholder="—" label={`${n} lowest reps`} onCommit={v => set(i, j, x => { x.rep_range = {start: v, end: x.rep_range?.end ?? null}; x.reps = null; })} /><i>–</i><NumberInput whole value={t.rep_range?.end ?? null} placeholder="—" label={`${n} highest reps`} onCommit={v => set(i, j, x => { x.rep_range = {start: x.rep_range?.start ?? null, end: v}; x.reps = null; })} /></span>
           : mode === 'reps' ? <NumberInput whole value={t.reps ?? null} placeholder="—" label={`${n} reps`} onCommit={v => set(i, j, x => { x.reps = v; })} />
-            : mode === 'duration' ? <NumberInput whole value={t.duration_seconds ?? null} placeholder="—" label={`${n} seconds`} onCommit={v => set(i, j, x => { x.duration_seconds = v ?? 0; })} />
-              : <NumberInput value={t.distance_meters ?? null} placeholder="—" label={`${n} metres`} onCommit={v => set(i, j, x => { x.distance_meters = v ?? 0; })} />}
+            : mode === 'duration' ? <NumberInput whole={timeUnit(e).whole} value={some(t.duration_seconds) ? toTime(e, t.duration_seconds) : null} placeholder="—" label={`${n} ${timeUnit(e).unit}`} onCommit={v => ex(i, x => { x.measure = 'duration'; x.sets[j].duration_seconds = fromTime(x, v); })} />
+              : <NumberInput value={some(t.distance_meters) ? t.distance_meters : null} placeholder="—" label={`${n} metres`} onCommit={v => ex(i, x => { x.measure = 'distance'; x.sets[j].distance_meters = v; })} />}
         <button type="button" class="round sm" aria-label={`Remove ${n.toLowerCase()}`} onClick={() => undoable('Set removed', x => { x.exercises[i].sets.splice(j, 1); })}><Icon name="minus" size={18} /></button></div>; })}
       <button type="button" class="add-set" onClick={() => ex(i, x => { const p = x.sets.at(-1); x.sets.push(p ? {...copy(p), index: x.sets.length, type: p.type === 'warmup' ? 'normal' : p.type} : newSets(1)[0]); })}><Icon name="plus" size={18} />Add set</button></section>; })}</div>
     {!r.exercises.length && <Empty icon="dumbbell" title="No exercises yet" text="Choose a few at once. Sets, weights and rest can be adjusted right here." />}

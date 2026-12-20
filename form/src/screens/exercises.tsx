@@ -17,7 +17,7 @@ import {Pane} from '../ui/shell';
 import {menu, sheet, toast} from '../ui/overlay';
 import {go, route} from '../ui/router';
 import {Sections, type Section} from './workouts';
-import {attempt, resultText, secondsText, unitFor} from './shared';
+import {attempt, planned, resultText, secondsText, unitFor} from './shared';
 
 interface Mine { key: string; title: string; exercise: Pick<Exercise, 'title' | 'exercise_template_id'>; sessions: number; last: number; group: string; text: string }
 /** Exercises this person has done or planned, most used first. Works without the library. */
@@ -81,7 +81,7 @@ async function addTo(ref: Choice): Promise<void> {
   if (!list.length) { toast('Create a routine first', {action: 'New routine', run: () => go('edit', 'new')}); return; }
   const id = await sheet<string>('Add to a routine', close => <div class="rows">{list.map(r => <Row key={r.id} label={clean(r.title)} detail={plural(r.exercises.length, 'exercise')} onClick={() => close(r.id)} />)}</div>), r = find.routine(id);
   if (!r) return;
-  const next = {...r, exercises: [...r.exercises, {index: r.exercises.length, ...ref, notes: null, rest_seconds: prefs.value.restSeconds, sets: Array.from({length: 3}, (_, index) => ({index, type: 'normal', weight_kg: null, reps: null}))}]};
+  const next = {...r, exercises: [...r.exercises, planned(ref, r.exercises.length)]};
   if (await attempt(() => commit(d => saveRoutine(d, next, r)))) toast(`Added to ${clean(r.title)}`, {action: 'Undo', run: () => { const now = find.routine(r.id); if (now) void attempt(() => commit(d => { const i = d.routines.findIndex(x => x.id === r.id); d.routines[i] = r; return d; })); }});
 }
 
@@ -110,7 +110,7 @@ export function ExerciseDetail({id, primary = true, parent}: {id: string; primar
   return <Pane id={'exercise-' + id} title={name} large primary={primary} back={up} actions={actions}>
     <Figure exercise={ref} class="hero-figure" />
     <div class="title-block"><h2 class="large">{name}</h2><p class="meta">{[group === 'Other' ? 'Custom exercise' : group, entry && equipmentName(entry.equipment), entry && title(entry.level)].filter(Boolean).join(' · ')}</p></div>
-    {rec && <dl class="stats three"><Stat label="Sessions" value={String(rec.sessions)} />{rec.weight ? <Stat label="Heaviest" value={w(rec.weight.value)} unit={`${unit} × ${rec.weight.set.reps}`} /> : rec.time ? <Stat label="Longest" value={secondsText(rec.time.value)} /> : <Stat label="Most reps" value={String(rec.reps?.value ?? '—')} />}{rec.oneRepMax ? <Stat label="Est. 1RM" value={w(rec.oneRepMax.value)} unit={unit} /> : <Stat label="Sets" value={whole(rec.sets)} />}</dl>}
+    {rec && <dl class="stats three"><Stat label="Sessions" value={String(rec.sessions)} />{rec.weight ? <Stat label="Heaviest" value={w(rec.weight.value)} unit={`${unit} × ${rec.weight.set.reps}`} /> : rec.time ? <Stat label="Longest" value={secondsText(rec.time.value)} /> : rec.distance ? <Stat label="Farthest" value={whole(rec.distance.value)} unit="m" /> : <Stat label="Most reps" value={String(rec.reps?.value ?? '—')} />}{rec.oneRepMax ? <Stat label="Est. 1RM" value={w(rec.oneRepMax.value)} unit={unit} /> : <Stat label="Sets" value={whole(rec.sets)} />}</dl>}
     {est.length > 1 && <Trend points={est.map(x => ({time: Date.parse(x.workout.start_time), value: x.best!, set: x.top ? resultText(x.top, unit) : ''}))} />}
     {all.length > 0 && <section aria-labelledby="sessions-title"><h2 id="sessions-title" class="section-title">Sessions</h2><div class="card list">{all.slice(0, 5).map(x => <button key={x.workout.id} type="button" class="row" onClick={() => go('workout', x.workout.id)}><span class="row-text"><span>{date(Date.parse(x.workout.start_time), 'day')}</span><small>{clean(x.workout.title)}</small></span><span class="row-value">{x.top ? resultText(x.top, unit) : plural(x.sets.length, 'set')}</span><Icon name="chevron-right" size={18} class="row-go" /></button>)}</div></section>}
     {entry && <section aria-labelledby="how-title"><h2 id="how-title" class="section-title">How to do it</h2>{info === 'error' ? <p class="quiet-note">The instructions didn’t load. They’ll be here when you’re back online.</p> : !info ? <Skeleton rows={4} /> : <div class="card prose-card"><p>{info.about}</p><ol class="steps">{info.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>{info.tips.length > 0 && <><h3>Keep in mind</h3><ul class="tips">{info.tips.map((t, i) => <li key={i}>{t}</li>)}</ul></>}</div>}</section>}

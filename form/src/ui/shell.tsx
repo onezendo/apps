@@ -48,7 +48,7 @@ export function Pane({title, children, actions, back: up, primary = true, large,
     seen.current = true;
   }, [id]);
   useEffect(() => { if (primary) document.title = `${title} · FORM`; }, [title, primary]);
-  const onScroll = () => { const y = scroller.current!.scrollTop, now = level(y); places.set(id, y); if (now !== away) setAway(now); };
+  const onScroll = () => { if (!scroller.current) return; /* the last event can arrive after the screen has gone */ const y = scroller.current.scrollTop, now = level(y); places.set(id, y); if (now !== away) setAway(now); };
   return <section class={'pane' + (c ? ' ' + c : '')} data-primary={primary || undefined} data-large={large || undefined} data-move={movement.value} aria-label={label ?? title} aria-busy={busy}>
     <header class="bar" data-away={away || undefined}>
       {up ? <button type="button" class="round" aria-label={`Back to ${up.label}`} onClick={() => back(up.page, up.id)}><Icon name="chevron-left" size={22} /></button> : primary && <span class="signature" aria-hidden="true" />}

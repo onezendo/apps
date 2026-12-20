@@ -2,11 +2,12 @@
 import {signal} from '@preact/signals';
 import {act, commit, data, find, messageOf, newId, session} from '../data/store';
 import {prefs, type Unit} from '../data/prefs';
-import {num, type Exercise, type Routine, type TrainingSet, type Workout} from '../data/types';
+import {num, some, type Exercise, type Metric, type Routine, type TrainingSet, type Workout} from '../data/types';
 import {clean, date, duration, plural, relativeDay, restLabel, toUnit, volume} from '../domain/format';
-import {groupOf} from '../domain/library';
+import {groupOf, timedIn} from '../domain/library';
 import {routineMuscles, strokes} from '../domain/analytics';
 import {dayNames, daysOf, weekOrder} from '../domain/schedule';
+import {identity, metricOf, type Pick as Picked} from '../domain/session';
 import {changeRoutine, deleteWorkout, restore, summarize, type RoutineOp} from '../domain/training';
 import {go} from '../ui/router';
 import {Icon} from '../ui/icon';
@@ -28,11 +29,11 @@ export const setLabel = (sets: TrainingSet[], i: number): string => kindLetter[s
 
 export function resultText(s: TrainingSet, unit: Unit): string {
   const load = num(s.weight_kg) && s.weight_kg > 0 ? `${toUnit(s.weight_kg, unit)} ${unit}` : '';
-  const did = num(s.reps) ? (load ? `× ${s.reps}` : plural(s.reps, 'rep')) : num(s.duration_seconds) ? (load ? '· ' : '') + secondsText(s.duration_seconds) : num(s.distance_meters) ? (load ? '· ' : '') + `${s.distance_meters} m` : '';
+  const did = num(s.reps) ? (load ? `× ${s.reps}` : plural(s.reps, 'rep')) : some(s.duration_seconds) ? (load ? '· ' : '') + secondsText(s.duration_seconds) : some(s.distance_meters) ? (load ? '· ' : '') + `${s.distance_meters} m` : '';
   return [load, did].filter(Boolean).join(' ') || '—';
 }
 export const secondsText = (s: number): string => s < 90 ? `${Math.round(s)} s` : restLabel(s);
-const span = (v: number[]): string => { const lo = Math.min(...v), hi = Math.max(...v); return lo === hi ? String(lo) : `${lo}–${hi}`; };
+const span = (v: number[], as: (n: number) => string = String): string => { const lo = as(Math.min(...v)), hi = as(Math.max(...v)); return lo === hi ? lo : `${lo}–${hi}`; };
 
 /** "3 × 8–12 · 50 kg" */
 export function planText(e: Exercise): string {
@@ -40,11 +41,27 @@ export function planText(e: Exercise): string {
   if (!pool.length) return 'No sets yet';
   const lo = pool.map(s => num(s.rep_range?.start) ? s.rep_range!.start! : num(s.reps) ? s.reps : null).filter((x): x is number => x !== null);
   const hi = pool.map(s => num(s.rep_range?.end) ? s.rep_range!.end! : num(s.reps) ? s.reps : null).filter((x): x is number => x !== null);
-  const time = pool.map(s => s.duration_seconds).filter(num), load = pool.map(s => s.weight_kg).filter((x): x is number => num(x) && x > 0).map(x => toUnit(x, unit));
-  const reps = lo.length || hi.length ? span([...lo, ...hi]) : time.length ? `${span(time)}\u00a0s` : '';
+  const time = pool.map(s => s.duration_seconds).filter(some), far = pool.map(s => s.distance_meters).filter(some), load = pool.map(s => s.weight_kg).filter((x): x is number => num(x) && x > 0).map(x => toUnit(x, unit));
+  const reps = lo.length || hi.length ? span([...lo, ...hi]) : time.length ? (Math.max(...time) < 90 ? `${span(time)}\u00a0s` : span(time, restLabel)) : far.length ? `${span(far)}\u00a0m` : '';
   const count = work.length ? `${work.length}${reps ? ` × ${reps}` : work.length === 1 ? ' set' : ' sets'}` : `${plural(warm, 'warm-up')}${reps ? ` × ${reps}` : ''}`;
   return [count, load.length ? `${span(load)}\u00a0${unit}` : '', work.length && warm ? plural(warm, 'warm-up') : ''].filter(Boolean).join(' · ');
 }
+
+/** What to record for an exercise being added: what the log already records for it, otherwise what the library says. */
+export function measureFor(c: Picked): Metric {
+  const id = identity(c), newest = [...data.value.workouts].sort((a, b) => Date.parse(b.start_time) - Date.parse(a.start_time));
+  for (const r of [...newest, ...data.value.routines]) { const e = r.exercises.find(x => identity(x) === id && x.sets.length); if (e) return metricOf(e); }
+  return timedIn(c) ? 'duration' : 'reps';
+}
+/** A new exercise in a routine: three sets of 8 to 12, or a time for holds and cardio. */
+export function planned(c: Picked, index: number): Exercise {
+  const m = measureFor(c), long = timedIn(c) === 'min', goal = m === 'duration' ? {duration_seconds: long ? 600 : 30} : m === 'distance' ? {distance_meters: 500} : {rep_range: {start: 8, end: 12}};
+  return {index, ...c, notes: null, rest_seconds: prefs.value.restSeconds, rep_mode: m === 'reps' ? 'range' : 'single', sets: Array.from({length: m !== 'reps' && long ? 1 : 3}, (_, i) => ({index: i, type: 'normal', weight_kg: null, reps: null, ...goal}))};
+}
+/** Minutes for steady cardio, seconds for everything else. Stored in seconds either way. */
+export const timeUnit = (e: Picked) => timedIn(e) === 'min' ? {unit: 'minutes', head: 'Minutes', factor: 60, step: 1, whole: false} : {unit: 'seconds', head: 'Seconds', factor: 1, step: 5, whole: true};
+export const toTime = (e: Picked, seconds?: number | null): number | null => num(seconds) ? Math.round(100 * seconds / timeUnit(e).factor) / 100 : null;
+export const fromTime = (e: Picked, v: number | null): number | null => v === null ? null : Math.round(v * timeUnit(e).factor);
 
 export const muscleLine = (r: {exercises: Exercise[]}): string => routineMuscles(r, groupOf).slice(0, 4).join(', ');
 export function dayLine(r: Routine): string {

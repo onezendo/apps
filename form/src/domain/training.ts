@@ -1,8 +1,8 @@
 // Routines and recorded workouts: summaries and the changes people can make to them. All pure; callers store the result.
-import {copy, num, same, type Dataset, type Exercise, type Routine, type TrainingSet, type Workout} from '../data/types';
+import {copy, num, same, some, type Dataset, type Exercise, type Routine, type TrainingSet, type Workout} from '../data/types';
 import {StoreError} from '../data/storage';
 import {clean, startOfWeek, date, addDays} from './format';
-import {identity} from './session';
+import {alike, identity} from './session';
 
 const stale = (what: string): never => { throw new StoreError('stale', `This ${what} changed in another window. Open it again to see the latest.`); };
 const invalid = (message: string): never => { throw new StoreError('invalid', message); };
@@ -74,7 +74,7 @@ export function routineFromWorkout(routine: Routine, w: Workout): {routine: Rout
   const next = copy(routine), used = new Set<Exercise>();
   let changed = 0;
   for (const e of next.exercises) {
-    const done = w.exercises.find(x => !used.has(x) && identity(x) === identity(e));
+    const done = w.exercises.find(x => !used.has(x) && identity(x) === identity(e) && alike(x, e));
     if (!done) continue;
     used.add(done);
     const range = e.rep_mode === 'range' || (e.rep_mode !== 'single' && e.sets.some(t => t.rep_range?.start != null));
@@ -86,8 +86,8 @@ export function routineFromWorkout(routine: Routine, w: Workout): {routine: Rout
       const before = JSON.stringify(t);
       if (num(hit.weight_kg)) t.weight_kg = hit.weight_kg;
       if (!range && num(hit.reps)) t.reps = hit.reps;
-      if (num(hit.duration_seconds)) t.duration_seconds = hit.duration_seconds;
-      if (num(hit.distance_meters)) t.distance_meters = hit.distance_meters;
+      if (some(hit.duration_seconds)) t.duration_seconds = hit.duration_seconds;
+      if (some(hit.distance_meters)) t.distance_meters = hit.distance_meters;
       if (JSON.stringify(t) !== before) changed++;
     }
   }
@@ -177,6 +177,6 @@ export function asRoutine(w: Workout, id: string, rest: number): Routine {
     index, title: e.title, notes: e.notes ?? null, ...(e.exercise_template_id ? {exercise_template_id: e.exercise_template_id} : {}), superset_id: e.superset_id ?? null,
     rest_seconds: num(e.rest_seconds) ? e.rest_seconds : rest,
     sets: e.sets.map((t, i) => ({index: i, type: t.type || 'normal', weight_kg: num(t.weight_kg) ? t.weight_kg : null, reps: num(t.reps) ? t.reps : null,
-      ...(num(t.duration_seconds) ? {duration_seconds: t.duration_seconds} : {}), ...(num(t.distance_meters) ? {distance_meters: t.distance_meters} : {})}))
+      ...(some(t.duration_seconds) ? {duration_seconds: t.duration_seconds} : {}), ...(some(t.distance_meters) ? {distance_meters: t.distance_meters} : {})}))
   }))};
 }

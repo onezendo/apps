@@ -86,11 +86,11 @@ section > .section-title { padding-top: 12px; margin-bottom: 8px; }
 .figure .pose[data-on] { opacity: 1; }
 .figure .pose img, .figure .pose .sprite { height: 100%; width: auto; aspect-ratio: 1; object-fit: contain; }
 .figure .provider { height: 100%; width: auto; border-radius: var(--r-tile); }
-.figure .art { width: auto; height: 62%; }
-.figure-note { max-width: 28ch; text-align: center; text-wrap: balance; }
+.figure .art { width: auto; height: 62%; min-height: 0; }
+.figure-note { max-width: 44ch; text-align: center; text-wrap: balance; }
 .figure-toggle { position: absolute; right: 0; bottom: 0; display: grid; place-items: center; width: 44px; height: 44px; color: var(--muted); border-radius: 50%; }
 .muscle-art { flex: none; display: grid; place-items: center; width: var(--thumb); height: var(--thumb); color: var(--muted); }
-.hero-figure { aspect-ratio: auto; height: clamp(180px, 34vh, 320px); }
+.hero-figure { aspect-ratio: auto; height: clamp(180px, 34vh, 320px); } .hero-figure[data-kind=muscle] { height: clamp(150px, 26vh, 220px); } .hero-figure[data-kind=none] { height: 112px; } /* nothing to see, so nothing to scroll past */
 
 /* ---------- Rows ---------- */
 .row, .exercise-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 9px 16px; position: relative; transition: background var(--fast); font: var(--t-text); }

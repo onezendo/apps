@@ -10,8 +10,10 @@ import type {Pick as Choice} from './session';
 
 export interface Entry {
   id: string; name: string; equipment: string; primary: string[]; secondary: string[]; poses: number;
-  category: string; level: string; mechanic: string; group: string; text: string;
+  category: string; level: string; mechanic: string; timed: Timed; group: string; text: string;
 }
+/** Holds and carries are timed in seconds, steady cardio in minutes. Everything else is counted. */
+export type Timed = '' | 's' | 'min';
 export interface Details { about: string; steps: string[]; tips: string[] }
 interface Known { title: string; group: string; image?: string; provider?: string; art?: string }
 type Ref = {title: string; exercise_template_id?: string};
@@ -42,10 +44,10 @@ export const equipmentKind = (e: string): string => /machine|pec_deck|leg_press|
   : /band$/.test(e) ? 'Bands' : ['dumbbell', 'barbell', 'kettlebell', 'cable', 'bodyweight', 'ez_bar', 'smith_machine', 'pull_up_bar'].includes(e) ? equipmentName(e) : 'Other equipment';
 export const equipmentKinds = ['Barbell', 'Dumbbell', 'Cable', 'Machine', 'Smith machine', 'EZ bar', 'Kettlebell', 'Bodyweight', 'Pull-up bar', 'Bands', 'Other equipment'];
 
-type Row = [string, string, string, string[], string[], number, string, string, string];
+type Row = [string, string, string, string[], string[], number, string, string, string, Timed];
 export const toEntry = (r: Row): Entry => {
-  const [id, name, equipment, primary, secondary, poses, category, level, mechanic] = r, mine = local.get(id);
-  return {id, name, equipment, primary, secondary, poses, category, level, mechanic, group: mine ? known[mine].group : groups[primary[0]] ?? 'Other',
+  const [id, name, equipment, primary, secondary, poses, category, level, mechanic, timed] = r, mine = local.get(id);
+  return {id, name, equipment, primary, secondary, poses, category, level, mechanic, timed, group: mine ? known[mine].group : groups[primary[0]] ?? 'Other',
     text: [name, mine ? known[mine].title : '', equipmentName(equipment), equipmentKind(equipment), ...primary.flatMap(m => [words(m), muscleName(m)]), groups[primary[0]] ?? ''].join(' ').toLowerCase()};
 };
 
@@ -79,6 +81,8 @@ export const entryIdFor = (e: Ref): string | null => slug(e) ?? known[e.exercise
 export function groupOf(e: Ref): string {
   return known[e.exercise_template_id ?? '']?.group ?? catalog.value.get(entryIdFor(e) ?? '')?.group ?? 'Other';
 }
+
+export const timedIn = (e: Ref): Timed => catalog.value.get(entryIdFor(e) ?? '')?.timed ?? '';
 
 export type Picture = {kind: 'library'; id: string; poses: number} | {kind: 'provider'; url: string; art?: string} | {kind: 'muscle'; art: string} | {kind: 'none'};
 const provider = (id: string) => `https://static.exercisedb.dev/media/${id}.gif`;

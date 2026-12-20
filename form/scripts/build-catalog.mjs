@@ -14,6 +14,13 @@ const rows = JSON.parse(readFileSync(join(src, 'exercises.json'), 'utf8')).exerc
 // Illustrations that were checked by eye and do not show the named movement. Shown with muscle artwork instead.
 const withheld = JSON.parse(readFileSync(join(root, 'assets/withheld.json'), 'utf8'));
 
+// How long instead of how many. Holds and carries are timed in seconds, steady cardio in minutes. The library marks holds;
+// of its cardio, these three are usually counted.
+const counted = new Set(['burpees', 'jumping-jacks', 'mountain-climbers']);
+const intervals = new Set(['battle-ropes', 'battle-rope-double-slam', 'heel-flicks', 'high-knees']);
+const timed = r => r.force_type === 'static' ? 's' : r.category !== 'cardio' || counted.has(r.id) ? '' : intervals.has(r.id) ? 's' : 'min';
+for (const id of [...counted, ...intervals]) if (rows.find(r => r.id === id)?.category !== 'cardio') throw Error('Not a cardio exercise in this library: ' + id);
+
 const out = join(root, 'src/data/catalog');
 mkdirSync(out, {recursive: true});
 const index = [], details = {};
@@ -23,9 +30,9 @@ for (const r of [...rows].sort((a, b) => a.name_en.localeCompare(b.name_en))) {
     const file = join(root, 'public/exercises/full', `${r.id}-${s}.webp`);
     if (!existsSync(file)) throw Error('Missing image for ' + r.id);
   }
-  // [id, name, equipment, primary muscles, secondary muscles, poses, category, level, mechanic]
+  // [id, name, equipment, primary muscles, secondary muscles, poses, category, level, mechanic, timed]
   index.push([r.id, r.name_en, r.equipment ?? 'bodyweight', r.primary_muscles ?? [], r.secondary_muscles ?? [], poses,
-    r.category, r.difficulty, r.mechanic]);
+    r.category, r.difficulty, r.mechanic, timed(r)]);
   details[r.id] = [r.description_en, r.instructions_en, r.tips_en ?? []];
 }
 writeFileSync(join(out, 'index.json'), '[\n' + index.map(x => JSON.stringify(x)).join(',\n') + '\n]\n');

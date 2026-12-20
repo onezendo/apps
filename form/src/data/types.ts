@@ -1,6 +1,7 @@
 // The training dataset. Field names and units are those of the records already on people's devices
 // (a Hevy export extended by earlier FORM builds). Weights are always kilograms. Unknown fields are preserved.
 
+export type Metric = 'reps' | 'duration' | 'distance';
 export interface RepRange { start: number | null; end: number | null }
 
 export interface TrainingSet {
@@ -24,6 +25,8 @@ export interface Exercise {
   rest_seconds?: number | null;
   weight_unit?: 'kg' | 'lb' | 'default';
   rep_mode?: 'single' | 'range';
+  /** What its sets record, when the numbers in them don't say. Absent: worked out from the sets. */
+  measure?: Metric;
   sets: TrainingSet[];
   [extra: string]: unknown;
 }
@@ -95,4 +98,6 @@ export function isDataset(v: unknown): v is Dataset {
 export const copy = <T>(v: T): T => JSON.parse(JSON.stringify(v));
 export const same = (a: unknown, b: unknown): boolean => JSON.stringify(a) === JSON.stringify(b);
 export const num = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v) && v >= 0;
+/** Times and distances: exports write 0 where nothing was measured, so only more than zero counts. */
+export const some = (v: unknown): v is number => num(v) && v > 0;
 export const emptyDataset = (): Dataset => ({workouts: [], routines: []});

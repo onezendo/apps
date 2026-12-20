@@ -1,6 +1,7 @@
 // The workout engine: pure transitions over the dataset. A running workout is stored inside the dataset after
 // every change, in the shape earlier builds use, so closing the app, rotating or losing power never loses a set.
-import {copy, num, type Dataset, type Exercise, type Session, type TrainingSet, type Workout} from '../data/types';
+import {copy, num, some, type Dataset, type Exercise, type Metric, type Session, type TrainingSet, type Workout} from '../data/types';
+export type {Metric};
 
 export type SetKind = 'normal' | 'warmup' | 'dropset' | 'failure';
 export interface Pick { title: string; exercise_template_id?: string }
@@ -18,9 +19,10 @@ export type SessionAction =
     | ({type: 'removeSet'} & At)
     | ({type: 'setType'; setType: SetKind} & At)
     | {type: 'moveExercise'; exercise: number; to: number}
-    | ({type: 'replaceExercise'; exercise: number} & Pick)
+    | ({type: 'replaceExercise'; exercise: number; measure?: Metric} & Pick)
     | {type: 'removeExercise'; exercise: number}
-    | ({type: 'addExercise'; rest_seconds?: number} & Pick)
+    | ({type: 'addExercise'; rest_seconds?: number; measure?: Metric} & Pick)
+    | {type: 'setMeasure'; exercise: number; measure: Metric}
     | {type: 'setRest'; exercise: number; seconds: number}));
 
 export const validIdentity = (id: unknown): id is string =>
@@ -127,6 +129,7 @@ export function transition(data: Dataset, a: SessionAction, now = Date.now()): D
       if (e.sets.some(x => x.completed)) fail('Undo the completed sets before replacing this exercise');
       identify(e, a);
       for (const x of e.sets) { x.weight_kg = null; x.reps = null; } // the planned load belonged to the old exercise
+      if (a.measure) { e.measure = a.measure; for (const x of e.sets) { delete x.duration_seconds; delete x.distance_meters; } }
       break;
     }
     case 'removeExercise': running(); exercise(a.exercise); s.exercises.splice(a.exercise, 1); renumber(s.exercises); break;
@@ -135,9 +138,11 @@ export function transition(data: Dataset, a: SessionAction, now = Date.now()): D
       const r = a.rest_seconds, e: Exercise = {index: s.exercises.length, title: '', rest_seconds: Number.isSafeInteger(r) && r! >= 0 && r! <= 600 ? r : 90,
         sets: [{index: 0, type: 'normal', weight_kg: null, reps: null, completed: false}]};
       identify(e, a);
+      if (a.measure) e.measure = a.measure;
       s.exercises.push(e);
       break;
     }
+    case 'setMeasure': running(); exercise(a.exercise).measure = a.measure; break;
     case 'setRest': {
       if (!Number.isSafeInteger(a.seconds) || a.seconds < 0 || a.seconds > 600) fail('Rest can be up to 10 minutes');
       exercise(a.exercise).rest_seconds = a.seconds;
@@ -177,21 +182,35 @@ export function nextOpen(s: Session, from: At = {exercise: 0, set: 0}): At | nul
   return hit ? {exercise: hit.exercise, set: hit.set} : null;
 }
 
+const warm = (t?: TrainingSet | null) => t?.type === 'warmup';
+/** Warm-ups are often logged as a block of their own, under the same exercise. Such blocks are compared with each other,
+    never with the working sets. */
+export const alike = (a: Exercise, b: Exercise): boolean => a.sets.every(warm) === b.sets.every(warm);
+
 /** Last recorded performance of the exercise at this position. Repeated exercises pair up in order. */
 export function previousFor(workouts: Workout[], exercises: Exercise[], at: number): {exercise: Exercise; workout: Workout} | null {
-  const key = identity(exercises[at]), nth = exercises.slice(0, at).filter(e => identity(e) === key).length;
+  const e = exercises[at], key = identity(e), nth = exercises.slice(0, at).filter(x => identity(x) === key && alike(x, e)).length;
   for (const w of [...workouts].sort((a, b) => Date.parse(b.start_time) - Date.parse(a.start_time))) {
-    const hits = w.exercises.filter(e => identity(e) === key && e.sets.length);
+    const hits = w.exercises.filter(x => identity(x) === key && x.sets.length && alike(x, e));
     if (hits.length) return {exercise: hits[Math.min(nth, hits.length - 1)], workout: w};
   }
   return null;
 }
+/** The set to compare with: the same warm-up or the same working set, counted within the exercise. */
+export function previousSet(e: Exercise, at: number, before?: Exercise | null): TrainingSet | undefined {
+  const kind = warm(e.sets[at]), n = e.sets.slice(0, at).filter(t => warm(t) === kind).length;
+  return before?.sets.filter(t => warm(t) === kind)[n];
+}
 
-export type Metric = 'reps' | 'duration' | 'distance';
-/** What a set of this exercise measures, from its plan and its history. */
+/** What a set of this exercise measures: what was chosen for it, then what its own sets show, then what it recorded before. */
 export function metricOf(e: Exercise, previous?: Exercise | null): Metric {
-  const pool = [...e.sets, ...(previous?.sets ?? [])];
-  return pool.some(x => num(x?.duration_seconds) && !num(x?.reps)) ? 'duration' : pool.some(x => num(x?.distance_meters) && !num(x?.reps)) ? 'distance' : 'reps';
+  if (e.measure) return e.measure;
+  for (const sets of [e.sets, previous?.sets ?? []]) {
+    if (sets.some(t => some(t.duration_seconds) && !num(t.reps))) return 'duration';
+    if (sets.some(t => some(t.distance_meters) && !num(t.reps))) return 'distance';
+    if (sets.some(t => num(t.reps) || num(t.rep_range?.start))) return 'reps';
+  }
+  return 'reps';
 }
 
 /** Values offered for an open set: what is entered or planned, then last time, then the bottom of the rep range. */
@@ -199,7 +218,7 @@ export function suggest(t: TrainingSet, previous?: TrainingSet | null) {
   return {
     weight: num(t.weight_kg) ? t.weight_kg : num(previous?.weight_kg) ? previous!.weight_kg! : null,
     reps: num(t.reps) ? t.reps : num(previous?.reps) ? previous!.reps! : num(t.rep_range?.start) ? t.rep_range!.start : null,
-    duration: num(t.duration_seconds) ? t.duration_seconds : num(previous?.duration_seconds) ? previous!.duration_seconds! : null,
-    distance: num(t.distance_meters) ? t.distance_meters : num(previous?.distance_meters) ? previous!.distance_meters! : null
+    duration: some(t.duration_seconds) ? t.duration_seconds : some(previous?.duration_seconds) ? previous!.duration_seconds! : null,
+    distance: some(t.distance_meters) ? t.distance_meters : some(previous?.distance_meters) ? previous!.distance_meters! : null
   };
 }
