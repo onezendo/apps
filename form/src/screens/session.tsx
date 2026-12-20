@@ -10,7 +10,7 @@ import {catalogState, groupOf, loadCatalog} from '../domain/library';
 import {counts, elapsed, identity, metricOf, nextOpen, previousFor, previousSet, restLeft, suggest, type Metric, type SessionAction, type SetKind} from '../domain/session';
 import {setVolume} from '../domain/training';
 import {frame} from '../platform/layout';
-import {keepAwake, readySound} from '../platform/device';
+import {glide, keepAwake, readySound} from '../platform/device';
 import {Figure, Thumb} from '../ui/figure';
 import {Icon} from '../ui/icon';
 import {Choice, Empty, NumberInput} from '../ui/bits';
@@ -125,7 +125,7 @@ function Sets({s, p, unit, metric, locked, onToggle}: {s: Session; p: At; unit: 
 
 function Queue({s, p}: {s: Session; p: At | null}) {
   return <section class="queue" aria-label="All exercises"><header class="week-head"><h3>All exercises</h3><small>{plural(s.exercises.length, 'exercise')}</small></header><div class="card list">
-    {s.exercises.map((e, i) => { const done = e.sets.filter(t => t.completed).length, all = done === e.sets.length && done > 0; return <button key={i} type="button" class="exercise-row" aria-current={p?.exercise === i ? 'step' : undefined} onClick={() => { const open = e.sets.findIndex(t => !t.completed); look(s, {exercise: i, set: open < 0 ? Math.max(0, e.sets.length - 1) : open}); toTop('smooth'); }}>
+    {s.exercises.map((e, i) => { const done = e.sets.filter(t => t.completed).length, all = done === e.sets.length && done > 0; return <button key={i} type="button" class="exercise-row" aria-current={p?.exercise === i ? 'step' : undefined} onClick={() => { const open = e.sets.findIndex(t => !t.completed); look(s, {exercise: i, set: open < 0 ? Math.max(0, e.sets.length - 1) : open}); toTop(glide()); }}>
       <Thumb exercise={e} size={48} /><span class="row-text"><strong>{clean(e.title)}</strong><small>{all ? 'Done' : done ? `${done} of ${e.sets.length} sets` : plural(e.sets.length, 'set')}</small></span>{all && <Icon name="check" size={18} class="done-mark" />}</button>; })}
     <button type="button" class="exercise-row add" onClick={() => add(s)}><span class="thumb" style={{'--thumb': '48px'}}><Icon name="plus" size={20} /></span><span class="row-text"><strong>Add exercises</strong></span></button></div></section>;
 }
@@ -146,13 +146,13 @@ const Elapsed = ({s}: {s: Session}) => { const now = useClock(true); return <>{c
 const toTop = (behavior: ScrollBehavior) => document.querySelectorAll('.stage-body, .stage-what, .stage-do').forEach(x => x.scrollTo({top: 0, behavior}));
 /** Scroll no further than it takes to see the set in focus and, past the first few, the one after it. Stops at the top of
     a set, so none is left half showing. */
-function reveal(smooth: boolean): void {
+function reveal(): void {
   const row = document.querySelector<HTMLElement>('.sets [data-on]'), two = frame.value.columns === 2, box = row?.closest<HTMLElement>(two ? '.stage-do' : '.stage-body');
   if (!row || !box) return;
   const name = two ? null : document.querySelector<HTMLElement>('.stage-what[data-small]'), last = two || name ? row.nextElementSibling ?? row : row, rows = [...row.parentElement!.children];
   const origin = box.getBoundingClientRect().top - box.scrollTop, clear = name ? name.offsetHeight + 14 : 4, need = last.getBoundingClientRect().bottom - origin + 14 - box.clientHeight;
   const stops = rows.slice(0, rows.indexOf(row) + 1).map(x => x.getBoundingClientRect().top - origin - clear), to = need <= 0 ? 0 : Math.max(0, stops.find(y => y >= need) ?? stops.at(-1)!);
-  box.scrollTo({top: to, behavior: smooth && Math.abs(to - box.scrollTop) >= 1 ? 'smooth' : 'auto'}); // always, so a scroll that is still under way ends here
+  box.scrollTo({top: to, behavior: movement.value === 'none' ? 'auto' : glide()});
 }
 const REST_BAR = 68, GAPS = 22; // the bar with the gap above it; the gaps between picture, name and sets
 /** In one column the picture is as large as the sets leave room for. Once the first set is done and they no longer all
@@ -187,13 +187,14 @@ export function SessionScreen() {
     const m = metricOf(e, previousFor(data.value.workouts, n.exercises, x)?.exercise);
     await run({type: 'edit', id: n.id, exercise: x, set: i, ...payload(m, d.v)});
   };
-  const doing = s && p ? `${p.exercise}:${identity(s.exercises[p.exercise])}` : '', here = s && p ? s.exercises[p.exercise] : null, shown = useRef('');
+  const doing = s && p ? `${p.exercise}:${identity(s.exercises[p.exercise])}` : '', here = s && p ? s.exercises[p.exercise] : null, shown = useRef(''), soon = useRef(0);
   const picture = usePicture(doing, p?.set ?? 0, !!here?.sets.some(t => t.completed), prefs.value.autoRest && !!here?.rest_seconds, !!s && s.pausedAt !== null);
   // Every exercise starts at its top. After that the set in focus stays in view, also when the rest bar takes some of the room.
+  useLayoutEffect(() => { if (shown.current && shown.current !== doing) toTop('auto'); shown.current = doing; }, [doing]);
   useEffect(() => {
-    if (shown.current !== doing) { if (shown.current) toTop('auto'); shown.current = doing; }
-    const moving = document.querySelector('.stage-what')?.getAnimations?.() ?? [], smooth = movement.value !== 'none';
-    if (moving.length) void Promise.allSettled(moving.map(a => a.finished)).then(() => reveal(smooth)); else reveal(smooth);
+    // Measured on the next frame, when the picture has taken its size. A scroll begun before that can't always be called back.
+    cancelAnimationFrame(soon.current);
+    soon.current = requestAnimationFrame(() => { const moving = document.querySelector('.stage-what')?.getAnimations?.() ?? []; if (moving.length) void Promise.allSettled(moving.map(a => a.finished)).then(reveal); else reveal(); });
   }, [doing, p?.set, picture.small, (s?.restUntil ?? 0) > Date.now()]);
   useEffect(() => { const leave = () => { if (save.current) void flush(); }; addEventListener('pagehide', leave); document.addEventListener('visibilitychange', leave); return () => { removeEventListener('pagehide', leave); document.removeEventListener('visibilitychange', leave); leave(); }; }, []);
 

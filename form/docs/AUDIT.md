@@ -21,6 +21,9 @@ What the existing app does, read from its source, documents, tests and running s
 | 19 of 41 logged exercises had no picture; the others needed a connection | 30 have a verified picture in the app, 1 loads online, 10 say honestly that there isn't one |
 | Rail labels cut to "P…", "W…" | Four full labels fit the same 58-point capsule |
 | Cards faded out under the rail | Content ends where the calibrated column ends |
+| Five exercises in Thursday Pull opened as timed ones, because Hevy writes 0 seconds for sets nobody timed | A time of zero counts as no time. They record reps, as they did in Hevy. |
+| "Last time" could show the warm-up of the same exercise | Warm-ups are compared with warm-ups, working sets with working sets |
+| An exercise added during a workout could only record reps | Holds are timed in seconds, steady cardio in minutes, and either can be changed |
 | Routines tied to weekdays by name only | Explicit days, still read from the name until someone changes them |
 | Duration included pauses | Pauses are left out, and the pause time is kept with the workout |
 | Records only inside one workout's summary | Personal bests, a record timeline and per-exercise history |
@@ -50,3 +53,5 @@ What the existing app does, read from its source, documents, tests and running s
 ## Found in the data
 
 The log that ships with FORM holds one impossible weight: **Standing Calf Raise (Machine), 8,788 kg for 20 reps, 13 November 2026**. The Friday Legs routine carries the same number as the target of its third set. It adds about 175,000 kg to that week's volume. FORM points it out and links to the correction screen. It was not changed: only the person who lifted it knows the right number.
+
+Many sets also carry a time and a distance of 0, which is how Hevy exports a set that was never timed. The zeros stay in the log as they are, but FORM no longer reads them as measurements.

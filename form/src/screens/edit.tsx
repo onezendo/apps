@@ -8,6 +8,7 @@ import {clean, fromUnit, plural, restLabel, toUnit} from '../domain/format';
 import {metricOf, type Pick as Picked} from '../domain/session';
 import {dayLetters, dayNames, daysOf, weekOrder} from '../domain/schedule';
 import {routineProblem, saveRoutine} from '../domain/training';
+import {glide} from '../platform/device';
 import {Thumb} from '../ui/figure';
 import {Icon} from '../ui/icon';
 import {Empty, NumberInput} from '../ui/bits';
@@ -66,7 +67,7 @@ export function EditRoutine({id}: {id: string}) {
     try { await commit(x => saveRoutine(x, r, d.original)); write(null); fallback.current = null; if (d.original) back('routine', r.id); else go('routine', r.id, true); toast(d.original ? 'Routine saved' : 'Routine created'); }
     catch (e) { toast(messageOf(e), {tone: 'error'}); }
   };
-  const add = async () => { const picks = await pickExercises('Add exercises', true); if (!picks.length) return; change(x => { for (const p of picks) x.exercises.push(planned(p, x.exercises.length)); }); requestAnimationFrame(() => list.current?.children[r.exercises.length]?.scrollIntoView({block: 'start', behavior: 'smooth'})); };
+  const add = async () => { const picks = await pickExercises('Add exercises', true); if (!picks.length) return; change(x => { for (const p of picks) x.exercises.push(planned(p, x.exercises.length)); }); requestAnimationFrame(() => list.current?.children[r.exercises.length]?.scrollIntoView({block: 'start', behavior: glide()})); };
   const days = daysOf(r), toggleDay = (w: number) => change(x => { const on = daysOf(x); x.schedule_days = on.includes(w) ? on.filter(y => y !== w) : [...on, w].sort(); });
   const more = (ev: Event, e: Exercise, i: number) => { const mode = modeOf(e), unit = unitOf(e); void menu(ev, clean(e.title), [
     {label: `Rest ${restLabel(e.rest_seconds)}`, icon: 'timer', run: async () => { const n = await chooseRest(e.rest_seconds); if (n !== undefined) ex(i, x => { x.rest_seconds = n; }); }},

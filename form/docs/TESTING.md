@@ -6,8 +6,8 @@ Last full run: GitHub Actions, workflow "FORM Definitive Edition", on this branc
 
 | Suite | What it covers | Result |
 |---|---|---|
-| Unit, 49 tests | Workout engine, storage, schedule, records, imports, layout rules | Pass |
-| Browser, Chromium | 53 journeys and checks against the production build | Pass |
+| Unit, 56 tests | Workout engine, storage, schedule, records, imports, layout rules | Pass |
+| Browser, Chromium | 63 journeys and checks against the production build | Pass |
 | Browser, WebKit | The same, without the three that need a service worker | Pass |
 | Pictures | 1,229 pictures decoded and traced to their source ([ASSETS](ASSETS.md)) | Pass |
 | Existing app | Its own "FORM quality" workflow, on this branch | Pass, unchanged |
@@ -20,7 +20,9 @@ Nothing has been tested on a physical Duo. See the checklist below.
 
 **Moving from Build 239 and back.** The real Build 239 runs with its own service worker, with a workout in progress. This edition is published at the same address. The old app switches by itself; the workout, log, theme and preferences are there. Then Build 239 is put back and opens what was recorded here.
 
-**Complete journeys.** Start, change values, complete, rest, pause, add an exercise, finish, see it in history, in FP, FL1, UP and UL Safari. An empty workout saved as a routine. Timed sets, set types, moving, replacing and removing. Building, editing, planning, duplicating, archiving and deleting routines, with Undo. Correcting and deleting workouts. Library search, filters, pictures, adding to a routine. Units, themes, rest, names. Backup, restore, Hevy import twice, switching logs.
+**Complete journeys.** Start, change values, complete, rest, pause, add an exercise, finish, see it in history, in FP, FL1, UP and UL Safari. An empty workout saved as a routine. Timed sets, holds in seconds and cardio in minutes, set types, moving, replacing and removing. Building, editing, planning, duplicating, archiving and deleting routines, with Undo. Correcting and deleting workouts. Library search, filters, pictures, adding to a routine. Units, themes, rest, names. Backup, restore, Hevy import twice, switching logs.
+
+**The real log, all of it.** Each of the seven routines is trained from the first set to the last with one button, and every stored set must hold reps or a time. At every set the picture is whole and the set in focus is in view. All 7 routines, their editors, all 35 workouts and all 41 exercises are opened and read for missing numbers. This is what found the timed sets in Thursday Pull.
 
 **Interruption.** Reload, five rotations and a closed app in the middle of a workout. A workout found the next day. Two windows on the same workout. A damaged log. A full device.
 

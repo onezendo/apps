@@ -1,6 +1,11 @@
 // Optional device features. Each one is used when present and quietly skipped when not.
 import {prefs} from '../data/prefs';
 
+// ---------- Motion ----------
+/** True when the person has asked their device for less motion. */
+export const calm = (): boolean => typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+export const glide = (): ScrollBehavior => calm() ? 'auto' : 'smooth';
+
 // ---------- Rest alert ----------
 let audio: AudioContext | null = null;
 /** Browsers only allow sound that starts from a touch, so the first tap in a workout prepares it. */

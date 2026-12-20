@@ -27,11 +27,11 @@ test.describe('without a connection', () => {
   test('a new release installs quietly, waits for the person, and never touches the log', async ({app, browserName}) => {
     test.skip(browserName === 'webkit', 'Playwright’s WebKit build has no service worker support');
     const site = await serve(); const {page} = await app({worker: true});
-    await page.goto(site.url); await page.waitForSelector('.hero'); await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await startToday(page); await primary(page).click(); await expect(page.locator('.stage-title')).toContainText('1 of 21'); const before = await stored(page);
+    await page.goto(site.url); await page.waitForSelector('.hero'); await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await startToday(page); await primary(page).click(); await expect(page.locator('.stage-title')).toContainText(/1 of \d+ sets/); const before = await stored(page);
     site.release('next00000000');
     await page.evaluate(async () => { await (await navigator.serviceWorker.getRegistration())!.update(); });
-    await expect(page.getByText('A new version of FORM is ready')).toBeVisible({timeout: 15000}); await expect(page.locator('.stage-title'), 'nothing reloads by itself').toContainText('1 of 21');
-    await page.locator('.toast').getByRole('button', {name: 'Reload'}).click(); await expect(page.locator('.stage-title')).toContainText('1 of 21');
+    await expect(page.getByText('A new version of FORM is ready')).toBeVisible({timeout: 15000}); await expect(page.locator('.stage-title'), 'nothing reloads by itself').toContainText(/1 of \d+ sets/);
+    await page.locator('.toast').getByRole('button', {name: 'Reload'}).click(); await expect(page.locator('.stage-title')).toContainText(/1 of \d+ sets/);
     expect(await stored(page)).toEqual(before);
     expect((await page.evaluate(() => caches.keys())).filter(k => k.startsWith('form-shell'))).toHaveLength(2);
     site.close();

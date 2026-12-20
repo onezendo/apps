@@ -41,7 +41,7 @@ Placement comes from `src/platform/layout.ts`. Styles only read the result.
 
 - **Columns.** One below 560 points of content width, two from there, and from 860 a list beside a wider detail. The gap is 12 points and its centre is the fold in UP, so no control or text sits on it.
 - **Camera.** The navigation keeps ordinary screens clear. The running workout has no navigation, so its header ends before the camera in FP, starts after it in FL1 on the camera's own centre line, and its main button ends before it in FL2. Menus move out of the way.
-- **Short and wide (FL1, FL2).** Height is scarce: Today's plan becomes a banner with the picture at the side, and the countdown stays in one line. With room to spare (UP, UL), the countdown becomes the largest thing on the screen.
+- **Short and wide (FL1, FL2).** Height is scarce: Today's plan becomes a banner with the picture at the side, and the countdown stays in one line. In Safari, where there is one column, the values and the button share a row. With room to spare (UP, UL), the countdown becomes the largest thing on the screen.
 - **Round corners.** Fixed controls fit inside the display's corners as drawn in the Lab's hardware files. In FL2 the running-workout bar moves in 12 points for that.
 - **Half open.** When the browser reports two real segments, the gap between columns grows to clear the hinge. Posture is never guessed from the screen size.
 - **Not measured, so not used:** camera position in UP and UL, safe areas in full screen, fold width. System safe areas are added wherever the device reports them.
@@ -55,6 +55,7 @@ Placement comes from `src/platform/layout.ts`. Styles only read the result.
 | Dock | Four destinations. The lens follows the finger and commits on release. |
 | Live bar | A running workout is one tap away from anywhere. |
 | Figure | Start and end position alternate every 1.3 seconds, with a stop button. Still when the system asks for less motion. |
+| Running workout, one column | The picture is large until the first set is done. Then it moves beside the name, which stays in place while the sets scroll. It is never cut in half. Exercises without a picture start that way. |
 | Sheet, menu, confirm | Native `<dialog>`: focus, Escape and blocking belong to the browser. |
 | Message | One at a time. Anything that removes something offers Undo for eight seconds. |
 

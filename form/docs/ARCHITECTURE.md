@@ -32,7 +32,7 @@ Same keys as every earlier build, so both apps can open the same log.
 
 A running workout is stored inside the log after every change, as `formSession`. Reload, rotation, a crash or a dead battery lose nothing that was completed, and at most the last third of a second of something still being dialled in.
 
-**Added fields**, all optional and ignored by earlier builds: `schedule_days` and `archived` on routines, `paused_ms` on workouts, `last_set_at` on a running workout.
+**Added fields**, all optional and ignored by earlier builds: `schedule_days` and `archived` on routines, `measure` on an exercise whose sets don't yet show whether they are counted, timed or measured in metres, `paused_ms` on workouts, `last_set_at` on a running workout.
 
 **Limits.** Browsers give one site a fixed amount of room. Safari's is the smallest, enough for roughly 700 workouts of this size, close to three years at five a week. The Training log screen shows how much is used. When it is full, FORM says so and keeps the last good state. Moving to IndexedDB would lift this, and needs a migration both apps agree on.
 

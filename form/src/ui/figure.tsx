@@ -5,6 +5,7 @@ import {catalog, entryIdFor, groupOf, muscleName, pictureFor, type Picture} from
 import {clean} from '../domain/format';
 import {atlas, cellFor, fileFor} from './media';
 import {Icon} from './icon';
+import {calm} from '../platform/device';
 
 type Ref = {title: string; exercise_template_id?: string};
 const failed = signal<ReadonlySet<string>>(new Set());
@@ -38,7 +39,6 @@ export function Thumb({exercise, size = 56}: {exercise: Ref; size?: number}) {
     {p.kind === 'library' ? <Image id={p.id} pose="thumb" alt="" /> : p.kind === 'provider' ? <img class="provider" src={p.url} alt="" referrerpolicy="no-referrer" loading="lazy" onError={() => fail(p.url)} /> : <Stand p={p} />}</span>;
 }
 
-const still = () => typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 /** Large picture. Start and end position alternate; motion can always be stopped and is off when the system asks for less.
     `still` shows the start position only, where the picture is too small for its control. */
 export function Figure({exercise, entryId, class: c, controls = true, still: quiet = false}: {exercise: Ref; entryId?: string; class?: string; controls?: boolean; still?: boolean}) {
@@ -46,7 +46,7 @@ export function Figure({exercise, entryId, class: c, controls = true, still: qui
   const base: Picture = entryId ? {kind: 'library', id: entryId, poses: catalog.value.get(entryId)?.poses ?? 1} : pictureFor(exercise);
   const p = usable(base, 'a'), id = p.kind === 'library' ? p.id : '';
   const two = p.kind === 'library' && (catalog.value.get(id)?.poses ?? p.poses) === 2;
-  const [playing, play] = useState(!still()), [end, setEnd] = useState(false);
+  const [playing, play] = useState(!calm()), [end, setEnd] = useState(false);
   useEffect(() => { setEnd(false); }, [id]);
   useEffect(() => {
     if (quiet) setEnd(false);

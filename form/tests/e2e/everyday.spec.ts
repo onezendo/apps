@@ -16,8 +16,11 @@ for (const name of names) test(`one button gets through ${name}`, async ({app}) 
     await expect(page.locator('.stage-title')).toContainText(`${i} of ${total} sets`);
     expect(await page.locator('.now, .sets, .values').allInnerTexts().then(x => x.join('\n'))).not.toMatch(broken);
     // The picture is shown whole: large above the sets, or small beside the name, never scrolled in half or run into the name.
-    const cut = await page.evaluate(() => { const f = document.querySelector('.stage .figure .pose img, .stage .figure .art, .stage .figure')!.getBoundingClientRect(), b = (document.documentElement.dataset.columns === '2' ? document.querySelector('.stage-what') : document.querySelector('.stage-body'))!.getBoundingClientRect(); const note = document.querySelector<HTMLElement>('.stage .figure-note'), under = note?.offsetParent ? note.getBoundingClientRect().bottom - document.querySelector('.now')!.getBoundingClientRect().top : 0; return Math.max(b.top - f.top, f.bottom - b.bottom, under); });
-    expect(cut, `picture cut off at set ${i + 1}`).toBeLessThanOrEqual(0.5);
+    await expect.poll(() => page.evaluate(() => {
+      const box = (x: string) => document.querySelector(x)!.getBoundingClientRect(), f = box('.stage .figure .pose img, .stage .figure .art, .stage .figure'), b = box(document.documentElement.dataset.columns === '2' ? '.stage-what' : '.stage-body');
+      const note = document.querySelector<HTMLElement>('.stage .figure-note');
+      return Math.max(b.top - f.top, f.bottom - b.bottom, note?.offsetParent ? note.getBoundingClientRect().bottom - box('.now').top : 0);
+    }), {message: `picture at set ${i + 1}`, timeout: 2000}).toBeLessThanOrEqual(.5);
     await expect(page.locator('.sets [data-on]')).toBeInViewport({ratio: .9});
     await primary(page).click();
   }
